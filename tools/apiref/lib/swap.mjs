@@ -2,8 +2,10 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { spawnSync } from 'node:child_process'
 
-const defaultGit = args => {
-    const r = spawnSync('git', args, { encoding: 'utf8' })
+// git runs in `root` so the rollback addresses the docs repository whatever
+// directory the command was started from.
+const defaultGit = (args, cwd) => {
+    const r = spawnSync('git', args, { cwd, encoding: 'utf8' })
     if (r.status !== 0) throw new Error(`git ${args.join(' ')} failed: ${r.stderr}`)
 }
 
@@ -21,9 +23,13 @@ export function swapFolders(root, staged, slugs, git = defaultGit) {
     } catch (e) {
         // `git checkout -- <path>` fails for a path git does not track (a package
         // new to the site), so restore only tracked targets; clean removes the rest.
-        const tracked = targets.filter(t => spawnSync('git', ['ls-files', '--error-unmatch', t], { stdio: 'ignore' }).status === 0)
-        if (tracked.length) git(['checkout', '--', ...tracked])
-        git(['clean', '-fdq', '--', ...targets])
+        try {
+            const tracked = targets.filter(t => spawnSync('git', ['ls-files', '--error-unmatch', t], { cwd: root, stdio: 'ignore' }).status === 0)
+            if (tracked.length) git(['checkout', '--', ...tracked], root)
+            git(['clean', '-fdq', '--', ...targets], root)
+        } catch (rollback) {
+            throw new Error(`${e.message}\nRollback also failed, restore ${root} by hand: ${rollback.message}`)
+        }
         throw e
     }
 }

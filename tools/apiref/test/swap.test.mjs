@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
+import { spawnSync } from 'node:child_process'
 import { swapFolders } from '../lib/swap.mjs'
 
 const tmp = () => fs.mkdtempSync(path.join(os.tmpdir(), 'apiref-swap-'))
@@ -16,6 +17,23 @@ test('swapFolders replaces each package folder wholesale', () => {
     swapFolders(root, staged, ['p1'], () => {})
     assert.deepEqual(fs.readdirSync(path.join(root, 'p1/ns')), ['new-class.md'])
     assert.equal(fs.readFileSync(path.join(root, 'untouched/x.md'), 'utf8'), 'keep')
+})
+
+test('the real git rollback works whatever the current directory is', () => {
+    // A real repository, while the test process runs from the docs repo: the
+    // rollback must address the target repository, not the cwd.
+    const root = tmp(), staged = tmp()
+    const git = (...args) => spawnSync('git', args, { cwd: root, encoding: 'utf8' })
+    git('init', '-q')
+    write(path.join(root, 'p1/a.md'), 'a')
+    git('add', '.')
+    git('-c', 'user.name=t', '-c', 'user.email=t@t', 'commit', '-qm', 'base')
+    write(path.join(staged, 'p1/b.md'), 'b')
+    write(path.join(staged, 'pnew/c.md'), 'c')
+    assert.notEqual(path.resolve(process.cwd()), path.resolve(root))
+    assert.throws(() => swapFolders(root, staged, ['p1', 'pnew', 'p2']), /Nothing staged for p2/)
+    assert.deepEqual(fs.readdirSync(path.join(root, 'p1')), ['a.md'])
+    assert.equal(fs.existsSync(path.join(root, 'pnew')), false)
 })
 
 test('a failure part-way rolls back through git and rethrows', () => {
