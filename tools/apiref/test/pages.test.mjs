@@ -72,10 +72,20 @@ test('a configured package with no AistDoc output fails', () => {
         /No AistDoc output for package Korzh.EasyQuery.Wpf/)
 })
 
+test('a type AistDoc lost by overwriting a file fails the run (index lists more types than files)', () => {
+    // Two types sharing one AistDoc file name (case-only difference on NTFS,
+    // Foo<T> next to FooT) leave one file; AistDoc's $index.md still lists both.
+    const d = setup()
+    write(path.join(d.rawDir, 'korzh-easyquery/korzh-easyquery-namespace/$index.md'),
+        '## Query.Error class\r\nQuery exception class.\r\n## Query.ERROR class\r\nOther.\r\n')
+    assert.throws(() => transformRaw(opts(d)), /korzh-easyquery\/korzh-easyquery-namespace: AistDoc's index lists 2 types but wrote 1 page/)
+})
+
 test('similar names stay distinct', () => {
     const d = setup()
     write(path.join(d.rawDir, 'korzh-easyquery/korzh-easyquery-namespace/QueryError class.md'),
         RAW_PAGE.replace('Korzh.EasyQuery.Query.Error', 'Korzh.EasyQuery.QueryError'))
+    write(path.join(d.rawDir, 'korzh-easyquery/korzh-easyquery-namespace/$index.md'), '## Query.Error class\r\n## QueryError class\r\n')
     // "QueryError" -> queryerror-class, "Query.Error" -> query-error-class
     assert.equal(transformRaw(opts(d)).pages, 2)
 })

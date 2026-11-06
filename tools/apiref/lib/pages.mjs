@@ -44,6 +44,17 @@ export function transformRaw({ rawDir, outDir, existingRoot, base, packages, all
                 fs.writeFileSync(path.join(outNs, `${slug}.md`), page)
                 pages++
             }
+            // Two types sharing one AistDoc file name (a case-only difference on
+            // NTFS, Foo<T> next to FooT) leave a single file: AistDoc overwrote
+            // one with the other before we could see it. Its $index.md still
+            // lists every type, so the counts tell.
+            const index = path.join(rawPkg, ns.name, '$index.md')
+            if (fs.existsSync(index)) {
+                const listed = fs.readFileSync(index, 'utf8').split(/\r?\n/).filter(l => /^## .+ (class|interface|enum|struct)$/.test(l)).length
+                if (listed !== seen.size)
+                    throw new Error(`${pkg}/${ns.name}: AistDoc's index lists ${listed} types but wrote ${seen.size} page${seen.size === 1 ? '' : 's'}`)
+            }
+
             // A folder with no type pages (only AistDoc's $index.md) is dropped;
             // the guard then reports the package if nothing at all is left.
             if (namespace === null) { fs.rmSync(outNs, { recursive: true }); continue }
