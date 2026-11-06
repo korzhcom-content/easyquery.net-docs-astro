@@ -43,6 +43,14 @@ export async function resolveFamilies(config, { family, version } = {}, fetchImp
         const target = version ?? latestStable(anchorVersions)
         if (!target) throw new Error(`${fam.anchor} has no stable version on nuget.org`)
 
+        // Only a newer release is an update. A registry answer older than what
+        // the pages already document (a stale cache) must not roll them back;
+        // an explicit --version is the way to regenerate an older release.
+        if (!version && recorded && compareVersions(target, recorded) <= 0) {
+            plan[name] = { version: recorded, update: false }
+            continue
+        }
+
         if (recorded && major(target) !== major(recorded))
             throw new Error(`${name}: major version changes from ${recorded} to ${target}. Freeze the current folder and create a new one by hand (see the spec, "Older versions").`)
 
