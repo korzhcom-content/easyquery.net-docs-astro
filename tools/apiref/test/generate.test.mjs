@@ -75,6 +75,23 @@ test('a context family without AistDoc output stops the run, even with --force',
     assert.ok(fs.existsSync(path.join(root, 'src/content/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/old-class.md')))
 })
 
+test('a context family whose folder holds no type pages stops the run, even with --force', async () => {
+    const root = repo('7.4.2')
+    const cfgPath = path.join(root, 'tools/apiref/apiref.json')
+    const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'))
+    cfg.families.EasyData = { anchor: 'EasyData.Core', version: '1.6.0', packages: ['EasyData.Core'] }
+    fs.writeFileSync(cfgPath, JSON.stringify(cfg))
+    const emptyContext = (p, raw) => {
+        fakeAistdoc(p, raw)
+        write(path.join(raw, 'easydata-core/easydata-namespace/$index.md'), '')
+    }
+    const lines = []
+    const code = await main(['--family', 'EasyQuery', '--force'], { ...quiet, repoRoot: root, fetch: fetchWith(['1.6.0', '7.5.0']), runAistdoc: emptyContext, log: l => lines.push(l) })
+    assert.equal(code, 1)
+    assert.ok(lines.some(l => /produced nothing for: EasyData.Core/.test(l)))
+    assert.ok(fs.existsSync(path.join(root, 'src/content/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/old-class.md')))
+})
+
 test('a package whose output has no type pages stops the run, even with --force', async () => {
     const root = repo('7.4.2')
     const emptyNs = (p, raw) => write(path.join(raw, 'korzh-easyquery/korzh-easyquery-namespace/$index.md'), '')

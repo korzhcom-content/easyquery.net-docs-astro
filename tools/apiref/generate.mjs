@@ -65,7 +65,9 @@ export async function main(argv, deps = {}) {
     // Every package — context families included — must have produced output:
     // a missing context package silently drops the links into it.
     const allPackages = Object.values(config.families).flatMap(f => f.packages.map(id => ({ id, slug: packageSlug(id) })))
-    const silent = allPackages.filter(p => !fs.existsSync(path.join(rawDir, p.slug)))
+    const hasTypePages = dir => fs.existsSync(dir) && fs.readdirSync(dir, { withFileTypes: true })
+        .some(e => e.isDirectory() && fs.readdirSync(path.join(dir, e.name)).some(f => f.endsWith('.md') && f !== '$index.md'))
+    const silent = allPackages.filter(p => !hasTypePages(path.join(rawDir, p.slug)))
     if (silent.length) { log(`AistDoc produced nothing for: ${silent.map(p => p.id).join(', ')}. Nothing was changed.`); return 1 }
 
     const allPackageSlugs = new Set(allPackages.map(p => p.slug))
