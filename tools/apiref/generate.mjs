@@ -12,6 +12,7 @@ import { resolveFamilies, downloadNupkg } from './lib/registry.mjs'
 import { transformRaw } from './lib/pages.mjs'
 import { collectPages, symbolCounts, guard, diffPages, formatReport } from './lib/compare.mjs'
 import { swapFolders } from './lib/swap.mjs'
+import { workingTreeEol, withEol } from './lib/eol.mjs'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 
@@ -37,6 +38,7 @@ export async function main(argv, deps = {}) {
     const log = deps.log ?? console.log
     const fetchImpl = deps.fetch ?? fetch
     const runAistdoc = deps.runAistdoc ?? runAistdocReal(repoRoot)
+    const eol = deps.eol ?? workingTreeEol(repoRoot)
 
     let args
     try {
@@ -72,7 +74,7 @@ export async function main(argv, deps = {}) {
 
     const allPackageSlugs = new Set(allPackages.map(p => p.slug))
     const selected = updating.flatMap(n => config.families[n].packages.map(id => ({ id, slug: packageSlug(id) })))
-    const { pages } = transformRaw({ rawDir, outDir, existingRoot: root, base: config.base, packages: selected, allPackageSlugs })
+    const { pages } = transformRaw({ rawDir, outDir, existingRoot: root, base: config.base, packages: selected, allPackageSlugs, eol })
 
     const oldPages = new Map(), newPages = collectPages(outDir)
     for (const { slug } of selected) for (const [k, v] of collectPages(path.join(root, slug), slug)) oldPages.set(k, v)
@@ -92,7 +94,7 @@ export async function main(argv, deps = {}) {
     // so pages and apiref.json never disagree.
     const configBefore = fs.readFileSync(configPath, 'utf8')
     for (const n of updating) config.families[n].version = plan[n].version
-    fs.writeFileSync(configPath, JSON.stringify(config, null, 2) + '\n')
+    fs.writeFileSync(configPath, withEol(JSON.stringify(config, null, 2) + '\n', eol))
     try {
         swapFolders(root, outDir, selected.map(p => p.slug), deps.git)
     } catch (e) {

@@ -46,6 +46,17 @@ test('a type page gets frontmatter, the live slug, LF endings and base links', (
     assert.ok(!page.includes('sidebar'))
 })
 
+test('with eol CRLF every written file uses CRLF only (what core.autocrlf=true expects)', () => {
+    const d = setup()
+    transformRaw({ ...opts(d), eol: '\r\n' })
+    for (const f of ['korzh-easyquery/__section.md', 'korzh-easyquery/korzh-easyquery-namespace/__section.md',
+        'korzh-easyquery/korzh-easyquery-namespace/query-error-class.md']) {
+        const text = fs.readFileSync(path.join(d.outDir, f), 'utf8')
+        assert.ok(text.includes('\r\n'), `${f} has CRLF`)
+        assert.ok(!/[^\r]\n/.test(text), `${f} has no bare LF`)
+    }
+})
+
 test('AistDoc landing pages are dropped and the namespace gets a __section.md', () => {
     const d = setup()
     transformRaw(opts(d))

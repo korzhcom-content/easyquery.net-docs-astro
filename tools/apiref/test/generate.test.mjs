@@ -46,6 +46,15 @@ test('a new release regenerates the package folder and records the version', asy
     assert.equal(JSON.parse(fs.readFileSync(path.join(root, 'tools/apiref/apiref.json'), 'utf8')).families.EasyQuery.version, '7.5.0')
 })
 
+test('pages and apiref.json are written with the working tree line endings', async () => {
+    const root = repo('7.4.2')
+    assert.equal(await main([], { ...quiet, repoRoot: root, fetch: fetchWith(['7.5.0']), runAistdoc: fakeAistdoc, eol: '\r\n' }), 0)
+    for (const f of ['tools/apiref/apiref.json', 'src/content/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class.md']) {
+        const text = fs.readFileSync(path.join(root, f), 'utf8')
+        assert.ok(text.includes('\r\n') && !/[^\r]\n/.test(text), `${f} uses CRLF only`)
+    }
+})
+
 test('a loss beyond the threshold stops before the swap unless --force', async () => {
     const root = repo('7.4.2')
     const tiny = (p, raw) => write(path.join(raw, 'korzh-easyquery/korzh-easyquery-namespace/Query class.md'),
