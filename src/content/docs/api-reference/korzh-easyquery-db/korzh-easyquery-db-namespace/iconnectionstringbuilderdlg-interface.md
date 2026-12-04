@@ -2,8 +2,6 @@
 title: IConnectionStringBuilderDlg interface
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/iconnectionstringbuilderdlg-interface
-sidebar:
-  order: 100
 ---
 
 Defines  methods for ConnectionString Builder dialog

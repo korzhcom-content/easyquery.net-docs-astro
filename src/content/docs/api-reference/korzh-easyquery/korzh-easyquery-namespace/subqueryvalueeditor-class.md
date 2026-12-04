@@ -2,8 +2,6 @@
 title: SubQueryValueEditor class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/subqueryvalueeditor-class
-sidebar:
-  order: 100
 ---
 
 Represents the subquery value editor.

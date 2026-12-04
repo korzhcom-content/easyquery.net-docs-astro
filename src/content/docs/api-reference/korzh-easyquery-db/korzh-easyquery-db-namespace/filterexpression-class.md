@@ -2,8 +2,6 @@
 title: FilterExpression class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/filterexpression-class
-sidebar:
-  order: 100
 ---
 
 Represents the result of performing BuildSQL command.

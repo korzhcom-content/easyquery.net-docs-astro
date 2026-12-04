@@ -2,8 +2,6 @@
 title: StringTokenizer.TokenType enum
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/stringtokenizer-tokentype-enum
-sidebar:
-  order: 100
 ---
 
 Represents the types of tokens.  Used in [Korzh.EasyQuery.StringTokenizer](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/stringtokenizer-class) class

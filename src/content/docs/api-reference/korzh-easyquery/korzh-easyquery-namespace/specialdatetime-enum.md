@@ -1,8 +1,6 @@
 ---
 title: SpecialDateTime enum
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/specialdatetime-enum
-sidebar:
-  order: 100
 ---
 
 Represents some predefined "special" date/time values

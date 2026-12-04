@@ -2,8 +2,6 @@
 title: EasyQueryMiddlewareExtensions class
 slug: >-
   api-reference/korzh-easyquery-aspnetcore/microsoft-aspnetcore-builder-namespace/easyquerymiddlewareextensions-class
-sidebar:
-  order: 100
 ---
 
 Contains the method which adds EasyQueryMiddleware to the pipeline.
@@ -11,7 +9,7 @@ Contains the method which adds EasyQueryMiddleware to the pipeline.
 public static class Microsoft.AspNetCore.Builder.EasyQueryMiddlewareExtensions
 
 ```
-Package: `Korzh.EasyQuery.AspNetCore` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.AspNetCore` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `net9.0`, `netcoreapp3.1`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.AspNetCore.dll`
 

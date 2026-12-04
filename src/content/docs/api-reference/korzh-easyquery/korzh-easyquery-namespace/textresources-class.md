@@ -1,8 +1,6 @@
 ---
 title: TextResources class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/textresources-class
-sidebar:
-  order: 100
 ---
 
 Manages texts for all EasyQuery Controls visual objects

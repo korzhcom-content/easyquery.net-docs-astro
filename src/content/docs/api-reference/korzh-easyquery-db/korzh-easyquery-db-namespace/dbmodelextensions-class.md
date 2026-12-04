@@ -2,8 +2,6 @@
 title: DbModelExtensions class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodelextensions-class
-sidebar:
-  order: 100
 ---
 
 Contains several DbModel extensions

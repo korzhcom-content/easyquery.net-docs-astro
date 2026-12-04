@@ -2,8 +2,6 @@
 title: TableLinkStoreException class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelinkstoreexception-class
-sidebar:
-  order: 100
 ---
 
 Class LinkStoreException.  Implements the `System.Exception`

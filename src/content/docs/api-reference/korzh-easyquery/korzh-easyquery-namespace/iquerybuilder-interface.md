@@ -2,8 +2,6 @@
 title: IQueryBuilder interface
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/iquerybuilder-interface
-sidebar:
-  order: 100
 ---
 
 Interface IQueryBuilder - represents general-purpose query builder

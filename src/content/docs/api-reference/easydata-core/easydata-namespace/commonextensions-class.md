@@ -1,8 +1,6 @@
 ---
 title: CommonExtensions class
 slug: api-reference/easydata-core/easydata-namespace/commonextensions-class
-sidebar:
-  order: 100
 ---
 
 Useful extension methods for EasyQuery's types
@@ -10,7 +8,7 @@ Useful extension methods for EasyQuery's types
 public static class EasyData.CommonExtensions
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 

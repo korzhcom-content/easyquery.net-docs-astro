@@ -2,8 +2,6 @@
 title: TablePathFinder class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablepathfinder-class
-sidebar:
-  order: 100
 ---
 
 Contains logic for finding path between two tables
@@ -19,7 +17,7 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| TablePathFinder() | `void` |  | 
+| TablePathFinder([TableList](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelist-class) usedTables) | `void` |  | 
 
 
 ### Methods

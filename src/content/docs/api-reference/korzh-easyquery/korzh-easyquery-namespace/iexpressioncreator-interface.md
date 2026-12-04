@@ -2,8 +2,6 @@
 title: IExpressionCreator interface
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/iexpressioncreator-interface
-sidebar:
-  order: 100
 ---
 
 Represents special interface used for definition new (custom) types of expression

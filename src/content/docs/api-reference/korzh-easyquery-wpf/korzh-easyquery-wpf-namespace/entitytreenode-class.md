@@ -2,8 +2,6 @@
 title: EntityTreeNode class
 slug: >-
   api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/entitytreenode-class
-sidebar:
-  order: 100
 ---
 
 Used to add [Korzh.EasyQuery.Wpf.EntityTreeNode.IsChecked](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/entitytreenode-class) property to [Korzh.EasyQuery.Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) objects
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.Wpf.EntityTreeNode
     : INotifyPropertyChanged
 
 ```
-Package: `Korzh.EasyQuery.Wpf` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.Wpf` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WPF.dll`
 

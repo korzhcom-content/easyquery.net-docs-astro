@@ -1,8 +1,6 @@
 ---
 title: ExprList class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/exprlist-class
-sidebar:
-  order: 100
 ---
 
 Represents list of expression objects.

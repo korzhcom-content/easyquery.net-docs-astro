@@ -2,8 +2,6 @@
 title: LookupValueListResolver class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/lookupvaluelistresolver-class
-sidebar:
-  order: 100
 ---
 
 Represents a special case of IValueListResolver which returns the list of values for the lookup fields.  Implements the [Korzh.EasyQuery.Services.IValueListResolver](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ivaluelistresolver-interface)

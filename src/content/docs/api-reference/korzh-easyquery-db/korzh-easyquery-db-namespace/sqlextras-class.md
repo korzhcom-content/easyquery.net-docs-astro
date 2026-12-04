@@ -1,8 +1,6 @@
 ---
 title: SqlExtras class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlextras-class
-sidebar:
-  order: 100
 ---
 
 Represents different extra clauses of SELECT query.
@@ -35,6 +33,6 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Read the SQL extras from JSON (asynchronous way). | 
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Read the SQL extras from JSON (asynchronous way). | 
 | SetClauseByName(`string` propName, `object` propValue) | `void` | Sets one property according to its name and value. | 
-| WriteToJsonAsync(`JsonWriter` writer) | `Task` | Writes the content of SqlExtras object to JSON (asynchronous way). |
+| WriteToJsonAsync(`JsonWriter` writer, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Writes the content of SqlExtras object to JSON (asynchronous way). |

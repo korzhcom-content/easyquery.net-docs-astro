@@ -2,8 +2,6 @@
 title: DataModel.TypeOperatorMap class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-typeoperatormap-class
-sidebar:
-  order: 100
 ---
 
 Represents a map between the types and operators.

@@ -2,8 +2,6 @@
 title: FileModelLoaderSettings class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloadersettings-class
-sidebar:
-  order: 100
 ---
 
 Represents the settings for [Korzh.EasyQuery.Services.FileModelLoader](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloader-class)

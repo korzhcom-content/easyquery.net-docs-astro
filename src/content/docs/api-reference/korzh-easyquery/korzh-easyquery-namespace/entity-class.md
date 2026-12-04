@@ -1,8 +1,6 @@
 ---
 title: Entity class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class
-sidebar:
-  order: 100
 ---
 
 Represents one entity
@@ -43,7 +41,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | FindSubEntity(`string` entityName) | [Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) | Finds a sub-entity in current entity by its name. | 
 | GetFirstLeaf() | [EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) | Gets the first attribute in all attributes and sub-entities of the current entity. | 
 | Hide() | `void` | Hides this entity (turns off UseInConditions, UseInResult and UseInSorting) | 
-| ReadOnePropertyFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one entity property from JSON (asynchronous way) or skips unused. | 
+| ReadOnePropertyFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one entity property from JSON (asynchronous way) or skips unused. | 
 | Scan(`Action`&lt;[Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class)&gt; entityHandler, `Action`&lt;[EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class)&gt; attrHandler, `bool` processRoot = True) | `void` | Scans all child entities and attributes (including this one one) calls entityHandler and attrHanlder delegates (correspondingly) for each of them | 
 | Show() | `void` | Shows this entity (turns on UseInConditions, UseInResult and UseInSorting) | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer) | `Task` | Writes entity's properties to JSON (asynchronous way). |
+| WritePropertiesToJsonAsync(`JsonWriter` writer, `CancellationToken` ct) | `Task` | Writes entity's properties to JSON (asynchronous way). |

@@ -1,8 +1,6 @@
 ---
 title: Query.Error class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/query-error-class
-sidebar:
-  order: 100
 ---
 
 Query exception class.

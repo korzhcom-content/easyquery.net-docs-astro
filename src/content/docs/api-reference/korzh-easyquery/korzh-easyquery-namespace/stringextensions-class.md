@@ -1,8 +1,6 @@
 ---
 title: StringExtensions class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/stringextensions-class
-sidebar:
-  order: 100
 ---
 
 Useful extension methods for strings

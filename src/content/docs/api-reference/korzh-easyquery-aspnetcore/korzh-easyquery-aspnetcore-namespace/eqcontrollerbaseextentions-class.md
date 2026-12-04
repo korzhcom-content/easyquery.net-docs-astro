@@ -2,8 +2,6 @@
 title: EqControllerBaseExtentions class
 slug: >-
   api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-aspnetcore-namespace/eqcontrollerbaseextentions-class
-sidebar:
-  order: 100
 ---
 
 Contains useful expression which allows to build some specific IActionResult objects.
@@ -11,7 +9,7 @@ Contains useful expression which allows to build some specific IActionResult obj
 public static class Korzh.EasyQuery.AspNetCore.EqControllerBaseExtentions
 
 ```
-Package: `Korzh.EasyQuery.AspNetCore` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.AspNetCore` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `net9.0`, `netcoreapp3.1`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.AspNetCore.dll`
 

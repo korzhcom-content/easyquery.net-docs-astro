@@ -1,2 +1,1 @@
 # Microsoft.AspNetCore.Http namespace
-

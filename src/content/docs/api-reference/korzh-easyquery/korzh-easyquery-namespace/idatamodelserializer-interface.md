@@ -2,8 +2,6 @@
 title: IDataModelSerializer interface
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/idatamodelserializer-interface
-sidebar:
-  order: 100
 ---
 
 ```csharp

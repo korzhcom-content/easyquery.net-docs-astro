@@ -2,8 +2,6 @@
 title: DbContextModelExtractor class
 slug: >-
   api-reference/korzh-easyquery-entityframework6/korzh-easyquery-entityframework-namespace/dbcontextmodelextractor-class
-sidebar:
-  order: 100
 ---
 
 Represents a model loader that takes all necessary information from some DbContext object

@@ -1,8 +1,6 @@
 ---
 title: EntityAttrKind enum
 slug: api-reference/easydata-core/easydata-namespace/entityattrkind-enum
-sidebar:
-  order: 100
 ---
 
 Represents an attribute's kind
@@ -11,7 +9,7 @@ public enum EasyData.EntityAttrKind
     : Enum
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 

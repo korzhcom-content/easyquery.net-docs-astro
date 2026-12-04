@@ -2,8 +2,6 @@
 title: IObjectResultSet interface
 slug: >-
   api-reference/korzh-easyquery-linq/korzh-easyquery-services-namespace/iobjectresultset-interface
-sidebar:
-  order: 100
 ---
 
 ```csharp

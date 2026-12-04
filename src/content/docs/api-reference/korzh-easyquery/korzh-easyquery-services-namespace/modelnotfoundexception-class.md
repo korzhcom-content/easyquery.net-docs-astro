@@ -2,8 +2,6 @@
 title: ModelNotFoundException class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/modelnotfoundexception-class
-sidebar:
-  order: 100
 ---
 
 Represents errors that occur during EasyQueryManager's work when  data model is not found.  Implements the `System.Exception`

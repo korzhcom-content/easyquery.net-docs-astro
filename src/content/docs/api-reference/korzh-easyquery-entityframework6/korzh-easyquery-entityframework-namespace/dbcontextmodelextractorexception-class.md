@@ -2,8 +2,6 @@
 title: DbContextModelExtractorException class
 slug: >-
   api-reference/korzh-easyquery-entityframework6/korzh-easyquery-entityframework-namespace/dbcontextmodelextractorexception-class
-sidebar:
-  order: 100
 ---
 
 Represents exception class for [Korzh.EasyQuery.EntityFramework.DbContextModelExtractor](/easyquery/docs/api-reference/korzh-easyquery-entityframework6/korzh-easyquery-entityframework-namespace/dbcontextmodelextractor-class)

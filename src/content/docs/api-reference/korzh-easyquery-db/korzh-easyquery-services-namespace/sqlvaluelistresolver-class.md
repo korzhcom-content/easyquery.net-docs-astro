@@ -2,8 +2,6 @@
 title: SqlValueListResolver class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/sqlvaluelistresolver-class
-sidebar:
-  order: 100
 ---
 
 Represents a value editor which returns the list of values  retrieved from a database with some SQL SELECT statement.  Implements the [Korzh.EasyQuery.Services.IValueListResolver](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ivaluelistresolver-interface)
@@ -20,7 +18,7 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| SqlValueListResolver(`Func`&lt;`DbConnection`&gt; connectionResolver) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Services.SqlValueListResolver](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/sqlvaluelistresolver-class) class. | 
+| SqlValueListResolver(`Func`&lt;`DbConnection`&gt; connectionResolver, `Action`&lt;`DbCommand`&gt; commandTuner) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Services.SqlValueListResolver](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/sqlvaluelistresolver-class) class. | 
 
 
 ### Methods

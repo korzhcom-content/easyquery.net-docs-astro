@@ -1,8 +1,6 @@
 ---
 title: ConditionList class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/conditionlist-class
-sidebar:
-  order: 100
 ---
 
 Represents a list of conditions.

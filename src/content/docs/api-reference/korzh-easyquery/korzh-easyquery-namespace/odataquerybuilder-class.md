@@ -2,8 +2,6 @@
 title: ODataQueryBuilder class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/odataquerybuilder-class
-sidebar:
-  order: 100
 ---
 
 Builds OData expressions

@@ -2,8 +2,6 @@
 title: XmlSerializerFactory class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/xmlserializerfactory-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

@@ -2,8 +2,6 @@
 title: TextAdjustingEventArgs class
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textadjustingeventargs-class
-sidebar:
-  order: 100
 ---
 
 Provides data for different "text adjusting" events in XElement descendants.
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.WinForms.TextAdjustingEventArgs
     : EventArgs
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

@@ -2,8 +2,6 @@
 title: Pages class
 slug: >-
   api-reference/korzh-easyquery-razorui/korzh-easyquery-razorui-namespace/pages-class
-sidebar:
-  order: 100
 ---
 
 Contains the settings for the default pages from EasyQuery Razor UI library
@@ -11,7 +9,7 @@ Contains the settings for the default pages from EasyQuery Razor UI library
 public static class Korzh.EasyQuery.RazorUI.Pages
 
 ```
-Package: `Korzh.EasyQuery.RazorUI` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.RazorUI` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.RazorUi.dll`
 

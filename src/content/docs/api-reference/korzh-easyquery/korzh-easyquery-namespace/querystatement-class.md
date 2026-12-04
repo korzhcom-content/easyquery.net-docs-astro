@@ -1,8 +1,6 @@
 ---
 title: QueryStatement class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/querystatement-class
-sidebar:
-  order: 100
 ---
 
 Represents the result of query builder's work.

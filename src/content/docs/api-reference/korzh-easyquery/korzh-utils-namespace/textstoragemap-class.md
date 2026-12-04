@@ -1,8 +1,6 @@
 ---
 title: TextStorageMap class
 slug: api-reference/korzh-easyquery/korzh-utils-namespace/textstoragemap-class
-sidebar:
-  order: 100
 ---
 
 Stores a map of [Korzh.Utils.TextStorage](/easyquery/docs/api-reference/korzh-easyquery/korzh-utils-namespace/textstorage-class) instanced.

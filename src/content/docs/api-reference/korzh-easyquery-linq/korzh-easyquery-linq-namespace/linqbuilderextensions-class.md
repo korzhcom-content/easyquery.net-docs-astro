@@ -2,8 +2,6 @@
 title: LinqBuilderExtensions class
 slug: >-
   api-reference/korzh-easyquery-linq/korzh-easyquery-linq-namespace/linqbuilderextensions-class
-sidebar:
-  order: 100
 ---
 
 Exposes some extension methods for LINQ querying

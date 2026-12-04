@@ -1,8 +1,6 @@
 ---
 title: ConditionsStore class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/conditionsstore-class
-sidebar:
-  order: 100
 ---
 
 Represents a list of conditions linked to some Query object
@@ -41,6 +39,6 @@ Assembly: `Korzh.EasyQuery.dll`
 | OnAdded([Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) condition, `int` index) | `void` | Called when [added]. | 
 | OnListChange() | `void` | Called when condition list is changed. | 
 | OnRemoved([Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) condition) | `void` | Called on condition removal. | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Reads the list of conditions from JSON (asynchronous way). | 
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Reads the list of conditions from JSON (asynchronous way). | 
 | RemoveItem(`int` index) | `void` | Removes the element at the specified index of the `System.Collections.ObjectModel.Collection'1`. | 
-| WriteToJsonAsync(`JsonWriter` writer) | `Task` | Writes the list of conditions to JSON (asynchronous way). |
+| WriteToJsonAsync(`JsonWriter` writer, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Writes the list of conditions to JSON (asynchronous way). |

@@ -2,8 +2,6 @@
 title: PagedList<T> class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/pagedlist-t--class
-sidebar:
-  order: 100
 ---
 
 Default implementation of `IPagedList` interface

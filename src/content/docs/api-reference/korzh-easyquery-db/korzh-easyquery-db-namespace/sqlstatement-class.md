@@ -2,14 +2,12 @@
 title: SqlStatement class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlstatement-class
-sidebar:
-  order: 100
 ---
 
 Represents the result of performing BuildSQL command.
 ```csharp
 public class Korzh.EasyQuery.Db.SqlStatement
-    : QueryStatement
+    : QueryStatement, ISqlStatement, IQueryStatement
 
 ```
 Package: `Korzh.EasyQuery.Db` (targets: `netstandard2.0`)
@@ -28,6 +26,7 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | BuiltSQL | `string` | Get the text of the genereted SQL statement | 
+| CountSQL | `string` | Gets the text of result SQL statement for count total rows. | 
 | FromClause | `string` | Gets the text of FROM clause. | 
 | GroupClause | `string` | Gets the text of GROUP BY clause. | 
 | HasChunkLimit | `bool` | Gets a value indicating whether the result query statement includes paging (offset/fetch/limit) clauses. | 

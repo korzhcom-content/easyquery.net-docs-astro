@@ -2,8 +2,6 @@
 title: QueryReadWriteOptions class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/queryreadwriteoptions-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

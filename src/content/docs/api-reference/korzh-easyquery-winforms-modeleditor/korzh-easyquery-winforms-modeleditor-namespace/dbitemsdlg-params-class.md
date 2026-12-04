@@ -2,8 +2,6 @@
 title: DbItemsDlg.Params class
 slug: >-
   api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/dbitemsdlg-params-class
-sidebar:
-  order: 100
 ---
 
 Represents different parameters and returned values of [Korzh.EasyQuery.WinForms.ModelEditor.DbItemsDlg](/easyquery/docs/api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/dbitemsdlg-class) dialog
@@ -11,7 +9,7 @@ Represents different parameters and returned values of [Korzh.EasyQuery.WinForms
 public class Korzh.EasyQuery.WinForms.ModelEditor.DbItemsDlg.Params
 
 ```
-Package: `Korzh.EasyQuery.WinForms.ModelEditor` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms.ModelEditor` (targets: `net10.0-windows7.0`, `net461`, `net6.0-windows7.0`, `net8.0-windows7.0`)
 
 Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 
@@ -32,4 +30,5 @@ Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 | Option2 | `bool` | Gets or set the value of option 2. This field can contain different type of options depending on the type of the dialog | 
 | ResultGroup | `object` | Gets the selected group (table or database). | 
 | ResultList | `List`&lt;`object`&gt; | Gets the result list of selected items. | 
-| ResultObject | `object` | Gets the selected object (in case we need only one selected item). |
+| ResultObject | `object` | Gets the selected object (in case we need only one selected item). | 
+| SchemasList | `List`&lt;`string`&gt; | Gets or sets a list of schemas |

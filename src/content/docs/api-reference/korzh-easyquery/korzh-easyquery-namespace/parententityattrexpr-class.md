@@ -2,8 +2,6 @@
 title: ParentEntityAttrExpr class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/parententityattrexpr-class
-sidebar:
-  order: 100
 ---
 
 Represents parent entity attribute expression

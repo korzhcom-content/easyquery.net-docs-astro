@@ -1,8 +1,6 @@
 ---
 title: OperatorGroup class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorgroup-class
-sidebar:
-  order: 100
 ---
 
 Represents a group of operators

@@ -2,8 +2,6 @@
 title: EasyDbResultSet class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/easydbresultset-class
-sidebar:
-  order: 100
 ---
 
 The result set.

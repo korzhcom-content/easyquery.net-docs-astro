@@ -2,8 +2,6 @@
 title: SqlListValueEditor class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/sqllistvalueeditor-class
-sidebar:
-  order: 100
 ---
 
 Represents the list [EasyData.ValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/valueeditor-class).
@@ -41,8 +39,8 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one editor's property from JSON. | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions) | `Task` | Writes the content of the "SQL LIST" value editor to JSON (asynchronous way). | 
+| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one editor's property from JSON. | 
+| WritePropertiesToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions, `CancellationToken` ct) | `Task` | Writes the content of the "SQL LIST" value editor to JSON (asynchronous way). | 
 
 
 ### Static Properties

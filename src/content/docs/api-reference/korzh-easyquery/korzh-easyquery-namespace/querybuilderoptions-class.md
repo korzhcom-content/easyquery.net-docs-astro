@@ -2,8 +2,6 @@
 title: QueryBuilderOptions class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/querybuilderoptions-class
-sidebar:
-  order: 100
 ---
 
 Contains differrent options for QueryBuilder
@@ -28,6 +26,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | --- | --- | --- | 
 | Limit | `long` |  | 
 | Offset | `long` |  | 
+| TimezoneOffset | `int` | Timezone offset (in minutes) for all dates used in the query | 
 | UseParams | `bool` |  | 
 | UseTimezoneOffset | `bool` | Gets or sets a value indicating whether query builder should use the timezone offset when generates date/time values.  The timezone offeset is usually received from the client side. | 
 | UseUtcTime | `bool` | Gets or sets a value indicating whether the query builder will use UTC time zone for all date/time values (like FirstDayOfYear and others). |

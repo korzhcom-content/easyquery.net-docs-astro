@@ -2,8 +2,6 @@
 title: EasyResultSet class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyresultset-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

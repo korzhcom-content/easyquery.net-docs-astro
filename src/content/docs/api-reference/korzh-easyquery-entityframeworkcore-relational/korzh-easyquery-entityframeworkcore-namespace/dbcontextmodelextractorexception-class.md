@@ -2,8 +2,6 @@
 title: DbContextModelExtractorException class
 slug: >-
   api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/dbcontextmodelextractorexception-class
-sidebar:
-  order: 100
 ---
 
 Represents exception class for [Korzh.EasyQuery.EntityFrameworkCore.DbContextModelExtractor](/easyquery/docs/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/dbcontextmodelextractor-class)
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.EntityFrameworkCore.DbContextModelExtractorExceptio
     : Exception
 
 ```
-Package: `Korzh.EasyQuery.EntityFrameworkCore.Relational` (targets: `net5.0`, `netstandard2.0`, `netstandard2.1`)
+Package: `Korzh.EasyQuery.EntityFrameworkCore.Relational` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `net9.0`, `netstandard2.0`, `netstandard2.1`)
 
 Assembly: `Korzh.EasyQuery.EntityFrameworkCore.Relational.dll`
 

@@ -2,8 +2,6 @@
 title: LinqQueryBuilderError class
 slug: >-
   api-reference/korzh-easyquery-linq/korzh-easyquery-linq-namespace/linqquerybuildererror-class
-sidebar:
-  order: 100
 ---
 
 Class LinqQueryBuilderError.

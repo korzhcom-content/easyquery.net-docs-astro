@@ -2,8 +2,6 @@
 title: IDataExportSettings interface
 slug: >-
   api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface
-sidebar:
-  order: 100
 ---
 
 Represents some settings used during exporting operations
@@ -11,7 +9,7 @@ Represents some settings used during exporting operations
 public interface EasyData.Export.IDataExportSettings
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 
@@ -19,14 +17,15 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| BeforeRowAdded | `Func`&lt;[EasyDataRow](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatarow-class), `Func`&lt;[EasyDataRow](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatarow-class), `Task`&gt;, `Task`&gt; |  | 
+| Aggregation | [AggregationSettings](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) |  | 
+| BeforeRowAdded | `Func`&lt;[EasyDataRow](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatarow-class), `BeforeRowAddedCallback`, `CancellationToken`, `Task`&gt; |  | 
+| BeforeRowInsert | `Func`&lt;[EasyDataRow](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatarow-class), `WriteRowFunc`, `CancellationToken`, `Task`&gt; | Gets or sets the callback functions that is called for each exported row before its insertion. | 
 | ColumnFilter | `Func`&lt;[EasyDataCol](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatacol-class), `bool`&gt; | Filter columns during export | 
 | Culture | `CultureInfo` | The culture. | 
 | Description | `string` | The description | 
-| IncludeGrandTotals | `bool` |  | 
-| IncludeSubTotals | `bool` |  | 
-| PreserveFormatting | `bool` | Gets or sets value indicating whether the exporter shoud preserve the formatting in the original value | 
+| PreserveFormatting | `bool` | Gets or sets value indicating whether the exporter should preserve the formatting in the original value | 
 | RowFilter | `Func`&lt;[EasyDataRow](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatarow-class), `bool`&gt; | Filter rows during export | 
+| RowLimit | `int` |  | 
 | ShowColumnNames | `bool` | Gets or sets a value indicating whether column names should be included into export result. | 
 | ShowDatasetInfo | `bool` | Gets or sets value indicating whether title and description will be shown | 
 | Title | `string` | The title |

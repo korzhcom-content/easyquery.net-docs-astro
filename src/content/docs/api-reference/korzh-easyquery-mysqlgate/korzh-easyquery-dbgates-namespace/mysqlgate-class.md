@@ -2,8 +2,6 @@
 title: MySqlGate class
 slug: >-
   api-reference/korzh-easyquery-mysqlgate/korzh-easyquery-dbgates-namespace/mysqlgate-class
-sidebar:
-  order: 100
 ---
 
 Represents DbGate implementation for MySqlGate databases

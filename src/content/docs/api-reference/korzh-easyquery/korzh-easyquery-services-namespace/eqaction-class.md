@@ -2,8 +2,6 @@
 title: EqAction class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/eqaction-class
-sidebar:
-  order: 100
 ---
 
 Defines the constant strings for all possible actions
@@ -19,15 +17,21 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ExportResult | `string` | ExportResult action | 
+| ExportGetResult | `string` | ExportGetResult action | 
+| ExportResult | `string` | ExportResult action (deprecated, use ExportTotal instead) | 
+| ExportStart | `string` | ExportStart action | 
+| ExportStatus | `string` | ExportStatus action | 
+| ExportTotal | `string` | ExportTotal action | 
 | FetchData | `string` | FetchData (former "ExecuteQuery") action | 
 | GetLicenseKey | `string` | GetLicenseKey action | 
+| GetLicenseKey2 | `string` | GetLicenseKey (v2) action | 
 | GetModel | `string` | GetModel action | 
 | GetQuery | `string` | GetQuery action | 
 | GetQueryFile | `string` | GetQueryFile action | 
 | GetQueryList | `string` | GetQueryList action | 
 | GetValueList | `string` | GetValueList action | 
 | NewQuery | `string` | NewQuery action | 
+| PutLicenseKey | `string` | PutLicenseKey action | 
 | RemoveQuery | `string` | RemoveQuery action | 
 | SaveQuery | `string` | SaveQuery action | 
 | SyncQuery | `string` | SyncQuery action | 

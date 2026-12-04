@@ -1,8 +1,6 @@
 ---
 title: EditorTags class
 slug: api-reference/easydata-core/easydata-namespace/editortags-class
-sidebar:
-  order: 100
 ---
 
 Defines the constants for value editors' tags.
@@ -10,7 +8,7 @@ Defines the constants for value editors' tags.
 public static class EasyData.EditorTags
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 
@@ -25,5 +23,6 @@ Assembly: `EasyData.Core.dll`
 | CustomList | `string` | Represents a custom list value editor | 
 | Date | `string` | Represents a date editor | 
 | DateTime | `string` | Represents a date/time editor | 
+| File | `string` | Represents a file value editor | 
 | Text | `string` | Represents a simple text editor | 
 | Time | `string` | Represents a time editor |

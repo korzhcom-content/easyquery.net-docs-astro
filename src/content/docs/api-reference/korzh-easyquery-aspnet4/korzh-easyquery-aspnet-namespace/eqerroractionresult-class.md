@@ -2,8 +2,6 @@
 title: EqErrorActionResult class
 slug: >-
   api-reference/korzh-easyquery-aspnet4/korzh-easyquery-aspnet-namespace/eqerroractionresult-class
-sidebar:
-  order: 100
 ---
 
 Represents a special kind of `System.Web.Mvc.ActionResult` which allows to build an BadRequest (status code 400) response with some extra data  Implements the <seealso cref="T:System.Web.Mvc.ActionResult" />

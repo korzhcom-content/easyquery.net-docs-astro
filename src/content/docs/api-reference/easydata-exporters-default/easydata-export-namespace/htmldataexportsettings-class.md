@@ -2,8 +2,6 @@
 title: HtmlDataExportSettings class
 slug: >-
   api-reference/easydata-exporters-default/easydata-export-namespace/htmldataexportsettings-class
-sidebar:
-  order: 100
 ---
 
 Represents different settings used during exporting to HTML
@@ -12,7 +10,7 @@ public class EasyData.Export.HtmlDataExportSettings
     : BasicDataExportSettings
 
 ```
-Package: `EasyData.Exporters.Default` (targets: `netstandard2.0`)
+Package: `EasyData.Exporters.Default` (targets: `netstandard2.0`, `netstandard2.1`)
 
 Assembly: `EasyData.Exporters.Default.dll`
 
@@ -28,6 +26,7 @@ Assembly: `EasyData.Exporters.Default.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
+| AddBOM | `bool` | Gets or sets a value indicating whether we should add BOM at the beginning of the result stream. | 
 | FixHtmlTags | `bool` | Gets or sets a value indicating whether HTML tags (such as p, ol, ul, li, etc) must be converted to plain text during the export. | 
 | FontFamily | `string` | Sets the font family. | 
 | FontSize | `int` | Sets the size of the font. | 

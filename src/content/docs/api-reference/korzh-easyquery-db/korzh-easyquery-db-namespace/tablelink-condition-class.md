@@ -2,8 +2,6 @@
 title: TableLink.Condition class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelink-condition-class
-sidebar:
-  order: 100
 ---
 
 Represents linking condition

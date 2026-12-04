@@ -2,8 +2,6 @@
 title: DateTimeXElement.Creator class
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/datetimexelement-creator-class
-sidebar:
-  order: 100
 ---
 
 Implements XElement.ICreator interface for [Korzh.EasyQuery.WinForms.DateTimeXElement](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/datetimexelement-class) class
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.WinForms.DateTimeXElement.Creator
     : XElement.ICreator
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

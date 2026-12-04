@@ -2,8 +2,6 @@
 title: Globals class
 slug: >-
   api-reference/korzh-easyquery-razorui/korzh-easyquery-razorui-namespace/globals-class
-sidebar:
-  order: 100
 ---
 
 This file contains some global variables used in Korzh.EasyQuery.RazorUI library (scripts and styles versions mainly)
@@ -11,7 +9,7 @@ This file contains some global variables used in Korzh.EasyQuery.RazorUI library
 public static class Korzh.EasyQuery.RazorUI.Globals
 
 ```
-Package: `Korzh.EasyQuery.RazorUI` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.RazorUI` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.RazorUi.dll`
 

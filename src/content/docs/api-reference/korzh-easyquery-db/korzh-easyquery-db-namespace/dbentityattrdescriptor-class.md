@@ -2,8 +2,6 @@
 title: DbEntityAttrDescriptor class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbentityattrdescriptor-class
-sidebar:
-  order: 100
 ---
 
 ```csharp
@@ -19,12 +17,16 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| DbEntityAttrDescriptor([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parent, `string` expr, `Table[]` tables) | `void` |  | 
-| DbEntityAttrDescriptor([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parent, [EntityAttrKind](/easyquery/docs/api-reference/easydata-core/easydata-namespace/entityattrkind-enum) kind, `string` expr, `Table[]` tables) | `void` |  | 
+| DbEntityAttrDescriptor() | `void` |  | 
+| DbEntityAttrDescriptor([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parentEntity) | `void` |  | 
+| DbEntityAttrDescriptor([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parentEntity, `string` fieldName, [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) table) | `void` |  | 
+| DbEntityAttrDescriptor([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parentEntity, [EntityAttrKind](/easyquery/docs/api-reference/easydata-core/easydata-namespace/entityattrkind-enum) kind, `string` expr, [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) table) | `void` |  | 
 
 
 ### Properties
 
 | Name | Type | Description | 
 | --- | --- | --- | 
+| Table1 | [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) |  | 
+| Table2 | [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) |  | 
 | Tables | `List`&lt;[Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class)&gt; |  |

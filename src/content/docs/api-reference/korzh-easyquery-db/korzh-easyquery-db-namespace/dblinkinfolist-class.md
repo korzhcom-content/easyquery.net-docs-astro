@@ -2,8 +2,6 @@
 title: DbLinkInfoList class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dblinkinfolist-class
-sidebar:
-  order: 100
 ---
 
 Represents the list of [Korzh.EasyQuery.Db.DbLinkInfo](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dblinkinfo-class) objects

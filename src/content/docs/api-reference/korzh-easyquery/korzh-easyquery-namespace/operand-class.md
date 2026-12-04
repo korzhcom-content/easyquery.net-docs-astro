@@ -1,8 +1,6 @@
 ---
 title: Operand class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/operand-class
-sidebar:
-  order: 100
 ---
 
 Represents one operand in some operator's expression
@@ -40,7 +38,7 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Reads all operand's properties from JSON (asynchronous way). | 
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Reads all operand's properties from JSON (asynchronous way). | 
 | SetEditorWithoutChecking([ValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/valueeditor-class) editor) | `void` | Sets editor without adding it to model. | 
 | ToString() | `string` | Returns a `System.String` that represents this instance. | 
-| WriteToJsonAsync(`JsonWriter` writer) | `Task` | Writes operand's content to JSON (asynchronous way). |
+| WriteToJsonAsync(`JsonWriter` writer, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Writes operand's content to JSON (asynchronous way). |

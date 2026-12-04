@@ -2,8 +2,6 @@
 title: DbItemType enum
 slug: >-
   api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/dbitemtype-enum
-sidebar:
-  order: 100
 ---
 
 Represents the type of items shown in dialogs
@@ -12,7 +10,7 @@ public enum Korzh.EasyQuery.WinForms.ModelEditor.DbItemType
     : Enum
 
 ```
-Package: `Korzh.EasyQuery.WinForms.ModelEditor` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms.ModelEditor` (targets: `net10.0-windows7.0`, `net461`, `net6.0-windows7.0`, `net8.0-windows7.0`)
 
 Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 

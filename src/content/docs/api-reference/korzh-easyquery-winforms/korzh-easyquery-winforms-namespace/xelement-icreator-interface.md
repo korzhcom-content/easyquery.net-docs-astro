@@ -2,8 +2,6 @@
 title: XElement.ICreator interface
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/xelement-icreator-interface
-sidebar:
-  order: 100
 ---
 
 Internal interface used for definition new (custom) types of row elements
@@ -11,7 +9,7 @@ Internal interface used for definition new (custom) types of row elements
 public interface Korzh.EasyQuery.WinForms.XElement.ICreator
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

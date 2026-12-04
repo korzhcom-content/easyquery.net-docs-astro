@@ -2,8 +2,6 @@
 title: QueryColumnChangingEventArgs class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumnchangingeventargs-class
-sidebar:
-  order: 100
 ---
 
 Provides data for [Korzh.EasyQuery.Query.ColumnsChanging](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) event
