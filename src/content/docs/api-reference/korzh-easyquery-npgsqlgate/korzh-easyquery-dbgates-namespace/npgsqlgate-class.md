@@ -2,8 +2,6 @@
 title: NpgSqlGate class
 slug: >-
   api-reference/korzh-easyquery-npgsqlgate/korzh-easyquery-dbgates-namespace/npgsqlgate-class
-sidebar:
-  order: 100
 ---
 
 Represents DbGate implementation for NpgSql databases

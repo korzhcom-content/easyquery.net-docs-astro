@@ -2,8 +2,6 @@
 title: IValueListResolver interface
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ivaluelistresolver-interface
-sidebar:
-  order: 100
 ---
 
 Represents a type used to get the list of values by some "list" value editor.

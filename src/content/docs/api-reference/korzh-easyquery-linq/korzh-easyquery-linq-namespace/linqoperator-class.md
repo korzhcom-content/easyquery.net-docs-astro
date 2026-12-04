@@ -2,8 +2,6 @@
 title: LinqOperator class
 slug: >-
   api-reference/korzh-easyquery-linq/korzh-easyquery-linq-namespace/linqoperator-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

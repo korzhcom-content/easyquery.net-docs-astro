@@ -2,8 +2,6 @@
 title: ResultSetPortion class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/resultsetportion-class
-sidebar:
-  order: 100
 ---
 
 Represents a portion of result set to return

@@ -2,8 +2,6 @@
 title: License class
 slug: >-
   api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-aspnetcore-namespace/license-class
-sidebar:
-  order: 100
 ---
 
 Static class that allows you to set the license key for EasyQuery.
@@ -11,7 +9,7 @@ Static class that allows you to set the license key for EasyQuery.
 public static class Korzh.EasyQuery.AspNetCore.License
 
 ```
-Package: `Korzh.EasyQuery.AspNetCore` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.AspNetCore` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `net9.0`, `netcoreapp3.1`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.AspNetCore.dll`
 

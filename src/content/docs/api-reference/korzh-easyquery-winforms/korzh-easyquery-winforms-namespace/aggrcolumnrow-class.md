@@ -2,8 +2,6 @@
 title: AggrColumnRow class
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/aggrcolumnrow-class
-sidebar:
-  order: 100
 ---
 
 The class defines the aggregate function rows for the [Korzh.EasyQuery.WinForms.ColumnsPanel](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/columnspanel-class).
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.WinForms.AggrColumnRow
     : SimpleColumnRow
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

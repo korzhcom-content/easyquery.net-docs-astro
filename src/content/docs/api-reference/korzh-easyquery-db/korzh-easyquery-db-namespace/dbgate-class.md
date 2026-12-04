@@ -1,8 +1,6 @@
 ---
 title: DbGate class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbgate-class
-sidebar:
-  order: 100
 ---
 
 Represents base class which allows to get DB structure information availble for some connection

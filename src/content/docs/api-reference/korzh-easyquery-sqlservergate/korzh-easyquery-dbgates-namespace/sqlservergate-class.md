@@ -2,8 +2,6 @@
 title: SqlServerGate class
 slug: >-
   api-reference/korzh-easyquery-sqlservergate/korzh-easyquery-dbgates-namespace/sqlservergate-class
-sidebar:
-  order: 100
 ---
 
 Represents [Korzh.EasyQuery.Db.DbGate](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbgate-class) implementation for MS SQL databases

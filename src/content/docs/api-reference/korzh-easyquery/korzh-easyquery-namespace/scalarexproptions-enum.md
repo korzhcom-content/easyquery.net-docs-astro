@@ -1,8 +1,6 @@
 ---
 title: ScalarExprOptions enum
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/scalarexproptions-enum
-sidebar:
-  order: 100
 ---
 
 Different options used during processing of scalar values
@@ -20,7 +18,8 @@ Assembly: `Korzh.EasyQuery.dll`
 | Name | Value | Description | 
 | --- | --- | --- | 
 | Empty | `0` | Empty set of options | 
-| CaseInsensative | `1` | We must apply Lower (or similar) function to result value to make any string comparision case-insensative | 
+| CaseInsensative | `1` |  | 
+| CaseInsensitive | `1` | We must apply Lower (or similar) function to result value to make any string comparision case-insensative | 
 | Parameterized | `2` | All values will be converted into parameters | 
 | Quoting | `4` | We need to consider quoting | 
 | Default | `4` | The default value | 

@@ -1,8 +1,6 @@
 ---
 title: DbOperator class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dboperator-class
-sidebar:
-  order: 100
 ---
 
 Represents a logical expression or "predicate". For example: "less than", "is equal to", "starts with".

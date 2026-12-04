@@ -1,8 +1,6 @@
 ---
 title: AggrFunctionList class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/aggrfunctionlist-class
-sidebar:
-  order: 100
 ---
 
 Represents the list of [Korzh.EasyQuery.AggrFunction](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/aggrfunction-class) objects

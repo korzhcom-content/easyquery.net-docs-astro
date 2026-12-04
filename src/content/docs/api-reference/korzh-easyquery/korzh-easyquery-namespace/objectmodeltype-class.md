@@ -1,8 +1,6 @@
 ---
 title: ObjectModelType class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/objectmodeltype-class
-sidebar:
-  order: 100
 ---
 
 Represents a vertex of the entity graph defined in `Korzh.EasyQuery.Linq.Graph`.  Used in [Korzh.EasyQuery.DataModel.LoadFromContext(System.Type)](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) method

@@ -2,8 +2,6 @@
 title: EdmxFileModelLoader class
 slug: >-
   api-reference/korzh-easyquery-entityframework6/korzh-easyquery-services-namespace/edmxfilemodelloader-class
-sidebar:
-  order: 100
 ---
 
 Represents a IModelLoader implementation which allows to load  the model from an EDMX file  Implements the [Korzh.EasyQuery.Services.IModelLoader](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/imodelloader-interface).
@@ -27,4 +25,4 @@ Assembly: `Korzh.EasyQuery.EntityFramework6.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| LoadModelAsync([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `string` modelId) | `Task`&lt;`bool`&gt; | Loads the model from the EDMX file.  NB: The model ID is not actually taking into account  since the model is defined by a concrete EDMX file. |
+| LoadModelAsync([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `string` modelId, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task`&lt;`bool`&gt; | Loads the model from the EDMX file.  NB: The model ID is not actually taking into account  since the model is defined by a concrete EDMX file. |

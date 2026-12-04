@@ -2,8 +2,6 @@
 title: EasyQueryServicesBuilder class
 slug: >-
   api-reference/korzh-easyquery/microsoft-extensions-dependencyinjection-namespace/easyqueryservicesbuilder-class
-sidebar:
-  order: 100
 ---
 
 A special class which is used during EasyQuery services registration in DI.

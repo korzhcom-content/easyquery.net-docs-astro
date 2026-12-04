@@ -1,8 +1,6 @@
 ---
 title: DataModel.Error class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-error-class
-sidebar:
-  order: 100
 ---
 
 Exception class for data model errors

@@ -2,8 +2,6 @@
 title: DbQueryBuilder class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbquerybuilder-class
-sidebar:
-  order: 100
 ---
 
 Lets you build SQL commands based on [Korzh.EasyQuery.Db.DbQuery](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbquery-class) object
@@ -41,7 +39,6 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | Model | [DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) | Gets the model. An instance of [Korzh.EasyQuery.DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) class or one of its descendants (for example DbModel) | 
 | Options | [QueryBuilderOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querybuilderoptions-class) | Gets or sets the builder's options. | 
 | Query | [DbQuery](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbquery-class) | Gets the query object associated with the builder. | 
-| QueryParams | [QueryParamList](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparamlist-class) | Gets the list of query parameters (for parameterized queries) | 
 | Result | [QueryStatement](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querystatement-class) | QueryBuilder result. | 
 | StatementType | `Type` | Gets the the statement type. | 
 
@@ -58,13 +55,12 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | Build() | `bool` | Builds the query and stores the result in the [Korzh.EasyQuery.Db.DbQueryBuilder.Result](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbquerybuilder-class) property.  The result could be some SQL statement or and an IQueryable object created by LINQ query builder. | 
-| CalcScalarExpr([Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) cnd, `string` value, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, [ScalarExprOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/scalarexproptions-enum) exprOptions) | `string` | Calculates the scalar value and returns SQL (or other query language) expression.  This function replaces all macros with their real values first and then call [Korzh.EasyQuery.Db.DbQueryBuilder.ProcessScalarValue(Korzh.EasyQuery.Condition,System.String,EasyData.DataType,Korzh.EasyQuery.ScalarExprOptions)](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbquerybuilder-class) method to get the result. | 
+| CalcScalarExpr([Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) cnd, `string` value, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, [ScalarExprOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/scalarexproptions-enum) exprOptions, `int` number = 0) | `string` | Calculates the scalar value and returns SQL (or other query language) expression.  This function replaces all macros with their real values first and then call [Korzh.EasyQuery.Db.DbQueryBuilder.ProcessScalarValue(Korzh.EasyQuery.Condition,System.String,EasyData.DataType,Korzh.EasyQuery.ScalarExprOptions,System.Int32)](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbquerybuilder-class) method to get the result. | 
 | GetGroupByExpr([QueryColumn](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) column, [SqlFormats](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class) formats) | `string` | Gets the column's expression using in GROUP BY clause. | 
-| GetOrderByExpr([QueryColumn](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) column, [SqlFormats](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class) formats) | `string` | Gets the columns expression for ORDER BY clause. | 
+| GetOrderByExpr([QueryColumn](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) column, `int` colNum, [SqlFormats](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class) formats) | `string` | Gets the columns expression for ORDER BY clause. | 
 | GetParamExpr(`string` id) | `string` | Gets the parameter expression. | 
 | GetSelectExpr([QueryColumn](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) column, [SqlFormats](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class) formats) | `string` | Gets the columns expression for SELECT clause. | 
-| ProcessDefaultMacros(`StringBuilder` sb, `bool` quoting = False) | `void` | Processes the default macros such as ${{Today}}, ${{True}} and others. | 
+| ProcessFunctions(`StringBuilder` sb) | `void` | Processes the functions | 
 | ProcessMacros([Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) cnd, `StringBuilder` sb, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, [ScalarExprOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/scalarexproptions-enum) exprOptions) | `void` | Processes the macro values (both user-defined and default) | 
-| ProcessScalarValue([Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) cnd, `string` value, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, [ScalarExprOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/scalarexproptions-enum) exprOptions) | `string` | Processes the scalar value and returns SQL (or other query language) expression. | 
-| ResetParamsIfNeeded() | `void` | Reset the list of parameters if its necessary | 
-| SetExtraParams([QueryParamList](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparamlist-class) extraParams) | `void` | Sets the list of extra parameters (mainly for sub-queries) |
+| ProcessScalarValue([Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) cnd, `string` value, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, [ScalarExprOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/scalarexproptions-enum) exprOptions, `int` number = 0) | `string` | Processes the scalar value and returns SQL (or other query language) expression. | 
+| ResetGeneratedParams() | `void` | Reset the list of parameters if its necessary |

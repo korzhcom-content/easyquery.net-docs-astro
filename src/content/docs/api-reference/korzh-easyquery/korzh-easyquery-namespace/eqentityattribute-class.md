@@ -2,8 +2,6 @@
 title: EqEntityAttribute class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/eqentityattribute-class
-sidebar:
-  order: 100
 ---
 
 Provides a general-purpose attribute that lets you specify different options for entity classes.

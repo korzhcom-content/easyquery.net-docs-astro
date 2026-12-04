@@ -2,8 +2,6 @@
 title: ColumnsPanel.EditModeKind enum
 slug: >-
   api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/columnspanel-editmodekind-enum
-sidebar:
-  order: 100
 ---
 
 Represents different types of modifications in query columns panel available for users.
@@ -12,7 +10,7 @@ public enum Korzh.EasyQuery.Wpf.ColumnsPanel.EditModeKind
     : Enum
 
 ```
-Package: `Korzh.EasyQuery.Wpf` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.Wpf` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WPF.dll`
 

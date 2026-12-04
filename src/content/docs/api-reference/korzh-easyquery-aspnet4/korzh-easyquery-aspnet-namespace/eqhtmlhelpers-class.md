@@ -2,8 +2,6 @@
 title: EqHtmlHelpers class
 slug: >-
   api-reference/korzh-easyquery-aspnet4/korzh-easyquery-aspnet-namespace/eqhtmlhelpers-class
-sidebar:
-  order: 100
 ---
 
 Extension methods for generating query panel and paging placeholders.

@@ -2,8 +2,6 @@
 title: EasyQueryServicesBuilderExtentionsDataExport class
 slug: >-
   api-reference/korzh-easyquery-dataexport/microsoft-extensions-dependencyinjection-namespace/easyqueryservicesbuilderextentionsdataexport-class
-sidebar:
-  order: 100
 ---
 
 Contains data export extentions for [Microsoft.Extensions.DependencyInjection.EasyQueryServicesBuilder](/easyquery/docs/api-reference/korzh-easyquery/microsoft-extensions-dependencyinjection-namespace/easyqueryservicesbuilder-class) class.
@@ -11,7 +9,7 @@ Contains data export extentions for [Microsoft.Extensions.DependencyInjection.Ea
 public static class Microsoft.Extensions.DependencyInjection.EasyQueryServicesBuilderExtentionsDataExport
 
 ```
-Package: `Korzh.EasyQuery.DataExport` (targets: `netstandard2.0`)
+Package: `Korzh.EasyQuery.DataExport` (targets: `netstandard2.0`, `netstandard2.1`)
 
 Assembly: `Korzh.EasyQuery.DataExport.dll`
 

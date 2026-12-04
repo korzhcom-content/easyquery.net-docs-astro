@@ -2,8 +2,6 @@
 title: AggrFuncExpr.ArgStore class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/aggrfuncexpr-argstore-class
-sidebar:
-  order: 100
 ---
 
 Represents the list of aggregate function arguments

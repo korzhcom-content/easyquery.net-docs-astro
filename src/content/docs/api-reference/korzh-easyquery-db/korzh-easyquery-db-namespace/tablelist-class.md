@@ -1,8 +1,6 @@
 ---
 title: TableList class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelist-class
-sidebar:
-  order: 100
 ---
 
 Represents list of the [Korzh.EasyQuery.Db.Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) objects.
@@ -31,8 +29,10 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | AddRange(`IEnumerable`&lt;[Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class)&gt; tables, `bool` skipExisting = False) | `void` | Adds the range of tables | 
 | ClearItems() | `void` |  | 
 | CopyFrom([TableList](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelist-class) tables) | `void` | Copies tables from another list. | 
+| Find(`string` aliasOrName) | [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) | Finds the [Korzh.EasyQuery.Db.Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) object by its alias or name. | 
 | FindByAlias(`string` alias) | [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) | Finds the [Korzh.EasyQuery.Db.Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) object by its alias. | 
 | FindByName(`string` name) | [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) | Finds the [Korzh.EasyQuery.Db.Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) object by its name. | 
+| FindBySchemaAndName(`string` schema, `string` name) | [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) | Finds the [Korzh.EasyQuery.Db.Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) object by its schema and name. | 
 | GetCommaText() | `string` | Gets the string whcih contains comma separated list of tables | 
 | GetUniqueAlias(`string` baseName) | `string` | Generates an unique [Korzh.EasyQuery.Db.Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) object alias by some base name | 
 | InsertItem(`int` index, [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) item) | `void` |  | 

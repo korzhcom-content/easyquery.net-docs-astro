@@ -1,8 +1,6 @@
 ---
 title: QueryParam class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparam-class
-sidebar:
-  order: 100
 ---
 
 Represents one parameter in parametrized query statement
@@ -20,7 +18,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | --- | --- | --- | 
 | QueryParam() | `void` | Initializes a new instance of the [Korzh.EasyQuery.QueryParam](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparam-class) class. | 
 | QueryParam([QueryParam](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparam-class) src) | `void` | Initializes a new instance of the [Korzh.EasyQuery.QueryParam](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparam-class) class. | 
-| QueryParam(`string` id, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, `string` value, `bool` generated) | `void` | Initializes a new instance of the [Korzh.EasyQuery.QueryParam](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparam-class) class. | 
+| QueryParam(`string` id, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, `string` value) | `void` | Initializes a new instance of the [Korzh.EasyQuery.QueryParam](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparam-class) class. | 
 
 
 ### Properties

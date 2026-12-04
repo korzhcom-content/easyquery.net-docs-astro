@@ -1,8 +1,6 @@
 ---
 title: EdgeInfo class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/edgeinfo-class
-sidebar:
-  order: 100
 ---
 
 Represents edges for entity graph defined in some [Korzh.EasyQuery.ObjectGraph`1](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/objectgraph-t--class) object

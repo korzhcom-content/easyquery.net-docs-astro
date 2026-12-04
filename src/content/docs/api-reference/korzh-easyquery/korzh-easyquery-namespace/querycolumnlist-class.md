@@ -1,8 +1,6 @@
 ---
 title: QueryColumnList class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumnlist-class
-sidebar:
-  order: 100
 ---
 
 Represents a list of columns.

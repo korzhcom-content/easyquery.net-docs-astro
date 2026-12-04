@@ -2,8 +2,6 @@
 title: TableLinkType enum
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelinktype-enum
-sidebar:
-  order: 100
 ---
 
 Type of the link (inner, outer left, outer right or full)
@@ -25,4 +23,5 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | Right | `2` | Right outer join. | 
 | Full | `3` | Full join. | 
 | Cross | `4` | Cross join. | 
-| CrossApply | `5` | Cross apply |
+| CrossApply | `5` | Cross apply | 
+| Junction | `11` | A junction link |

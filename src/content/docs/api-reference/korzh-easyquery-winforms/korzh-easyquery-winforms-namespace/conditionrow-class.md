@@ -2,8 +2,6 @@
 title: ConditionRow class
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/conditionrow-class
-sidebar:
-  order: 100
 ---
 
 Represents one row in [Korzh.EasyQuery.Query](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) object.
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.WinForms.ConditionRow
     : XRow
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

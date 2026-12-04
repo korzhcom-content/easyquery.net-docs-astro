@@ -1,8 +1,6 @@
 ---
 title: QueryColumnStore class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumnstore-class
-sidebar:
-  order: 100
 ---
 
 Represents list of result columns.
@@ -60,8 +58,8 @@ Assembly: `Korzh.EasyQuery.dll`
 | IsColumnsChangeAccepted([ChangeType](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/changetype-enum) what, [QueryColumn](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) column, `int` info) | `bool` | Calls ColumnsChanging event and return boolean value that indicates whether the change is accepted. | 
 | LoadFromXmlReader(`XmlReader` reader) | `void` | Loads the column list using `System.Xml.XmlReader` object. | 
 | Move(`int` index, `int` newIndex) | `void` | Moves the specified index of the current. | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Loads the column list using `Newtonsoft.Json.JsonReader` object (asynchronous way). | 
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Loads the column list using `Newtonsoft.Json.JsonReader` object (asynchronous way). | 
 | RemoveItem(`int` index) | `void` | Removes the element at the specified index of the `System.Collections.ObjectModel.Collection'1`. | 
 | ResyncSortingList(`bool` changeInnerIndex) | `void` | Resynchronizes the sorting list of columns correspondingly to their order. | 
 | SaveToXmlWriter(`XmlWriter` writer, `string` tagName) | `void` | Saves the column list to XML. | 
-| WriteToJsonAsync(`JsonWriter` writer) | `Task` | Saves the column list using `Newtonsoft.Json.JsonWriter` object (asynchronous way). |
+| WriteToJsonAsync(`JsonWriter` writer, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Saves the column list using `Newtonsoft.Json.JsonWriter` object (asynchronous way). |

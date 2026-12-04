@@ -2,8 +2,6 @@
 title: DbEntityAttrXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbentityattrxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

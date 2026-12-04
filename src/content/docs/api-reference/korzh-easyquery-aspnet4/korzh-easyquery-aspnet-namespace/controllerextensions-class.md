@@ -2,8 +2,6 @@
 title: ControllerExtensions class
 slug: >-
   api-reference/korzh-easyquery-aspnet4/korzh-easyquery-aspnet-namespace/controllerextensions-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

@@ -2,8 +2,6 @@
 title: OdpCoreGate class
 slug: >-
   api-reference/korzh-easyquery-odpcoregate/korzh-easyquery-dbgates-namespace/odpcoregate-class
-sidebar:
-  order: 100
 ---
 
 Represents DbGate implementation for Oracle Data Provider for .NET  Implements the [Korzh.EasyQuery.Db.DbGate](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbgate-class)

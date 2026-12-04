@@ -1,8 +1,6 @@
 ---
 title: DbLinkInfo class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dblinkinfo-class
-sidebar:
-  order: 100
 ---
 
 Represents a structure that contains information about some link between two database tables

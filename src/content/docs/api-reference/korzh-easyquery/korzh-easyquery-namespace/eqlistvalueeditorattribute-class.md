@@ -2,8 +2,6 @@
 title: EqListValueEditorAttribute class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/eqlistvalueeditorattribute-class
-sidebar:
-  order: 100
 ---
 
 Assigns a "List" value editor for an entity member.
@@ -29,7 +27,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | --- | --- | --- | 
 | Id | `string` | Gets or sets the ID of list value editor  It might be necessary to preserve the same value editor's ID between consequent HTTP requests. | 
 | ListName | `string` | Gets the name of the list. | 
-| LookupDisplayOrder | [SortDirection](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/sortdirection-enum) | Gets or sets the order of the lookup values. | 
+| LookupDisplayOrder | [SortDirection](/easyquery/docs/api-reference/easydata-core/easydata-namespace/sortdirection-enum) | Gets or sets the order of the lookup values. | 
 | LookupDisplayProperty | `string` | Gets or sets the name of the property in the lookup entity from which we get the textual values to show to the users. | 
 | SQL | `string` | Gets or sets the SQL | 
 

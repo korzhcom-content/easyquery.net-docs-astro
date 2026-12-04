@@ -2,8 +2,6 @@
 title: DbOperatorXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dboperatorxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

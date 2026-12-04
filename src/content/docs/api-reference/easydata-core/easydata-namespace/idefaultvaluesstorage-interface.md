@@ -1,8 +1,6 @@
 ---
 title: IDefaultValuesStorage interface
 slug: api-reference/easydata-core/easydata-namespace/idefaultvaluesstorage-interface
-sidebar:
-  order: 100
 ---
 
 Represents a storage of default values
@@ -10,7 +8,7 @@ Represents a storage of default values
 public interface EasyData.IDefaultValuesStorage
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 

@@ -2,8 +2,6 @@
 title: ConstListValueEditorXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/constlistvalueeditorxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

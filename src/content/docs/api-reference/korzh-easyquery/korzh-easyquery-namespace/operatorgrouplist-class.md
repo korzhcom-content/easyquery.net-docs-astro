@@ -2,8 +2,6 @@
 title: OperatorGroupList class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorgrouplist-class
-sidebar:
-  order: 100
 ---
 
 Represents list of operator groups

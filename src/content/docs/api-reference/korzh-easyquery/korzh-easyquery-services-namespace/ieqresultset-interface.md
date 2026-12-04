@@ -2,11 +2,9 @@
 title: IEqResultSet interface
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ieqresultset-interface
-sidebar:
-  order: 100
 ---
 
-Represents a type used to store the result set of the query execution.
+Represents a storage for a result data set created after a query execution.
 ```csharp
 public interface Korzh.EasyQuery.Services.IEqResultSet
     : IEasyDataResultSet, IDisposable

@@ -2,8 +2,6 @@
 title: TableXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablexmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

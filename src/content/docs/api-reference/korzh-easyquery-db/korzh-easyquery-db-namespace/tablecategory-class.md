@@ -2,8 +2,6 @@
 title: TableCategory class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablecategory-class
-sidebar:
-  order: 100
 ---
 
 Represents a category of tables

@@ -1,8 +1,6 @@
 ---
 title: SqlFormats class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class
-sidebar:
-  order: 100
 ---
 
 Represents different formats of SQL statements.
@@ -35,6 +33,7 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | --- | --- | --- | 
 | AlphaAlias | `bool` | Gets or sets a value indicating whether column alias should have only "alpha" symbols. | 
 | AlwaysQuote | `bool` | Determines whether columns and tables should be always quoted in SQL. | 
+| AutoOuterJoins | `bool` | When <c>true</c> the builder will automatically convert an INNER join to OUTER one  if the previous joins in the query were also OUTER (to prevent records missing) | 
 | BracketJoins | `bool` | Gets or sets a value indicating whether `Korzh.EasyQuery` must bracket joins in result SQL statement. | 
 | DateFormat | `string` | Gets or sets the format of date constant values in generated SQL statements. | 
 | DateTimeFormat | `string` | Gets or sets the format of date/time constant values in generated SQL statements. | 
@@ -53,19 +52,21 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | LowerFuncName | `string` | Gets or sets the name of the LOWER function. | 
 | MaxIdentLen | `int` | Gets or sets a maximum length of identifiers (e.g. table or column aliases) in generated queries. 0 - means that this options is ignored | 
 | MoneySuffix | `string` | Gets or sets the suffix for the values with "money" or "currency" types. | 
+| NeedOrderByForPaging | `bool` | Gets or sets the value indicating whether we need to add the ORDER BY clause when the SQL contains paging directives (LIMIT, OFFSET, etc.) | 
 | OrderByStyle | [OrderByStyles](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/orderbystyles-enum) | Gets or sets the style of ORDER BY clause. | 
 | ParameterPrefix | `string` | Gets or sets the prefix symbol which precedes the parameter names in generated SQL statement.  Usually it's '@' symbol but for some databases it must be set to ':' | 
 | PrefixUnicodeConsts | `bool` | Gets or sets a value indicating whether SQL generator should add 'N' prefix before string constants with Unicode characters | 
 | QuoteBool | `bool` | Gets or sets a value indicating whether currently used SQL syntax requires to quote the boolean values. | 
-| QuoteColumnAlias | `bool` | Gets or sets a value indicating whether all columns aliases must be quotes in result SQL. | 
+| QuoteColumnAlias | `bool` | Gets or sets the value indicating whether all columns aliases must be quotes in result SQL. | 
 | QuoteTime | `bool` | Gets or sets a value indicating whether currently used SQL syntax requires to quote the date and time values. | 
 | RecordCountTemplate | `string` | Gets or sets template clause for count records (default value depends on database). | 
 | RowNumberAlias | `string` | Gets or sets the alias for ROW_NUMBER column.  This option is used only when LegacyPaging is turned on. | 
+| SqlFunctions | `IDictionary`&lt;`string`, `string`&gt; | Gets the dictionary of most common SQL functions.  The key in each entry of this dictionary is a function name used in EasyQuery expressions.  The value is the function template with $1, $2, etc used as function parameters | 
 | SqlQuote1 | `Char` | Gets or sets the left quote symbol (double-quote by default). | 
 | SqlQuote2 | `Char` | Gets or sets the right quote symbol (double-quote by default). | 
-| SupportHashJoin | `bool` | Gets or sets a value indicating wether DB supports (LEFT | INNER | RIGHT) HASH JOINs | 
+| SupportHashJoin | `bool` | Gets or sets a value indicating whether the DB supports (LEFT | INNER | RIGHT) HASH JOINs | 
 | SupportPaging | `bool` | Gets or sets a value indicating whether paging commands (like OFFSET/FETCH) are supported. | 
-| SupportRightJoin | `bool` | Gets or sets a value indicating wether DB supports RIGHT JOINs. | 
+| SupportRightJoin | `bool` | Gets or sets a value indicating whether DB supports RIGHT JOINs. | 
 | TimeFormat | `string` | Gets or sets the format of time constant values used in generated SQL statements. | 
 | TrueValue | `string` | Gets or sets the text used for "True" value in SQL expressions. | 
 | UseAsInFrom | `bool` | Gets or sets a value indicating whether we must add AS conjuction between table name and alias in the FROM clause. | 
@@ -81,6 +82,7 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
+| AddDefaultSqlFunctions() | `void` |  | 
 | CopyFrom([SqlFormats](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class) source) | `void` | Copies the formats from another formats object. | 
 | CopyFromCore([SqlFormats](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class) source) | `void` | Copies all formats from some [Korzh.EasyQuery.Db.SqlFormats](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class) object. | 
 | Equals(`object` obj) | `bool` | Determines whether the specified `System.Object` is equal to this instance. | 
@@ -97,6 +99,13 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | SetDefaultFormats([FormatType](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/formattype-enum) formatType) | `void` | Sets the default formats for different types of databases. | 
 | WriteContentToJsonAsync(`JsonWriter` writer) | `Task` | Saves the properties of QueryFormats to JSON (asynchronous way). | 
 | WriteToJsonAsync(`JsonWriter` writer) | `Task` | Saves QueryFormats to JSON (asynchronous way).  Calls [Korzh.EasyQuery.Db.SqlFormats.WriteContentToJsonAsync(Newtonsoft.Json.JsonWriter)](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class) function. | 
+
+
+### Static Fields
+
+| Name | Type | Description | 
+| --- | --- | --- | 
+| CastToStringFuncName | `string` | The name of the SQL function (see [Korzh.EasyQuery.Db.SqlFormats.SqlFunctions](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlformats-class)) which converts an expression  of any type to its string representation.  It's used, for example, to include non-text (e.g. date/time) fields into a full-text search. | 
 
 
 ### Static Properties

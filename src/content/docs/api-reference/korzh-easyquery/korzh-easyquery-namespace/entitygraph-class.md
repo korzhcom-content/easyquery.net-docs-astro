@@ -1,8 +1,6 @@
 ---
 title: EntityGraph class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/entitygraph-class
-sidebar:
-  order: 100
 ---
 
 Represents the entity graph created during the loading of the model from some context type  Implements the [Korzh.EasyQuery.ObjectGraph`1](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/objectgraph-t--class)

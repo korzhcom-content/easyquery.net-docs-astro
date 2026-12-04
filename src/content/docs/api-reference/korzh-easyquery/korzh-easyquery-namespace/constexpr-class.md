@@ -1,8 +1,6 @@
 ---
 title: ConstExpr class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/constexpr-class
-sidebar:
-  order: 100
 ---
 
 Represents a constant expression (like: 423 or "Master card").
@@ -40,6 +38,6 @@ Assembly: `Korzh.EasyQuery.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | LoadFromXmlReader(`XmlReader` reader) | `void` | Loads expression from XML. | 
-| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one property from JSON (asynchronous way). | 
+| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one property from JSON (asynchronous way). | 
 | SaveToXmlWriter(`XmlWriter` writer, `string` tagName) | `void` | Saves expression to XML writer. | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer) | `Task` | Writes one property to JSON (asynchronous way). |
+| WritePropertiesToJsonAsync(`JsonWriter` writer, `CancellationToken` ct) | `Task` | Writes one property to JSON (asynchronous way). |

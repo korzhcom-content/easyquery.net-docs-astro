@@ -2,8 +2,6 @@
 title: DbContextExtractorOptionsExtensionsIdentity class
 slug: >-
   api-reference/korzh-easyquery-entityframeworkcore-identity/korzh-easyquery-entityframeworkcore-namespace/dbcontextextractoroptionsextensionsidentity-class
-sidebar:
-  order: 100
 ---
 
 Contains extension methods for [Korzh.EasyQuery.EntityFrameworkCore.DbContextModelExtractorOptions](/easyquery/docs/api-reference/korzh-easyquery-entityframeworkcore-relational/korzh-easyquery-entityframeworkcore-namespace/dbcontextmodelextractoroptions-class)
@@ -11,7 +9,7 @@ Contains extension methods for [Korzh.EasyQuery.EntityFrameworkCore.DbContextMod
 public static class Korzh.EasyQuery.EntityFrameworkCore.DbContextExtractorOptionsExtensionsIdentity
 
 ```
-Package: `Korzh.EasyQuery.EntityFrameworkCore.Identity` (targets: `net5.0`, `netstandard2.0`, `netstandard2.1`)
+Package: `Korzh.EasyQuery.EntityFrameworkCore.Identity` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `net9.0`, `netstandard2.0`, `netstandard2.1`)
 
 Assembly: `Korzh.EasyQuery.EntityFrameworkCore.Identity.dll`
 

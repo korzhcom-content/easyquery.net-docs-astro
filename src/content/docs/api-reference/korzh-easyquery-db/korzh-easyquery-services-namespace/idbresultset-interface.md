@@ -2,8 +2,6 @@
 title: IDbResultSet interface
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/idbresultset-interface
-sidebar:
-  order: 100
 ---
 
 Represents an extension of IEqResultSet interface which also contains a function for creating a row.  Implements the [Korzh.EasyQuery.Services.IEqResultSet](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ieqresultset-interface)

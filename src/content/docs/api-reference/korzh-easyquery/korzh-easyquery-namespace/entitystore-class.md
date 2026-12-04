@@ -1,8 +1,6 @@
 ---
 title: EntityStore class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/entitystore-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

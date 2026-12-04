@@ -1,8 +1,6 @@
 ---
 title: TextStorage class
 slug: api-reference/korzh-easyquery/korzh-utils-namespace/textstorage-class
-sidebar:
-  order: 100
 ---
 
 Static class which stores all text resources used in assembly

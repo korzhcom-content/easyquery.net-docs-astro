@@ -1,8 +1,6 @@
 ---
 title: XRow class
 slug: api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/xrow-class
-sidebar:
-  order: 100
 ---
 
 Base class for use in [Korzh.EasyQuery.Wpf.XPanel](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/xpanel-class).
@@ -11,7 +9,7 @@ public class Korzh.EasyQuery.Wpf.XRow
     : Control
 
 ```
-Package: `Korzh.EasyQuery.Wpf` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.Wpf` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WPF.dll`
 
@@ -31,6 +29,13 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 | Elements | [XElementList](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/xelementlist-class) | Gets or sets the elements. | 
 | Level | `int` | Gets or sets the level. | 
 | Panel | [XPanel](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/xpanel-class) | Reference to father XPanel | 
+
+
+### Methods
+
+| Name | Type | Description | 
+| --- | --- | --- | 
+| OnApplyTemplate() | `void` | When overridden in a derived class, is invoked whenever application code or internal processes call `System.Windows.FrameworkElement.ApplyTemplate`. | 
 
 
 ### Static Fields

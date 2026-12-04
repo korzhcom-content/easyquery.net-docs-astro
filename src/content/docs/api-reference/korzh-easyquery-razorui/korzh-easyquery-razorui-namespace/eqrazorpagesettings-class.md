@@ -2,8 +2,6 @@
 title: EqRazorPageSettings class
 slug: >-
   api-reference/korzh-easyquery-razorui/korzh-easyquery-razorui-namespace/eqrazorpagesettings-class
-sidebar:
-  order: 100
 ---
 
 Contains the settings for one EasyQuery's default Razor page
@@ -11,7 +9,7 @@ Contains the settings for one EasyQuery's default Razor page
 public class Korzh.EasyQuery.RazorUI.EqRazorPageSettings
 
 ```
-Package: `Korzh.EasyQuery.RazorUI` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.RazorUI` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.RazorUi.dll`
 
@@ -30,7 +28,7 @@ Assembly: `Korzh.EasyQuery.RazorUi.dll`
 | EnableSaveAndLoadQueriesFromFiles | `bool` | Indicates whether the page should include save and load from file functionality. | 
 | EqScriptsVersion | `string` | The version of EasyQuery scripts used in library's Razor views | 
 | EqStylesVersion | `string` | The version of EasyQuery CSS files used in library's Razor views | 
-| ExportFormats | `string` | Export formats as comma-separated list to be showed (if available). | 
+| ExportFormats | `String[]` | The list of available export formats. | 
 | ShowSqlPanel | `bool` | Indicates whether the page should include "SQL" panel (if available). | 
 
 

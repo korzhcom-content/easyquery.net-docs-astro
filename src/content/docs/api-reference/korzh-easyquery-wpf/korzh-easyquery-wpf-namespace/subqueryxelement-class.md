@@ -2,8 +2,6 @@
 title: SubQueryXElement class
 slug: >-
   api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/subqueryxelement-class
-sidebar:
-  order: 100
 ---
 
 Used for creating conditions that contain subqueries
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.Wpf.SubQueryXElement
     : XElement
 
 ```
-Package: `Korzh.EasyQuery.Wpf` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.Wpf` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WPF.dll`
 
@@ -27,8 +25,10 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
+| EnableAggrSelection | `bool` |  | 
 | ExprType | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) |  | 
-| ParentQuery | [Query](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) | Gets or sets the parent query. | 
+| ParentQuery | [Query](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) |  | 
+| ParentQueryPanel | [QueryPanel](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/querypanel-class) | Gets or sets the parent query panel  (to take its options and the the main Query object) | 
 
 
 ### Methods

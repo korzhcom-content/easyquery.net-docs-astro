@@ -2,8 +2,6 @@
 title: FilterExpressionBuilder class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/filterexpressionbuilder-class
-sidebar:
-  order: 100
 ---
 
 Used for building Sql commands using [Korzh.EasyQuery.Db.DbQuery](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbquery-class)

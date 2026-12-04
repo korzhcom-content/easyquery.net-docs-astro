@@ -1,8 +1,6 @@
 ---
 title: OperandList class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/operandlist-class
-sidebar:
-  order: 100
 ---
 
 Represents list of operands.
@@ -34,5 +32,5 @@ Assembly: `Korzh.EasyQuery.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | InsertItem(`int` index, [Operand](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operand-class) item) | `void` | Inserts an element into the `System.Collections.ObjectModel.Collection'1` at the specified index. | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Reads the list of operands from JSON (asynchronous way). | 
-| WriteToJsonAsync(`JsonWriter` writer) | `Task` | Writes the list of operands to JSON (asynchronous way). |
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Reads the list of operands from JSON (asynchronous way). | 
+| WriteToJsonAsync(`JsonWriter` writer, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Writes the list of operands to JSON (asynchronous way). |

@@ -2,8 +2,6 @@
 title: DbParameters class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbparameters-class
-sidebar:
-  order: 100
 ---
 
 Represents different parameters of database linked with this [Korzh.EasyQuery.DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) object
@@ -31,6 +29,8 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | GateClass | `string` | Gets or sets the ID of database gate. | 
 | Item | `string` | Gets or sets the `String` with the specified name. | 
 | LoginPrompt | `bool` | Gets or sets a value indicating whether [Korzh.EasyQuery.Db.DbGate](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbgate-class) object should ask user for login and password when connect to database. | 
+| Schemas | `string` | Gets or sets schemas. | 
+| ShowDbNameForTables | `bool` | Gets or sets a value indicating whether the name of a table shown in DME (or other tool)  should be prefixed with the name of the database it belongs. | 
 
 
 ### Methods

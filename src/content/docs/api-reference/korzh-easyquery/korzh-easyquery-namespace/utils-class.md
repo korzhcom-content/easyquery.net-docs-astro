@@ -1,8 +1,6 @@
 ---
 title: Utils class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/utils-class
-sidebar:
-  order: 100
 ---
 
 Represents different type conversion functions and other useful procedures
@@ -18,7 +16,8 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| MacroRegex | `Regex` | The Regex object which matches a macro value. | 
+| FunctionRegex | `Regex` | The Regex object that matches a function. | 
+| MacroRegex | `Regex` | The Regex object that matches a macro value. | 
 
 
 ### Static Methods
@@ -43,12 +42,11 @@ Assembly: `Korzh.EasyQuery.dll`
 | HasTheSameTypeGroup(<span style='color: blue'>this</span> [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type1, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type2) | `bool` | Returns true if type1 has the same type group (e.g. integer types) as type2. | 
 | IsConvertedTo(<span style='color: blue'>this</span> [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type1, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type2) | `bool` | Returns true if type1 can be converted to type2. | 
 | IsSpecialDateTimeMacro(`string` macroId) | `bool` | Determines whether the string passed in parameter represents a special date/time identifier (like "Today", "FirstDayOfMonth", etc) | 
-| IsStrNullOrEmpty(`string` s) | `bool` | Determines whether specified string is null or empty. | 
 | MatchMacro(`string` s, `String&` macroId) | `bool` | Matches the macro in the input string.  Returns the name of the macro in "out" parameter if the match was successful | 
 | MoveToAttribute(`XmlReader` reader, `string` attrName) | `bool` | Moves current position of XmlReader into specified attribute. | 
 | OldFormatToDateTime(`string` val) | `DateTime` | Convert string representation in old format to DateTime value. | 
 | SafeParseBool(`string` value, `bool` defValue = False) | `bool` | Converts the string representation of a boolean value.  This method does not throw an exception. Instead - it returns some pre-defined value for unsuccessful conversions. | 
 | SafeParseInt(`string` s, `int` defValue = 0) | `int` | Converts the string representation of a number to its 32-bit signed integer equivalent.  This method does not throw an exception. Instead - it returns some pre-defined value for unsuccessful conversions. | 
 | StrToIdentifier(`string` s) | `string` | Converts any string to an identifier (changes all symbols like '.' ';' '?' etc to '_') | 
-| TextEq(`string` s1, `string` s2) | `bool` | Provides case-insensitive string comparision | 
-| TryGetSpecialDate(`string` macroId, `bool` useUtcTime, `DateTime&` dateVal, `DataType&` dt, `String&` text) | `bool` | Gets the actual date value by its macro name (like "Today", "FirstDayOfMonth", etc).  This function returns false if the macro name is not recoginized. |
+| TextEq(`string` s1, `string` s2) | `bool` | Provides case-insensitive string comparison | 
+| TryGetSpecialDate(`string` macroId, `bool` useUtcTime, `DateTime&` dateVal, `DataType&` dt, `String&` text) | `bool` | Gets the actual date value by its macro name (like "Today", "FirstDayOfMonth", etc).  This function returns false if the macro name is not recognized. |

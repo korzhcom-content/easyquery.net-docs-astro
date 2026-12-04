@@ -2,8 +2,6 @@
 title: EqErrorResult class
 slug: >-
   api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-aspnetcore-namespace/eqerrorresult-class
-sidebar:
-  order: 100
 ---
 
 Represents a special kind of `Microsoft.AspNetCore.Mvc.ActionResult` which allows to build an Error Request (with status code) response with some extra data  Implements the <seealso cref="T:Microsoft.AspNetCore.Mvc.ActionResult" />
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.AspNetCore.EqErrorResult
     : ActionResult
 
 ```
-Package: `Korzh.EasyQuery.AspNetCore` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.AspNetCore` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `net9.0`, `netcoreapp3.1`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.AspNetCore.dll`
 

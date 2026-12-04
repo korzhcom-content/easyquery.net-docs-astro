@@ -2,8 +2,6 @@
 title: OperatorXmlSerializer<T> class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorxmlserializer-t--class
-sidebar:
-  order: 100
 ---
 
 ```csharp

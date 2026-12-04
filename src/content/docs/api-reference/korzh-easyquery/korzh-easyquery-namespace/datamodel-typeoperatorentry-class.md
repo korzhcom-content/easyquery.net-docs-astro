@@ -2,8 +2,6 @@
 title: DataModel.TypeOperatorEntry class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-typeoperatorentry-class
-sidebar:
-  order: 100
 ---
 
 Represents one entry in TypeOperatorMap array.

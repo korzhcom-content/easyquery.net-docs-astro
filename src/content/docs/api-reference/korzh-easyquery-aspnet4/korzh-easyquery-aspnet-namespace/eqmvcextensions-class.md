@@ -2,8 +2,6 @@
 title: EqMvcExtensions class
 slug: >-
   api-reference/korzh-easyquery-aspnet4/korzh-easyquery-aspnet-namespace/eqmvcextensions-class
-sidebar:
-  order: 100
 ---
 
 ```csharp
@@ -19,4 +17,5 @@ Assembly: `Korzh.EasyQuery.AspNet4.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | DestructQueryString(<span style='color: blue'>this</span> `string` uri) | `IEnumerable`&lt;`KeyValuePair`&lt;`string`, `string`&gt;&gt; |  | 
+| MapHttpAttributeRoutesWithEasyQuery(<span style='color: blue'>this</span> `HttpConfiguration` config) | `void` |  | 
 | ToPagedList(<span style='color: blue'>this</span> `IQueryable`&lt;`T`&gt; superset, `long` pageIndex, `long` pageSize) | `IPagedList`&lt;`T`&gt; |  |

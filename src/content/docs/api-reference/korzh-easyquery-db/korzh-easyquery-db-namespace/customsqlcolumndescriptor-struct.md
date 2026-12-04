@@ -2,8 +2,6 @@
 title: CustomSqlColumnDescriptor struct
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/customsqlcolumndescriptor-struct
-sidebar:
-  order: 100
 ---
 
 Contains descriptor to create custom sql expression column
@@ -31,5 +29,6 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | Caption | `string` | The caption. | 
 | Expr | [EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) | The expression | 
 | FuncId | `string` | The aggregate function Id | 
-| Sorting | [SortDirection](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/sortdirection-enum) | The sort direction. | 
+| IsHidden | `bool` | If <c>true</c> the column should be hidden (not visible in the result set). | 
+| Sorting | [SortDirection](/easyquery/docs/api-reference/easydata-core/easydata-namespace/sortdirection-enum) | The sort direction. | 
 | Sql | `string` | The SQL |

@@ -2,8 +2,6 @@
 title: DateTimeValueEditorXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/datetimevalueeditorxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

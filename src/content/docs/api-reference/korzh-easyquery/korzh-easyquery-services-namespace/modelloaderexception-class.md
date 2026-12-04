@@ -2,8 +2,6 @@
 title: ModelLoaderException class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/modelloaderexception-class
-sidebar:
-  order: 100
 ---
 
 Represents errors that occur during the model loading.  Implements the `System.Exception`

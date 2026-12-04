@@ -2,8 +2,6 @@
 title: BuilderResult<T> class
 slug: >-
   api-reference/korzh-easyquery-linq/korzh-easyquery-linq-namespace/builderresult-t--class
-sidebar:
-  order: 100
 ---
 
 Represents result of LinqQueryBuilder work

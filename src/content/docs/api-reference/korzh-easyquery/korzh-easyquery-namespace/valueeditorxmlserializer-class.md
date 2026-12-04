@@ -2,8 +2,6 @@
 title: ValueEditorXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/valueeditorxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

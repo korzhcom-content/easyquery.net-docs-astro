@@ -2,8 +2,6 @@
 title: DataFetchMeta class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/datafetchmeta-class
-sidebar:
-  order: 100
 ---
 
 Defines some meta data of the executed query.

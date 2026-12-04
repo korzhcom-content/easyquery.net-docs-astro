@@ -38,6 +38,19 @@ To validate internal links at build time, set `CHECK_LINKS` to enable the links 
 $env:CHECK_LINKS=1; npm run build
 ```
 
+## API reference
+
+The pages under `src/content/docs/api-reference/` are **generated — do not edit them by hand**. They come from the published NuGet packages of EasyQuery.NET and EasyData, through AistDoc (a local dotnet tool pinned in `.config/dotnet-tools.json`).
+
+| Command | Action |
+| :-- | :-- |
+| `dotnet tool restore` | Install the pinned AistDoc (once per machine) |
+| `npm run apiref` | Regenerate every family that has a new stable release on nuget.org |
+| `npm run apiref -- --family EasyQuery --version 7.5.1` | Regenerate one family at a given version |
+| `npm run test:apiref` | Run the generator's unit tests |
+
+`tools/apiref/apiref.json` lists the packages and records the version each family was generated from. The command never commits; review the `git diff` and the report it prints. Pages that disappear need a redirect in the korzh.com site (`source/_redirects` in the website repository), not here — `src/content/docs/_redirects` is not deployed.
+
 ## Dependencies
 
 This is a self‑contained Astro project — there are **no git submodules and no sibling repositories required** to build it. All dependencies are npm packages declared in `package.json`, most notably:

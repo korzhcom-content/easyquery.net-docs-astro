@@ -2,8 +2,6 @@
 title: ConditionExprList class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/conditionexprlist-class
-sidebar:
-  order: 100
 ---
 
 Represents list of expression for SimpleCondition object

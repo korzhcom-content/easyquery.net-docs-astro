@@ -1,17 +1,14 @@
 ---
 title: EasyDataManagerException class
-slug: >-
-  api-reference/easydata-core/easydata-services-namespace/easydatamanagerexception-class
-sidebar:
-  order: 100
+slug: api-reference/easydata-core/easydata-namespace/easydatamanagerexception-class
 ---
 
 ```csharp
-public class EasyData.Services.EasyDataManagerException
+public class EasyData.EasyDataManagerException
     : Exception
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 

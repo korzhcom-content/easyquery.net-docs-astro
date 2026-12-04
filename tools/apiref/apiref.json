@@ -4,7 +4,7 @@
   "families": {
     "EasyQuery": {
       "anchor": "Korzh.EasyQuery",
-      "version": null,
+      "version": "7.5.1",
       "packages": [
         "Korzh.EasyQuery",
         "Korzh.EasyQuery.AspNetCore",
@@ -29,7 +29,7 @@
     },
     "EasyData": {
       "anchor": "EasyData.Core",
-      "version": null,
+      "version": "1.7.0",
       "packages": [
         "EasyData.Core",
         "EasyData.Exporters.Default",
