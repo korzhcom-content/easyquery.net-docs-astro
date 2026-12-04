@@ -1,8 +1,6 @@
 ---
 title: AggrFunction class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/aggrfunction-class
-sidebar:
-  order: 100
 ---
 
 Represents aggregate function
@@ -18,7 +16,7 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| AppliedTo | `DataType[]` | Gets or sets the list of types this function ca be applied to. | 
+| AppliedTo | `DataType[]` | Gets or sets the list of types this function can be applied to. | 
 | Caption | `string` | Gets or sets the caption of aggregate function. | 
 | DisplayFormat | `string` | Gets or sets the display format of aggregate function. | 
 | Enabled | `bool` | Gets or sets a value indicating whether this [Korzh.EasyQuery.AggrFunction](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/aggrfunction-class) is enabled. | 

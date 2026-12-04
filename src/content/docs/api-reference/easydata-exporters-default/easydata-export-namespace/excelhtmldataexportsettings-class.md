@@ -2,8 +2,6 @@
 title: ExcelHtmlDataExportSettings class
 slug: >-
   api-reference/easydata-exporters-default/easydata-export-namespace/excelhtmldataexportsettings-class
-sidebar:
-  order: 100
 ---
 
 Represents different settings used during exporting to Excel-HTML
@@ -12,7 +10,7 @@ public class EasyData.Export.ExcelHtmlDataExportSettings
     : HtmlDataExportSettings
 
 ```
-Package: `EasyData.Exporters.Default` (targets: `netstandard2.0`)
+Package: `EasyData.Exporters.Default` (targets: `netstandard2.0`, `netstandard2.1`)
 
 Assembly: `EasyData.Exporters.Default.dll`
 

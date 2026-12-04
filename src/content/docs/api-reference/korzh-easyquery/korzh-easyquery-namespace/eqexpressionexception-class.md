@@ -2,8 +2,6 @@
 title: EqExpressionException class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpressionexception-class
-sidebar:
-  order: 100
 ---
 
 Represents errors that occur during expressions processing

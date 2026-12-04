@@ -2,8 +2,6 @@
 title: OdbcGate class
 slug: >-
   api-reference/korzh-easyquery-odbcgate/korzh-easyquery-dbgates-namespace/odbcgate-class
-sidebar:
-  order: 100
 ---
 
 Represents [Korzh.EasyQuery.Db.DbGate](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbgate-class) implementation for ODBC connection

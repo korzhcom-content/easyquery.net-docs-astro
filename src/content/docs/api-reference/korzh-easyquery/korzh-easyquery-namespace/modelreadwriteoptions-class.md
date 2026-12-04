@@ -2,8 +2,6 @@
 title: ModelReadWriteOptions class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/modelreadwriteoptions-class
-sidebar:
-  order: 100
 ---
 
 Represents different options used during data model loading or saving

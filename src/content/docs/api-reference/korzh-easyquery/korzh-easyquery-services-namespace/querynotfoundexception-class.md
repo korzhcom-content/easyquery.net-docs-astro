@@ -2,8 +2,6 @@
 title: QueryNotFoundException class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/querynotfoundexception-class
-sidebar:
-  order: 100
 ---
 
 Represents errors that occur during EasyQueryManager's work when  query is not found.  Implements the `System.Exception`

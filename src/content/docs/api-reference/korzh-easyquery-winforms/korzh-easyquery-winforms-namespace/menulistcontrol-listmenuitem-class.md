@@ -2,17 +2,15 @@
 title: MenuListControl.ListMenuItem class
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/menulistcontrol-listmenuitem-class
-sidebar:
-  order: 100
 ---
 
-The `System.Windows.Forms.MenuItem` descendant that is used to fill the drop-down list of the element.
+The <see cref="!:System.Windows.Forms.MenuItem" /> descendant that is used to fill the drop-down list of the element.
 ```csharp
 public class Korzh.EasyQuery.WinForms.MenuListControl.ListMenuItem
     : ToolStripMenuItem
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

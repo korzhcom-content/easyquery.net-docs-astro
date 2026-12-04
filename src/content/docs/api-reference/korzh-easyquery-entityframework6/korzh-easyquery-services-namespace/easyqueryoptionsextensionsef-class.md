@@ -2,8 +2,6 @@
 title: EasyQueryOptionsExtensionsEf class
 slug: >-
   api-reference/korzh-easyquery-entityframework6/korzh-easyquery-services-namespace/easyqueryoptionsextensionsef-class
-sidebar:
-  order: 100
 ---
 
 Contains several extension methods for EasyQueryOptions  which allow to tune up the EasyQuery manager and middleware  in case of using them with EntityFramework 6.x

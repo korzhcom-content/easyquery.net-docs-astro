@@ -2,8 +2,6 @@
 title: TextValueEditorXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/textvalueeditorxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp
@@ -26,6 +24,5 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| LoadAttribute([TextValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/textvalueeditor-class) editor, `string` propName, `string` propValue) | `void` |  | 
 | LoadContent([TextValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/textvalueeditor-class) editor, `XmlReader` reader) | `void` |  | 
 | SaveAttributes([TextValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/textvalueeditor-class) editor, `XmlWriter` writer) | `void` |  |

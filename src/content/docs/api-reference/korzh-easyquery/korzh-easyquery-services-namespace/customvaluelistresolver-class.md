@@ -2,8 +2,6 @@
 title: CustomValueListResolver class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/customvaluelistresolver-class
-sidebar:
-  order: 100
 ---
 
 Class CustomValueListResolver.  Implements the [Korzh.EasyQuery.Services.IValueListResolver](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ivaluelistresolver-interface)

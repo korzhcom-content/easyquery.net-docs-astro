@@ -2,8 +2,6 @@
 title: IColumnRowCreator interface
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/icolumnrowcreator-interface
-sidebar:
-  order: 100
 ---
 
 Represents special interface used for definition of new (custom) types of row
@@ -11,7 +9,7 @@ Represents special interface used for definition of new (custom) types of row
 public interface Korzh.EasyQuery.WinForms.IColumnRowCreator
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

@@ -1,8 +1,6 @@
 ---
 title: MetaEntityStore class
 slug: api-reference/easydata-core/easydata-namespace/metaentitystore-class
-sidebar:
-  order: 100
 ---
 
 Represents storage of entities
@@ -11,7 +9,7 @@ public class EasyData.MetaEntityStore
     : MetaEntityList
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 
@@ -35,5 +33,5 @@ Assembly: `EasyData.Core.dll`
 | --- | --- | --- | 
 | InsertItem(`int` index, [MetaEntity](/easyquery/docs/api-reference/easydata-core/easydata-namespace/metaentity-class) item) | `void` | Inserts an element into the `System.Collections.ObjectModel.Collection'1` at the specified index. | 
 | OnEntityInsertion([MetaEntity](/easyquery/docs/api-reference/easydata-core/easydata-namespace/metaentity-class) entity, `int` index) | `void` | Called on entity's insertion. | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Reads the list of entities from JSON (asynchronous way). | 
-| WriteToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions) | `Task` | Writes the list of entities to JSON (asynchronous way). |
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Reads the list of entities from JSON (asynchronous way). | 
+| WriteToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Writes the list of entities to JSON (asynchronous way). |

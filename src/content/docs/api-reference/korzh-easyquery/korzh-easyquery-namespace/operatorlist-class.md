@@ -1,8 +1,6 @@
 ---
 title: OperatorList class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorlist-class
-sidebar:
-  order: 100
 ---
 
 Represents list of operators.
@@ -26,7 +24,8 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| AddByIDs([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `string` ids) | `void` | Adds opereators by theirs IDs stored in comma-delimited string. | 
+| AddById([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `String[]` ids) | `void` | Adds operator(s) by its (their) ID(s). | 
+| AddByIDs([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `string` ids) | `void` | Adds operators by theirs IDs stored in comma-delimited string. | 
 | CopyFrom([OperatorList](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorlist-class) operators) | `void` | Copies operators from another list. | 
 | FindById(`string` opid) | [Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) | Finds operator by its ID. | 
 | FindByID(`string` opid) | [Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) | Finds operator by its ID. | 

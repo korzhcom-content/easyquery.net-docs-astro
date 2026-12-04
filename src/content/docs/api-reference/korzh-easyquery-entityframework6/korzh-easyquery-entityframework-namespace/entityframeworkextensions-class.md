@@ -2,8 +2,6 @@
 title: EntityFrameworkExtensions class
 slug: >-
   api-reference/korzh-easyquery-entityframework6/korzh-easyquery-entityframework-namespace/entityframeworkextensions-class
-sidebar:
-  order: 100
 ---
 
 Contains some extensions for using EasyQuery with Entity Framework.

@@ -2,8 +2,6 @@
 title: ObjectModelLoaderError class
 slug: >-
   api-reference/korzh-easyquery-linq/korzh-easyquery-linq-namespace/objectmodelloadererror-class
-sidebar:
-  order: 100
 ---
 
 Exception class for data model errors

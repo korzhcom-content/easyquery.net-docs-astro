@@ -1,8 +1,6 @@
 ---
 title: SortedColumnList class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/sortedcolumnlist-class
-sidebar:
-  order: 100
 ---
 
 Represents the list of sorted columns

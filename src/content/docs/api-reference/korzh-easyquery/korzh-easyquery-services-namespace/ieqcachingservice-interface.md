@@ -2,11 +2,9 @@
 title: IEqCachingService interface
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ieqcachingservice-interface
-sidebar:
-  order: 100
 ---
 
-Represents a type used to perform caching.
+Represents a general caching service
 ```csharp
 public interface Korzh.EasyQuery.Services.IEqCachingService
 
@@ -19,5 +17,5 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| GetValue(`string` key) | `string` | Gets the value from the cache. | 
+| GetValue(`string` key) | `string` | Gets the item associated with this key if present. | 
 | PutValue(`string` key, `string` value) | `void` | Puts the value to the cache |

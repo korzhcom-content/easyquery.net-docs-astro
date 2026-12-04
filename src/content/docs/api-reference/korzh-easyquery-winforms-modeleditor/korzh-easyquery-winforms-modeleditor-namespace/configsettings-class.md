@@ -2,15 +2,13 @@
 title: ConfigSettings class
 slug: >-
   api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/configsettings-class
-sidebar:
-  order: 100
 ---
 
 ```csharp
 public class Korzh.EasyQuery.WinForms.ModelEditor.ConfigSettings
 
 ```
-Package: `Korzh.EasyQuery.WinForms.ModelEditor` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms.ModelEditor` (targets: `net10.0-windows7.0`, `net461`, `net6.0-windows7.0`, `net8.0-windows7.0`)
 
 Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 
@@ -27,7 +25,16 @@ Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 | --- | --- | --- | 
 | ModelDbParameters | `Dictionary`&lt;`string`, [DbParameters](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbparameters-class)&gt; |  | 
 | ModelFormatIndex | [ModelFormatIndex](/easyquery/docs/api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/modelformatindex-enum) |  | 
-| PositionX | `string` |  | 
-| PositionY | `string` |  | 
-| SizeX | `string` |  | 
-| SizeY | `string` |  |
+| NullableFieldsMode | `Int16` |  | 
+| PositionX | `int` |  | 
+| PositionY | `int` |  | 
+| ShowDbNamesForTables | `bool` |  | 
+| SizeX | `int` |  | 
+| SizeY | `int` |  | 
+
+
+### Methods
+
+| Name | Type | Description | 
+| --- | --- | --- | 
+| CopyFrom([ConfigSettings](/easyquery/docs/api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/configsettings-class) config) | `void` |  |

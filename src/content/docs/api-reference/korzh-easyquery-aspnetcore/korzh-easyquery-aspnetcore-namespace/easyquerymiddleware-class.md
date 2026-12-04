@@ -2,8 +2,6 @@
 title: EasyQueryMiddleware class
 slug: >-
   api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-aspnetcore-namespace/easyquerymiddleware-class
-sidebar:
-  order: 100
 ---
 
 Represents the middleware which processes all requests from EasyQuery client-side widgets
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.AspNetCore.EasyQueryMiddleware
     : EasyQueryMiddleware<EasyQueryApiHandler>
 
 ```
-Package: `Korzh.EasyQuery.AspNetCore` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.AspNetCore` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `net9.0`, `netcoreapp3.1`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.AspNetCore.dll`
 

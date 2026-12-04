@@ -1,8 +1,6 @@
 ---
 title: DataModel class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class
-sidebar:
-  order: 100
 ---
 
 Represents a data model
@@ -67,8 +65,10 @@ Assembly: `Korzh.EasyQuery.dll`
 | AddDefaultEditors() | `void` | Adds the default value editors. | 
 | AddDefaultOperators() | `void` | Adds the default operators into model | 
 | AddEntityAttr([EntityAttrDescriptor](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattrdescriptor-class) desc) | [EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) | Adds a new attribute to the model. | 
+| AddOperatorToAllRelevantAttributes([Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) operatr) | `void` | Adds the operator to all suitable (by data type) attributes. | 
 | AddOperatorToEntity([Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) op, [Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) ent) | `void` | Adds the operator to all suitable attributes in specified entity. | 
-| AddOperatorToSuitedAttributes([Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) op) | `void` | Adds the operator to all suitable (by data type) attributes. | 
+| AddOperatorToSuitedAttributes([Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) operatr) | `void` |  | 
+| AddUpdateContainsIgnoreCaseOperator() | [Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) | Adds (or updates) the case-insensitive variant of the "Contains" operator.  It's one of the default operators (see [Korzh.EasyQuery.DataModel.AddDefaultOperators](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class)), but it's not offered  for any attribute in the query builder UI (see [Korzh.EasyQuery.DataModel.ListDefaultOperatorsForDataType(Korzh.EasyQuery.OperatorList,EasyData.DataType)](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class)):  it's used by the full-text search (see [Korzh.EasyQuery.DbFullTextSearchOptions.IgnoreCase](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/dbfulltextsearchoptions-class)).  <para>  Both operands are compared in lower case: the operator is marked as [Korzh.EasyQuery.Operator.CaseInsensitive](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class),  so the SQL builders wrap them in the LOWER function (<c>SqlFormats.LowerFuncName</c>)  and the LINQ builder calls `System.String.ToLower` for them.  </para> | 
 | AddUpdateOperator(`string` id, `string` caption, `string` expr, `string` format, [DataKind](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datakind-enum) kind = 0, [OperatorGroup](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorgroup-class) group = <span style='color: blue'>null</span>) | [Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) | Adds or update an operator. | 
 | Clear() | `void` | Clears this instance. | 
 | Clone() | [DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) | Clones the model object | 
@@ -98,10 +98,11 @@ Assembly: `Korzh.EasyQuery.dll`
 | LoadFromXmlStream(`Stream` stream, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` | Loads data model from XML stream. | 
 | LoadFromXmlString(`string` xml) | `void` | Loads data model from XML string. | 
 | LoadFromXmlString(`string` xml, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` | Loads data model from XML string. | 
+| MergeEntities([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) destination, `Entity[]` sources) | `void` | Merges source entities in destination entity and removes them | 
 | OnAggrFuncListChanged() | `void` | Raises the `AggrFuncListChanged` event. | 
 | OnDocketRequest([MacroRequestEventArgs](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/macrorequesteventargs-class) e) | `bool` | Raises the MacroRequest event. | 
 | OnModelLoaded() | `void` |  | 
-| ReadOneModelPropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one model property from JSON (asynchronous way). | 
+| ReadOneModelPropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one model property from JSON (asynchronous way). | 
 | RefillAggrFunctionList() | `void` | Refills the list of aggregate functions. | 
 | RefreshResources() | `void` | Re-loads the string values from [Korzh.EasyQuery.DataModel.Texts](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) list. | 
 | SaveToXmlFile(`string` filePath) | `void` | Saves data model XML to file. | 
@@ -112,11 +113,13 @@ Assembly: `Korzh.EasyQuery.dll`
 | SaveToXmlString([BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `string` | Saves data model XML specification to string object. | 
 | SaveToXmlWriter(`XmlWriter` writer) | `void` | Saves data model specification using XmlWriter. | 
 | SaveToXmlWriter(`XmlWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` | Saves data model specification using XmlWriter. | 
+| UpdateOperatorEditors() | `void` |  | 
 | UpdateOperatorsTexts() | `void` | Loads the text for all default operators from resources. | 
 | UpdateOperatorTexts([Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) op) | `void` | Loads the texts for one operator from resources (Texts storage actually) | 
 | Validate() | `void` | Validates this model and throws an exception if something is wrong. | 
-| WriteContentToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `Task` | Writes the main content of the model to JSON (asynchronous way). | 
-| WriteModelPropsToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `Task` |  | 
+| ValidateEntityAttrDesc([MetaEntityAttrDescriptor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/metaentityattrdescriptor-class) desc) | `void` |  | 
+| WriteContentToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options, `CancellationToken` ct) | `Task` | Writes the main content of the model to JSON (asynchronous way). | 
+| WriteModelPropsToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options, `CancellationToken` ct) | `Task` |  | 
 
 
 ### Static Fields
@@ -126,6 +129,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | AnyOperatorGroup | [OperatorGroup](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorgroup-class) | Gets the special group which contain any operator | 
 | BoolOperatorGroup | [OperatorGroup](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorgroup-class) | Gets the group which contains the date/time operators (before, after, between, etc.) | 
 | CommonOperatorGroup | [OperatorGroup](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorgroup-class) | Gets the group which contains the common operators (equal, not equal, less than, more than, etc) | 
+| ContainsIgnoreCaseOperatorId | `string` | The ID of the case-insensitive "contains" operator (see [Korzh.EasyQuery.DataModel.AddUpdateContainsIgnoreCaseOperator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class)). | 
 | LastXmlFormatVersion | `int` | Read-only constant that represent the latest format version for data model definition XML files | 
 | OperatorGroups | [OperatorGroupList](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorgrouplist-class) | Gets the list of all predefined operator groups | 
 | OtherOperatorGroup | [OperatorGroup](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorgroup-class) | Gets the group which contains other operators not included in any of the previous group | 

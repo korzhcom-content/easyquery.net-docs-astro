@@ -1,11 +1,9 @@
 ---
 title: JoinsOrder enum
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/joinsorder-enum
-sidebar:
-  order: 100
 ---
 
-Represents differt types of table order in the FROM clause of generated SQL statement
+Represents different types of table order in the FROM clause of generated SQL statement
 ```csharp
 public enum Korzh.EasyQuery.Db.JoinsOrder
     : Enum

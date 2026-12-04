@@ -1,8 +1,6 @@
 ---
 title: XmlSerializer class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/xmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp
@@ -28,9 +26,17 @@ Assembly: `Korzh.EasyQuery.dll`
 | Factory | [XmlSerializerFactory](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/xmlserializerfactory-class) |  | 
 
 
+### Properties
+
+| Name | Type | Description | 
+| --- | --- | --- | 
+| FormatVersion | `int` |  | 
+
+
 ### Methods
 
 | Name | Type | Description | 
 | --- | --- | --- | 
 | LoadFromReader(`object` value, `XmlReader` reader) | `void` |  | 
+| Reset() | `void` | Resets serializer to its initial state | 
 | SaveToWriter(`object` value, `XmlWriter` writer) | `void` |  |

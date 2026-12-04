@@ -2,8 +2,6 @@
 title: ColumnsPanel class
 slug: >-
   api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/columnspanel-class
-sidebar:
-  order: 100
 ---
 
 Represents a set of columns used in SELECT clause in SQL query.
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.Wpf.ColumnsPanel
     : XPanel
 
 ```
-Package: `Korzh.EasyQuery.Wpf` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.Wpf` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WPF.dll`
 
@@ -27,6 +25,7 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
+| AllowColumnsDragging | `bool` | Gets or sets a value indicating whether using drag-n-drop to change columns order is possible. | 
 | AttributeElementFormat | `string` | Gets or sets the attribute element format. | 
 | EditMode | [ColumnsPanel.EditModeKind](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/columnspanel-editmodekind-enum) | Gets or sets the edit mode. | 
 | IsAddRowVisible | `bool` | Gets or sets a value indicating whether "Click here to add ..." row is visible. | 
@@ -46,4 +45,11 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| QueryProperty | `DependencyProperty` | Identifies the [Korzh.EasyQuery.Wpf.ColumnsPanel.Query](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/columnspanel-class) dependency property |
+| QueryProperty | `DependencyProperty` | Identifies the [Korzh.EasyQuery.Wpf.ColumnsPanel.Query](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/columnspanel-class) dependency property | 
+
+
+### Static Methods
+
+| Name | Type | Description | 
+| --- | --- | --- | 
+| CreateDragLabel() | `Label` |  |

@@ -2,8 +2,6 @@
 title: QueryPanel class
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/querypanel-class
-sidebar:
-  order: 100
 ---
 
 [Korzh.EasyQuery.WinForms.QueryPanel](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/querypanel-class) control - the main GUI control for query building.
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.WinForms.QueryPanel
     : XPanel
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 
@@ -44,11 +42,11 @@ Assembly: `Korzh.EasyQuery.WinForms.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | ConditionRender | `ConditionRenderEventHandler` | This event is raised when the row is already rendered.  It is used to change some UI of specific rows. | 
-| CreateValueElement | `CreateValueElementEventHandler` | This event allows to change value element type at run-time | 
+| CreateValueElement | `CreateValueElementEventHandler` | Occurs when a value element (the last one) of the condition is created.  This event allows to change the type of the value element at run-time | 
 | ListRequest | `ListRequestEventHandler` | Occurs when the [Korzh.EasyQuery.WinForms.QueryPanel](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/querypanel-class) object needs the content of some custom list | 
 | SubQueryDialogClosed | `EventHandler` | Occurs after sub query dialog has been closed. | 
 | SubQueryDialogOpening | `EventHandler` | Occurs before opening of sub query dialog. | 
-| ValueRequest | `ValueRequestEventHandler` | Occurs when there is a need to get value from user.  For example when conditions has entity attribute with [EasyData.CustomValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/customvalueeditor-class) object. | 
+| ValueRequest | `ValueRequestEventHandler` | Occurs when there is a need to get value from user.  For example when conditions has an entity attribute with [EasyData.CustomValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/customvalueeditor-class) object. | 
 
 
 ### Methods

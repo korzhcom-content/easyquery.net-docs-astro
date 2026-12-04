@@ -1,8 +1,6 @@
 ---
 title: MacroList class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/macrolist-class
-sidebar:
-  order: 100
 ---
 
 Represents a list of [Korzh.EasyQuery.IMacroValue](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/imacrovalue-interface) objects

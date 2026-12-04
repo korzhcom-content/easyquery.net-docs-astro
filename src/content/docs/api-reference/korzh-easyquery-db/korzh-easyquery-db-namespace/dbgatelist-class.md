@@ -1,8 +1,6 @@
 ---
 title: DbGateList class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbgatelist-class
-sidebar:
-  order: 100
 ---
 
 Represents the list of `DbGate` objects

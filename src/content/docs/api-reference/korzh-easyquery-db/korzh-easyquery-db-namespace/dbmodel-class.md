@@ -1,8 +1,6 @@
 ---
 title: DbModel class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class
-sidebar:
-  order: 100
 ---
 
 Database-related implementation of [Korzh.EasyQuery.DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) class.  In addition to the basic data it contains also list of database tables and the links between them.
@@ -51,7 +49,8 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | CreateTableAlias([DbTable](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbtable-class) fromTable, `string` aliasName, `bool` createEntity = True, `string` entityName = <span style='color: blue'>null</span>, `Func`&lt;[TableLink](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelink-class), `bool`&gt; linkFilter = <span style='color: blue'>null</span>, `Func`&lt;[DbEntityAttr](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbentityattr-class), `bool`&gt; entityAttrFilter = <span style='color: blue'>null</span>) | [DbTable](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbtable-class) | Creates table alias from the table. | 
 | OnModelChanged() | `void` | Called after the model has been changed. | 
 | OnModelLoaded() | `void` | Called after the model has been loaded from some file or string. | 
-| ReadOneModelPropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one model property from JSON (asynchronous way). | 
+| ReadOneModelPropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one model property from JSON (asynchronous way). | 
 | SetTableCategory([Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) table, `string` categoryName) | `bool` | Sets the category of the table. Creates a new category if the specified one does not exist yet. | 
 | UpdateTableCategories() | `void` | Updates the categories in tables (usually after the loading). | 
-| WriteContentToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions) | `Task` | Writes the content of DbMomdel to JSON (asynchronous way). |
+| ValidateEntityAttrDesc([MetaEntityAttrDescriptor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/metaentityattrdescriptor-class) desc) | `void` |  | 
+| WriteContentToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions, `CancellationToken` ct) | `Task` | Writes the content of DbMomdel to JSON (asynchronous way). |

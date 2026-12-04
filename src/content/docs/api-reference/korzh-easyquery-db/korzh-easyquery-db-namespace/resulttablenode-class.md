@@ -2,11 +2,9 @@
 title: ResultTableNode class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/resulttablenode-class
-sidebar:
-  order: 100
 ---
 
-Represents one table in result SQL statement
+Represents one table in the result SQL statement
 ```csharp
 public class Korzh.EasyQuery.Db.ResultTableNode
 

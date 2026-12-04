@@ -1,8 +1,6 @@
 ---
 title: QueryExpr class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/queryexpr-class
-sidebar:
-  order: 100
 ---
 
 Represents a sub-query expression
@@ -38,7 +36,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | LoadFromXmlReader(`XmlReader` reader) | `void` | Loads expression from `System.Xml.XmlReader` object. | 
-| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads the expression properties from JSON (asynchronous way). | 
+| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads the expression properties from JSON (asynchronous way). | 
 | SaveToXmlWriter(`XmlWriter` writer, `string` tagName) | `void` | Saves expression to `System.Xml.XmlWriter` object. | 
 | TagToOldClassName(`int` tag) | `string` | Converts the expression's tag value to the name of old expression class (like "CONST" or "ENTATTR"). | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer) | `Task` | Writes expression properties to JSON (asynchronous way). |
+| WritePropertiesToJsonAsync(`JsonWriter` writer, `CancellationToken` ct) | `Task` | Writes expression properties to JSON (asynchronous way). |

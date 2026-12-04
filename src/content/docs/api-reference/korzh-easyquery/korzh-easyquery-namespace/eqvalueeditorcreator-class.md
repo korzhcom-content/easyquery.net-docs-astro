@@ -2,8 +2,6 @@
 title: EqValueEditorCreator class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/eqvalueeditorcreator-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

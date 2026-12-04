@@ -2,8 +2,6 @@
 title: SqLiteGate class
 slug: >-
   api-reference/korzh-easyquery-sqlitegate/korzh-easyquery-dbgates-namespace/sqlitegate-class
-sidebar:
-  order: 100
 ---
 
 Represents [Korzh.EasyQuery.Db.DbGate](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbgate-class) implementation for SQLite databases

@@ -2,8 +2,6 @@
 title: DbConnectionModelLoaderOptions class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbconnectionmodelloaderoptions-class
-sidebar:
-  order: 100
 ---
 
 Represents different options for [Korzh.EasyQuery.Services.DbConnectionModelLoader](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/dbconnectionmodelloader-class) class
@@ -31,8 +29,10 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | PrettifyNames | `bool` | Gets a value indicating whether we need to prettify table and column names | 
 | ReplaceToSingularNames | `bool` | Gets a value indicating whether replace the name of the table in plural form (like Customers)  to it singular variant (Customer) when we create an entity by some table. | 
 | Schemas | `IReadOnlyList`&lt;`string`&gt; | Gets the list of schemas. | 
+| SkipSystemTables | `bool` | Gets or sets a value indicating whether we need to ignore system tables and don't add them to the result data model. | 
 | SplitTablesOnMultiReference | `bool` | Split one table on two (or more) if there are multi-references between two tables | 
 | TableFilters | `IReadOnlyList`&lt;`Func`&lt;[DbTableInfo](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbtableinfo-class), `bool`&gt;&gt; | Gets the table filters. Each filter is a function which returns <c>true</c> for the tables that should be processed. | 
+| UseNameColumnsInLookups | `bool` | Gets or sets a value indicating whether the model loader will try to find a "name" ("text") column in the referenced table  when the SQL statement for lookup value editor is generated. | 
 
 
 ### Methods

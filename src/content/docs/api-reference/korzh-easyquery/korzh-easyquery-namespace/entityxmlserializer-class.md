@@ -2,8 +2,6 @@
 title: EntityXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/entityxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

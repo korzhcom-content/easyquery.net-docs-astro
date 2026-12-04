@@ -2,8 +2,6 @@
 title: HighlightSelectedTextTagHelper class
 slug: >-
   api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-aspnetcore-namespace/highlightselectedtexttaghelper-class
-sidebar:
-  order: 100
 ---
 
 Represents a tag helper which allows to highlight the found pieces on the page.  Implements the `Microsoft.AspNetCore.Razor.TagHelpers.TagHelper`
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.AspNetCore.HighlightSelectedTextTagHelper
     : TagHelper
 
 ```
-Package: `Korzh.EasyQuery.AspNetCore` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.AspNetCore` (targets: `net10.0`, `net5.0`, `net6.0`, `net8.0`, `net9.0`, `netcoreapp3.1`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.AspNetCore.dll`
 

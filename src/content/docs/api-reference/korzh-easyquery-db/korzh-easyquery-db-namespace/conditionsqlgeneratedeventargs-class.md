@@ -2,8 +2,6 @@
 title: ConditionSqlGeneratedEventArgs class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/conditionsqlgeneratedeventargs-class
-sidebar:
-  order: 100
 ---
 
 Provides data for ConditionSqlGenerated event of [Korzh.EasyQuery.Db.SqlQueryBuilder](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/sqlquerybuilder-class) class

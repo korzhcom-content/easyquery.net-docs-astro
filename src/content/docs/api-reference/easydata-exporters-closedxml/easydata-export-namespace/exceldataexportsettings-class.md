@@ -2,8 +2,6 @@
 title: ExcelDataExportSettings class
 slug: >-
   api-reference/easydata-exporters-closedxml/easydata-export-namespace/exceldataexportsettings-class
-sidebar:
-  order: 100
 ---
 
 Represents different settings used during exporting to EXCEL
@@ -12,7 +10,7 @@ public class EasyData.Export.ExcelDataExportSettings
     : BasicDataExportSettings
 
 ```
-Package: `EasyData.Exporters.ClosedXML` (targets: `netstandard2.0`)
+Package: `EasyData.Exporters.ClosedXML` (targets: `netstandard2.0`, `netstandard2.1`)
 
 Assembly: `EasyData.Exporters.ClosedXML.dll`
 

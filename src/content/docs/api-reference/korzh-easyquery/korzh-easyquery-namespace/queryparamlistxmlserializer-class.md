@@ -2,8 +2,6 @@
 title: QueryParamListXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/queryparamlistxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

@@ -2,8 +2,6 @@
 title: IEasyQueryManagerTuner interface
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ieasyquerymanagertuner-interface
-sidebar:
-  order: 100
 ---
 
 Defines the interaces for "manager tuner" classes

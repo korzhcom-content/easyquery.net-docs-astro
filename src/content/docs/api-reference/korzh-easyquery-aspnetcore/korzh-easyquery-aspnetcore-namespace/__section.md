@@ -1,2 +1,1 @@
 # Korzh.EasyQuery.AspNetCore namespace
-

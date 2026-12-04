@@ -2,8 +2,6 @@
 title: CsvDataExportSettings class
 slug: >-
   api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class
-sidebar:
-  order: 100
 ---
 
 Represents csv format used during exporting operations
@@ -12,7 +10,7 @@ public class EasyData.Export.CsvDataExportSettings
     : BasicDataExportSettings
 
 ```
-Package: `EasyData.Exporters.Default` (targets: `netstandard2.0`)
+Package: `EasyData.Exporters.Default` (targets: `netstandard2.0`, `netstandard2.1`)
 
 Assembly: `EasyData.Exporters.Default.dll`
 
@@ -29,6 +27,7 @@ Assembly: `EasyData.Exporters.Default.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
+| AddBOM | `bool` | Gets or sets a value indicating whether we should add BOM at the beginning of the result stream. | 
 | CommentCharacter | `string` | Sets the commanet characetr. | 
 | QuoteAlways | `bool` | Gets or sets a value indicating whether we should always put quotes around field values.  If it's false - quotes will be added only if it's necessary. | 
 | Separator | `string` | Sets the separator. | 

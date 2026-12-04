@@ -2,8 +2,6 @@
 title: DbModelXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodelxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

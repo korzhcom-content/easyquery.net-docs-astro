@@ -1,8 +1,6 @@
 ---
 title: MetaDataReadWriteOptions class
 slug: api-reference/easydata-core/easydata-namespace/metadatareadwriteoptions-class
-sidebar:
-  order: 100
 ---
 
 Represents different options used during meta data loading or saving
@@ -10,7 +8,7 @@ Represents different options used during meta data loading or saving
 public static class EasyData.MetaDataReadWriteOptions
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 
@@ -23,6 +21,7 @@ Assembly: `EasyData.Core.dll`
 | Description | `UInt64` |  | 
 | Editors | `UInt64` |  | 
 | Entities | `UInt64` |  | 
+| HumanReadable | `UInt64` |  | 
 | KeepCurrent | `UInt64` |  | 
 
 

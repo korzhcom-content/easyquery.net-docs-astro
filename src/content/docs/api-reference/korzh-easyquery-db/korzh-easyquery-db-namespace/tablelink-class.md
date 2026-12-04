@@ -1,8 +1,6 @@
 ---
 title: TableLink class
 slug: api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelink-class
-sidebar:
-  order: 100
 ---
 
 Represents link between two tables
@@ -27,8 +25,12 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | --- | --- | --- | 
 | ConditionExpr | `string` | Gets or sets the expression of link condition.  This expression will be used if [Korzh.EasyQuery.Db.TableLink.Conditions](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelink-class) list is empty. | 
 | Conditions | [TableLink.ConditionList](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelink-conditionlist-class) | Gets list of linking conditions. | 
+| Id | `string` |  | 
 | IsEnabled | `bool` | Determines whether the link can be used on query building. | 
-| LnkType | [TableLinkType](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelinktype-enum) | Gets or sets the type of the link (inner, left, right or full). | 
+| IsObligatory | `bool` | Gets or sets a value indicating whether this link is obligatory.  It means that if two tables participate in a query then  this link will be added in any case even if these 2 tables are already joined to some other tables. | 
+| JunctionTable | [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) | Gets or sets the second table of the link. | 
+| LinkType | [TableLinkType](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelinktype-enum) | Gets or sets the type of the link (inner, left, right or full). | 
+| LnkType | [TableLinkType](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelinktype-enum) |  | 
 | Model | [DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) |  | 
 | QuoteFields | `bool` | Gets or sets a value indicating whether field names in link conditions should be quoted in SQL expressions. | 
 | Table1 | [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) | Gets or sets the first table of the link. | 

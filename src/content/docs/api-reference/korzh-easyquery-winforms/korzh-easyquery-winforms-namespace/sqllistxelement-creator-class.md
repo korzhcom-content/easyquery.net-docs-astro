@@ -2,8 +2,6 @@
 title: SqlListXElement.Creator class
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/sqllistxelement-creator-class
-sidebar:
-  order: 100
 ---
 
 Implements ICreator interface for [Korzh.EasyQuery.WinForms.SqlListXElement](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/sqllistxelement-class) class
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.WinForms.SqlListXElement.Creator
     : XElement.ICreator
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

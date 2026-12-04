@@ -1,2 +1,1 @@
 # Korzh.EasyQuery.Db namespace
-

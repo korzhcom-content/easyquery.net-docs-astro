@@ -2,8 +2,6 @@
 title: SqlListXElement class
 slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/sqllistxelement-class
-sidebar:
-  order: 100
 ---
 
 Represents special kind of LIST row element which gets list of available values from database.
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.WinForms.SqlListXElement
     : ListXElement
 
 ```
-Package: `Korzh.EasyQuery.WinForms` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms` (targets: `net10.0-windows7.0`, `net461`, `net5.0-windows7.0`, `net6.0-windows7.0`, `net8.0-windows7.0`, `netcoreapp3.1`)
 
 Assembly: `Korzh.EasyQuery.WinForms.dll`
 

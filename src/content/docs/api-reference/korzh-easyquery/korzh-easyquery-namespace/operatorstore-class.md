@@ -1,8 +1,6 @@
 ---
 title: OperatorStore class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/operatorstore-class
-sidebar:
-  order: 100
 ---
 
 This class represents the list of operators associated with a particular DataModel
@@ -26,6 +24,6 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Reads all operator's properties from JSON (asynchronous way). | 
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Reads all operator's properties from JSON (asynchronous way). | 
 | RemoveItem(`int` index) | `void` | Removes the item. | 
-| WriteToJsonAsync(`JsonWriter` writer) | `Task` | Writes all operator's properties to JSON (asynchronous way). |
+| WriteToJsonAsync(`JsonWriter` writer, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Writes all operator's properties to JSON (asynchronous way). |

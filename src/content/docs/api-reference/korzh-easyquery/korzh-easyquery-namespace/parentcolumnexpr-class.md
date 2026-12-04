@@ -1,8 +1,6 @@
 ---
 title: ParentColumnExpr class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/parentcolumnexpr-class
-sidebar:
-  order: 100
 ---
 
 Represents a parent-column expression.
@@ -39,6 +37,6 @@ Assembly: `Korzh.EasyQuery.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | LoadFromXmlReader(`XmlReader` reader) | `void` | Loads expression from XML reader. | 
-| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one expression property from JSON (asynchronous way). | 
+| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one expression property from JSON (asynchronous way). | 
 | SaveToXmlWriter(`XmlWriter` writer, `string` tagName) | `void` | Saves expression to XML writer. | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer) | `Task` | Writes all experssion properties to JSON (asynchronous way).  This method must be overriden in the descendant classes |
+| WritePropertiesToJsonAsync(`JsonWriter` writer, `CancellationToken` ct) | `Task` | Writes all experssion properties to JSON (asynchronous way).  This method must be overriden in the descendant classes |

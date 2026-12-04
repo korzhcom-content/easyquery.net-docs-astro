@@ -2,8 +2,6 @@
 title: EqOkActionResult class
 slug: >-
   api-reference/korzh-easyquery-aspnet4/korzh-easyquery-aspnet-namespace/eqokactionresult-class
-sidebar:
-  order: 100
 ---
 
 Represents a special kind of `System.Web.Mvc.ActionResult` which allows to build an OK (status code 200) response with some extra data  Implements the <seealso cref="T:System.Web.Mvc.ActionResult" />

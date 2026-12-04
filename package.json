@@ -9,7 +9,9 @@
     "preview": "astro preview",
     "astro": "astro",
     "check": "spider http://localhost:4321/easyquery/docs",
-    "generate:indexes": "node tools/add-indexes.js ./src/content/docs"
+    "generate:indexes": "node tools/add-indexes.js ./src/content/docs",
+    "apiref": "node tools/apiref/generate.mjs",
+    "test:apiref": "node --test \"tools/apiref/test/*.test.mjs\""
   },
   "dependencies": {
     "@astrojs/starlight": "^0.34.4",

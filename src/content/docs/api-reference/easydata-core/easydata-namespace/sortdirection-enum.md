@@ -1,19 +1,17 @@
 ---
 title: SortDirection enum
-slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/sortdirection-enum
-sidebar:
-  order: 100
+slug: api-reference/easydata-core/easydata-namespace/sortdirection-enum
 ---
 
 Represents sorting direction.
 ```csharp
-public enum Korzh.EasyQuery.SortDirection
+public enum EasyData.SortDirection
     : Enum
 
 ```
-Package: `Korzh.EasyQuery` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
-Assembly: `Korzh.EasyQuery.dll`
+Assembly: `EasyData.Core.dll`
 
 ### Enum
 

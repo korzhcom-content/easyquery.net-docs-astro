@@ -1,8 +1,6 @@
 ---
 title: Operator class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class
-sidebar:
-  order: 100
 ---
 
 Represents a logical expression or "predicate". For example: "less than", "is equal to", "starts with".
@@ -32,16 +30,16 @@ Assembly: `Korzh.EasyQuery.dll`
 | MainText | `string` | Gets the main part of operator's DisplayFormat (this text will be shown as link in query panel) | 
 | MathSymbol | `string` | Gets the math symbol that represents this operator. | 
 | Model | [DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) | Gets or sets the model. | 
+| OperandNumber | `int` | Gets the number of parameters which are taken by the operator. | 
 | Operands | [OperandList](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operandlist-class) | Gets the operands for this operator. | 
-| ParamCount | `int` | Gets the number of parameters which are taken by the operator. | 
 
 
 ### Methods
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| CalcParamCount() | `void` | Calculates the count of the parameters. | 
+| CalcNumberOfOperands() | `void` | Calculates the count of the parameters. | 
 | GetOperand(`int` operandIndex) | [Operand](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operand-class) | Gets the operand of current operator by its index. | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Reads operator's content from the JSON (asynchronous way). | 
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Reads operator's content from the JSON (asynchronous way). | 
 | ToString() | `string` | Returns a <see cref="T:System.String"></see> that represents the current <see cref="T:System.Object"></see>. | 
-| WriteToJsonAsync(`JsonWriter` writer) | `Task` | Writes operator's content to JSON (asynchronous way). |
+| WriteToJsonAsync(`JsonWriter` writer, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Writes operator's content to JSON (asynchronous way). |

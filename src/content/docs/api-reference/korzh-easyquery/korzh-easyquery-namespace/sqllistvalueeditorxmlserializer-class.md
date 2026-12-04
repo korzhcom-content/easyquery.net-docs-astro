@@ -2,8 +2,6 @@
 title: SqlListValueEditorXmlSerializer class
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/sqllistvalueeditorxmlserializer-class
-sidebar:
-  order: 100
 ---
 
 ```csharp

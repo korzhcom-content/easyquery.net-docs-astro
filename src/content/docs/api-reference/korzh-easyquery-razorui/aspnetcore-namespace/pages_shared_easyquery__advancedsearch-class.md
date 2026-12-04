@@ -2,8 +2,6 @@
 title: Pages_Shared_EasyQuery__AdvancedSearch class
 slug: >-
   api-reference/korzh-easyquery-razorui/aspnetcore-namespace/pages_shared_easyquery__advancedsearch-class
-sidebar:
-  order: 100
 ---
 
 ```csharp
@@ -11,7 +9,7 @@ public class AspNetCore.Pages_Shared_EasyQuery__AdvancedSearch
     : RazorPage<object>
 
 ```
-Package: `Korzh.EasyQuery.RazorUI` (targets: `net5.0`, `netcoreapp3.1`, `netstandard2.0`)
+Package: `Korzh.EasyQuery.RazorUI` (targets: `net5.0`, `netstandard2.0`)
 
 Assembly: `Korzh.EasyQuery.RazorUi.Views.dll`
 

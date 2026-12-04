@@ -2,8 +2,6 @@
 title: ColumnDescriptor struct
 slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-namespace/columndescriptor-struct
-sidebar:
-  order: 100
 ---
 
 Contains descriptor for creating column.
@@ -20,19 +18,20 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ColumnDescriptor([EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) expr) | `void` | Creates an instance of <see cref="T:Korzh.EasyQuery.ColumnDescriptor"></see> | 
-| ColumnDescriptor(`string` attrId, `string` funcId = <span style='color: blue'>null</span>) | `void` | Creates an instance of <see cref="T:Korzh.EasyQuery.ColumnDescriptor"></see> | 
+| ColumnDescriptor([EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) expr, `string` caption = <span style='color: blue'>null</span>) | `void` | Creates an instance of <see cref="T:Korzh.EasyQuery.ColumnDescriptor"></see> | 
+| ColumnDescriptor(`string` attrId, `string` funcId = <span style='color: blue'>null</span>, [SortDirection](/easyquery/docs/api-reference/easydata-core/easydata-namespace/sortdirection-enum) sorting = 0) | `void` | Creates an instance of <see cref="T:Korzh.EasyQuery.ColumnDescriptor"></see> | 
 
 
 ### Properties
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| AttrId | `string` | The attribute id. | 
+| AttrId | `string` | The attribute ID. | 
 | Caption | `string` | The caption. | 
 | Expr | [EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) | The expression | 
 | FuncId | `string` | The aggregate function Id | 
-| Sorting | [SortDirection](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/sortdirection-enum) | The sort direction. | 
+| IsHidden | `bool` | If <c>true</c> the column should be hidden (not visible in the result set). | 
+| Sorting | [SortDirection](/easyquery/docs/api-reference/easydata-core/easydata-namespace/sortdirection-enum) | The sort direction. | 
 
 
 ### Static Properties

@@ -2,8 +2,6 @@
 title: EasyQueryManagerLinqResolver<T> class
 slug: >-
   api-reference/korzh-easyquery-linq/microsoft-extensions-dependencyinjection-namespace/easyquerymanagerlinqresolver-t--class
-sidebar:
-  order: 100
 ---
 
 This is an auxiliary class which implements [Korzh.EasyQuery.Services.IEasyQueryManagerResolver](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/ieasyquerymanagerresolver-interface) interface  to register EasyQueryManagerLinq during the intialization of EasyQuery services.

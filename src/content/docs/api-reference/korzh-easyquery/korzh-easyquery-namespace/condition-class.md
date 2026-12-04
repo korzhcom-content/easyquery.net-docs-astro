@@ -1,8 +1,6 @@
 ---
 title: Condition class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class
-sidebar:
-  order: 100
 ---
 
 Represents one condition in the query.
@@ -52,6 +50,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | --- | --- | --- | 
 | AddConditionGroup([LinkType](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-linktype-enum) lnkType = 99) | [Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) | Creates and adds a new group of conditions into the current one | 
 | AddConditionWithExpr(`string` attrId, `string` operatorId, `EqExpression[]` values) | [Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) | Adds a simple condition by the entity attribute's ID, the operator's ID and the list of values | 
+| AddCustomCondition(`string` operatorId, `EqExpression[]` expressions) | [Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) |  | 
 | AddSimpleCondition(`string` attrId, `string` operatorId = <span style='color: blue'>null</span>, `String[]` values) | [Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) | Adds a simple condition by attribute ID, operator ID and a list of values | 
 | AddSimpleCondition([EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) attr, [Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) op, `EqExpression[]` exprs) | [Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) | Adds a simple condition by attribute ID, operator ID and a list of values | 
 | AdjustOperator() | `void` | Adjusts the operator by base expression. | 
@@ -64,31 +63,35 @@ Assembly: `Korzh.EasyQuery.dll`
 | CreateValueExprByOperand([Operand](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operand-class) opnd) | [EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) | Creates a value expression by operand. | 
 | DoExprContentChanged(`object` sender, `EventArgs` e) | `void` | Does the expr changed. | 
 | EndUpdate() | `void` | Ends the update process.  Raises ConditionsChange event if some modification(s) was(were) made during update process. | 
+| Find(`Func`&lt;[Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class), `bool`&gt; conditionPredicate, `bool` processGroup = True) | [Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) | Search all sub-conditions of this condition and returns the first condition  for which conditionPredicate function returns <c>true</c> | 
 | FindCondByAttr([EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) attr) | [Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) | Finds the condition the by entity attribute set in the left part of this condition. | 
 | GetBaseAttr() | [EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) | Gets the base entity attribute for this condition. | 
 | GetConditionGroupHeader() | `string` | Gets the condition group header text. | 
-| GetConditionText([QueryTextFormats](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querytextformats-class) formats, `string` levelSpace, `string` prefix) | `string` | Returns text representation of the search condition | 
+| GetConditionGroupText([QueryTextFormats](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querytextformats-class) formats, `string` levelSpace, `string` prefix) | `string` | Returns text representation of the search condition | 
 | GetHaving() | `bool` | Gets a value indicating whether this condition must be placed into HAVING clause in result SQL.  Must be overriden in the inherited classes | 
 | GetOffspringCount() | `int` | Gets the number of all offspings of the condition group | 
 | GetOldClassName() | `string` | Gets the old name of the condition class (PDCT or SMPL). | 
 | GetOperand(`int` index) | [Operand](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operand-class) | Gets the condition operand based on its index. Index 0 stands for an attribute | 
-| GetSimpleConditionText([QueryTextFormats](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querytextformats-class) formats, `string` levelSpace, `string` prefix) | `string` | Returns text representation of thesimple condition | 
+| GetSimpleConditionText([QueryTextFormats](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querytextformats-class) formats, `string` levelSpace, `string` prefix) | `string` | Returns text representation of a simple condition | 
 | GetText([QueryTextFormats](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querytextformats-class) formats) | `string` | Returns text representation of condition | 
 | GetText() | `string` | Returns text representation of condition | 
 | GetText([QueryTextFormats](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querytextformats-class) formats, `string` levelSpace, `string` prefix) | `string` | Returns text representation of condition | 
 | GetUsedEntities() | `IEnumerable`&lt;[Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class)&gt; | Gets the list of entities that are used in conditions of this group. | 
 | InsertSimpleCondition(`int` index, [EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) attr, [Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) op, `EqExpression[]` exprs) | [Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) | Inserts a simple condition by the attribute, the operator and the list of expressions | 
+| IsGhostBaseExpr() | `bool` |  | 
 | LoadFromXmlReader(`XmlReader` reader) | `void` | Loads the propertis of the [Korzh.EasyQuery.Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class) from the XML reader. | 
 | LoadXmlAttributes(`XmlReader` reader) | `void` | Loads conditions node attributes from XML reader. | 
 | MoveDown() | `void` | Moves the condition to one position down (taking into account the level of other conditions). | 
 | MoveUp() | `void` | Moves the condition to one position up (taking into account the level of other conditions). | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` | Reads the content of the condition from JSON  (asynchronous way). | 
-| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one property of the condition from JSON  (asynchronous way). | 
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Reads the content of the condition from JSON  (asynchronous way). | 
+| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one property of the condition from JSON  (asynchronous way). | 
 | RecreateValueExpr(`int` index) | [EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) | Recreates the value expression. | 
 | Refresh() | `void` | Refreshes this instance. | 
+| RemoveThis() | `void` | Removes this condition from the query | 
+| ReplaceMacrosWithTexts(`StringBuilder` sb) | `void` |  | 
 | Reset() | `void` | Clears the condition list and resets linking type | 
 | SaveToXmlWriter(`XmlWriter` writer) | `void` | Saves condition object to XML writer. | 
-| Scan(`Action`&lt;[Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class)&gt; conditionHandler, `bool` processRoot = True) | `void` | Scans all sub-conditions of this condition group and calls a handler for each of them | 
+| Scan(`Action`&lt;[Condition](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/condition-class)&gt; conditionHandler, `bool` processGroup = True) | `void` | Scans all sub-conditions of this condition group and calls a handler for each of them | 
 | SetEnabled(`bool` newValue, `bool` updateChildren = True, `bool` silent = False) | `void` | Sets the Enabled property. | 
 | SetOperator([Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) newOperator) | `void` | Sets the operator. | 
 | SetOperatorSilent([Operator](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/operator-class) newOperator) | `void` | Sets the operator in "silent" mode (no event is raised, no expression is adjusted). | 
@@ -97,8 +100,8 @@ Assembly: `Korzh.EasyQuery.dll`
 | SetValueExpr(`int` index, [EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) expr) | `void` | Sets the value expression. | 
 | ShiftLevel(`bool` up) | `void` | Shifts the row level (taking into account the level of other rows) | 
 | WriteContentToXml(`XmlWriter` writer) | `void` | Writes the content of condition to the XmlWriter object. | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer) | `Task` | Writes all condition properties to JSON (asynchronous way).  (this method can be overriden in inherited classes) | 
-| WriteToJsonAsync(`JsonWriter` writer) | `Task` | Writes the content of the condition to JSON (asynchronous way). | 
+| WritePropertiesToJsonAsync(`JsonWriter` writer, `CancellationToken` ct) | `Task` | Writes all condition properties to JSON (asynchronous way).  (this method can be overriden in inherited classes) | 
+| WriteToJsonAsync(`JsonWriter` writer, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Writes the content of the condition to JSON (asynchronous way). | 
 
 
 ### Static Fields

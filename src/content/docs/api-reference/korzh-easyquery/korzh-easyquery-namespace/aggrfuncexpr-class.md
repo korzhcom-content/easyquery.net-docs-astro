@@ -1,8 +1,6 @@
 ---
 title: AggrFuncExpr class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/aggrfuncexpr-class
-sidebar:
-  order: 100
 ---
 
 Represents an expression which is a result of applying some functions to other expressions
@@ -51,7 +49,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | --- | --- | --- | 
 | AssignExpr([EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) expr) | `void` | Assigns some expression to this one.  For AggrFuncExpr class this method assigns the Expression object passed in parameter to Argument property | 
 | LoadFromXmlReader(`XmlReader` reader) | `void` | Loads expression from XML. | 
-| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one property from JSON (asynchronous way). | 
+| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one property from JSON (asynchronous way). | 
 | SaveToXmlWriter(`XmlWriter` writer, `string` tagName) | `void` | Saves expression to XML writer. | 
 | SetContentSilent(`string` val, `string` txt) | `void` | Sets the content of the expression silently (without calling ContentChanged event). | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer) | `Task` | Writes one property to JSON (asynchronous way). |
+| WritePropertiesToJsonAsync(`JsonWriter` writer, `CancellationToken` ct) | `Task` | Writes one property to JSON (asynchronous way). |

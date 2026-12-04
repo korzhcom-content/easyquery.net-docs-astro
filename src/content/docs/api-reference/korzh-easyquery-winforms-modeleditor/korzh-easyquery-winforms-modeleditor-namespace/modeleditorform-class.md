@@ -2,8 +2,6 @@
 title: ModelEditorForm class
 slug: >-
   api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/modeleditorform-class
-sidebar:
-  order: 100
 ---
 
 Represents the main form of Data Model Editor
@@ -12,7 +10,7 @@ public class Korzh.EasyQuery.WinForms.ModelEditor.ModelEditorForm
     : Form
 
 ```
-Package: `Korzh.EasyQuery.WinForms.ModelEditor` (targets: `net461`, `net5.0-windows7.0`, `netcoreapp3.1`)
+Package: `Korzh.EasyQuery.WinForms.ModelEditor` (targets: `net10.0-windows7.0`, `net461`, `net6.0-windows7.0`, `net8.0-windows7.0`)
 
 Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 
@@ -57,6 +55,7 @@ Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 | DeleteSelectedEntityObj() | `void` | Deletes the selected entity object | 
 | Dispose(`bool` disposing) | `void` | Clean up any resources being used. | 
 | EndRendering() | `void` | Closes the rendering operation. Each StartRendering call must be closed by EndRendering. | 
+| FillDataAttrByFieldInfo([EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) attr, [DbFieldInfo](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbfieldinfo-class) fieldInfo) | `void` |  | 
 | GetSelectedAttr() | [DbEntityAttr](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbentityattr-class) | Gets the selected attribute. | 
 | LaunchAddTablesDlg() | `bool` | Launches Add Tables dialog | 
 | LoadConfig([ConfigSettings](/easyquery/docs/api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/configsettings-class) config) | `void` |  | 
@@ -88,4 +87,5 @@ Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 | SaveTableProps([Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) table) | `void` | Save the current state of dialog controls into associated `Korzh.EasyQuery.Table` object | 
 | ShowEQBConnection([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, [DbGate](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbgate-class) gate) | `bool` | Shows the EQB connection. | 
 | ShowValueEditorPropsDlg([ValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/valueeditor-class) valueEditor) | `bool` | Shows the dialog which allow to edit value editor properties. | 
+| SortEntitiesAndAttributes() | `void` |  | 
 | StartRendering() | `void` | Sets internal "IsRendering" attribute  Call this method to avoid useless operations while the properties of some model object (e.g. an operator) are rendered |

@@ -1,8 +1,6 @@
 ---
 title: EntityAttrExpr class
 slug: api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattrexpr-class
-sidebar:
-  order: 100
 ---
 
 An EqExpression descendant that represents an entity attribute.
@@ -20,6 +18,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | EntityAttrExpr([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, [EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) attr) | `void` |  | 
+| EntityAttrExpr([EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) attr) | `void` |  | 
 
 
 ### Properties
@@ -29,6 +28,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | Attribute | [EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) | Gets or sets the attribute. | 
 | CustomFunc | `string` | Gets the custom func for expression if defined | 
 | DataType | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) | Gets the type of the expression. | 
+| HasSubQuery | `bool` | Gets a boolean value indicating whether this expression contains a sub-query. | 
 | IsAggregate | `bool` | Gets a value indicating whether this expression is aggregate. | 
 | IsParentExpr | `bool` | Gets a value indicating whether this instance is a parent expression. | 
 | Kind | [DataKind](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datakind-enum) | Gets the expression kind. | 
@@ -43,8 +43,8 @@ Assembly: `Korzh.EasyQuery.dll`
 | --- | --- | --- | 
 | AssignExpr([EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) expr) | `void` | Assigns some expression to this one.  This method just does nothing in the base class but can perform some actions in Expression descendants. | 
 | LoadFromXmlReader(`XmlReader` reader) | `void` | Loads expression from XML. | 
-| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName) | `Task` | Reads one property of the expression (asynchronous way). or skips unused from the JSON reader. | 
+| ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one property of the expression (asynchronous way). or skips unused from the JSON reader. | 
 | SaveToXmlWriter(`XmlWriter` writer, `string` tagName) | `void` | Saves the expression to XML writer. | 
 | SetAttribute([EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) attr) | `void` | Sets the entity attribute. | 
 | SetContentSilent(`string` val, `string` txt) | `void` | Sets the content of the expression silently (without calling ContentChanged event). | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer) | `Task` | Saves propeerties of the expression (asynchronous way). to JSON writer. |
+| WritePropertiesToJsonAsync(`JsonWriter` writer, `CancellationToken` ct) | `Task` | Saves propeerties of the expression (asynchronous way). to JSON writer. |

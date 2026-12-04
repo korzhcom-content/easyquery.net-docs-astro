@@ -2,8 +2,6 @@
 title: LinqQueryBuilder class
 slug: >-
   api-reference/korzh-easyquery-linq/korzh-easyquery-linq-namespace/linqquerybuilder-class
-sidebar:
-  order: 100
 ---
 
 Builds Linq expressions

@@ -2,8 +2,6 @@
 title: EasyQueryOptionsExtentionsDb class
 slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/easyqueryoptionsextentionsdb-class
-sidebar:
-  order: 100
 ---
 
 Contains several extension methods for EasyQueryOptions  which allows to tune up the EasyQuery manager and middleware.
@@ -19,7 +17,7 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| UseDbCommandTuner(<span style='color: blue'>this</span> [EasyQueryOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryoptions-class) options, `Action`&lt;`T`&gt; tuner) | `void` |  | 
+| UseDbCommandTuner(<span style='color: blue'>this</span> [EasyQueryOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryoptions-class) options, `Action`&lt;[EasyQueryManager](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyquerymanager-class), `T`&gt; tuner) | `void` |  | 
 | UseDbConnection(<span style='color: blue'>this</span> [EasyQueryOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryoptions-class) options, `string` connectionString = <span style='color: blue'>null</span>) | `void` |  | 
 | UseDbConnection(<span style='color: blue'>this</span> [EasyQueryOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryoptions-class) options, `Func`&lt;[EasyQueryManager](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyquerymanager-class), `T`&gt; resolver) | `void` |  | 
 | UseDbConnectionModelLoader(<span style='color: blue'>this</span> [EasyQueryOptions](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryoptions-class) easyQueryOptions, `Action`&lt;[DbConnectionModelLoaderOptions](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbconnectionmodelloaderoptions-class)&gt; configurator = <span style='color: blue'>null</span>) | `void` | Register the model loader resolver which returns [Korzh.EasyQuery.Services.DbConnectionModelLoader](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/dbconnectionmodelloader-class) the database connection model loader. | 

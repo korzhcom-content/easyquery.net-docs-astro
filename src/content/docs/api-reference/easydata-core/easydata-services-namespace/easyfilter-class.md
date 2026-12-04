@@ -1,15 +1,13 @@
 ---
 title: EasyFilter class
 slug: api-reference/easydata-core/easydata-services-namespace/easyfilter-class
-sidebar:
-  order: 100
 ---
 
 ```csharp
 public abstract class EasyData.Services.EasyFilter
 
 ```
-Package: `EasyData.Core` (targets: `netstandard2.0`)
+Package: `EasyData.Core` (targets: `net10.0`, `net11.0`, `net6.0`, `net8.0`, `netstandard2.0`)
 
 Assembly: `EasyData.Core.dll`
 
@@ -32,4 +30,4 @@ Assembly: `EasyData.Core.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | Apply([MetaEntity](/easyquery/docs/api-reference/easydata-core/easydata-namespace/metaentity-class) entity, `bool` isLookup, `object` data) | `object` |  | 
-| ReadFromJsonAsync(`JsonReader` reader) | `Task` |  |
+| ReadFromJsonAsync(`JsonReader` reader, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` |  |
