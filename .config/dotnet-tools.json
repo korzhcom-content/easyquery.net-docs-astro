@@ -2,9 +2,12 @@
   "version": 1,
   "isRoot": true,
   "tools": {
-    "aistant.docimport": {
-      "version": "2.2.1",
-      "commands": ["aistdoc"]
+    "docfx": {
+      "version": "2.82.0",
+      "commands": [
+        "docfx"
+      ],
+      "rollForward": false
     }
   }
 }

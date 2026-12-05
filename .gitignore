@@ -24,3 +24,7 @@ pnpm-debug.log*
 # custom
 index.md
 CLAUDE.md
+
+# generated API reference (tools/apiref/build-api.mjs)
+public/api/
+docfx.log

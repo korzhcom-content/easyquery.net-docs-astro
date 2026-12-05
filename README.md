@@ -21,13 +21,13 @@ The site is built under the base path `easyquery/docs` and output to `./dist/eas
 
 ## Local development
 
-Requires Node.js 22+ and npm. All commands run from the repository root:
+Requires Node.js 22+, npm and the .NET SDK 10 (for the API reference; `dotnet tool restore` once). All commands run from the repository root:
 
 | Command | Action |
 | :-- | :-- |
 | `npm install` | Install dependencies |
 | `npm run dev` | Start the dev server at `localhost:4321` (pages live under `/easyquery/docs`) |
-| `npm run build` | Generate section indexes, then build the production site to `./dist/easyquery/docs` |
+| `npm run build` | Build the API reference (see below), generate section indexes, then build the production site to `./dist/easyquery/docs` |
 | `npm run preview` | Preview the production build locally |
 | `npm run generate:indexes` | Regenerate section `index.md` files without a full build |
 | `npm run check` | Crawl the **running** dev server for broken links |
@@ -40,17 +40,18 @@ $env:CHECK_LINKS=1; npm run build
 
 ## API reference
 
-The pages under `src/content/docs/api-reference/` are **generated — do not edit them by hand**. They come from the published NuGet packages of EasyQuery.NET and EasyData, through AistDoc (a local dotnet tool pinned in `.config/dotnet-tools.json`).
+The API reference at `/easyquery/docs/api/` is **generated at build time** — nothing of it is committed, and there is nothing to edit by hand. `npm run build` first runs `tools/apiref/build-api.mjs`, which downloads the NuGet packages of EasyQuery.NET and EasyData at the versions recorded in `tools/apiref/apiref.json`, takes one target framework per package (`netstandard2.0`, else `net461`), runs docfx (a local dotnet tool pinned in `.config/dotnet-tools.json`) and writes the HTML to `public/api/` (git-ignored), which Astro copies into the site. If a download, docfx or the output check fails, the build fails and Netlify keeps the previous deploy.
+
+docfx 2.82.0 needs the **.NET SDK 10** — `global.json` pins it, because on the .NET 11 runtime docfx loads no assembly. Netlify's build image ships only SDK 8, so there the script installs SDK 10 with `dotnet-install.sh` first (a few seconds; the whole API step takes about a minute).
 
 | Command | Action |
 | :-- | :-- |
-| `dotnet tool restore` | Install the pinned AistDoc (once per machine) |
-| `npm run apiref` | Regenerate every family that has a new stable release on nuget.org |
-| `npm run apiref -- --family EasyQuery --version 7.5.1` | Regenerate one family at a given version |
-| `npm run test:apiref` | Run the generator's unit tests |
+| `npm run apiref:check` | Report, per family, whether nuget.org has a newer stable release |
+| `npm run apiref:check -- --write` | Same, and record the new versions in `apiref.json` |
+| `npm run apiref:build` | Build only the API reference into `public/api/` (the docfx log goes to `docfx.log`) |
+| `npm run test:apiref` | Run the scripts' unit tests |
 
-`tools/apiref/apiref.json` lists the packages and records the version each family was generated from. The command never commits; review the `git diff` and the report it prints. Pages that disappear need a redirect in the korzh.com site (`source/_redirects` in the website repository), not here — `src/content/docs/_redirects` is not deployed.
-
+Updating the reference after a release is a change of the versions in `apiref.json`: `apiref:check -- --write`, `npm run build` and look at the result, then a pull request with that one file. A family is updated only when all its packages have the new version (otherwise "not ready"); a major version change stops the check.
 ## Dependencies
 
 This is a self‑contained Astro project — there are **no git submodules and no sibling repositories required** to build it. All dependencies are npm packages declared in `package.json`, most notably:

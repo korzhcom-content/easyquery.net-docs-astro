@@ -54,7 +54,9 @@ export default defineConfig({
 				...getSidebar("./src/content/docs/data-model-editor", true),
 				{ label: "End-user's guide", slug: "end-user-guide" },
 				...getSidebar("./src/content/docs/release-notes/", true),
-				...getSidebar("./src/content/docs/api-reference/", true),
+				// Generated at build time into public/api/ by tools/apiref/build-api.mjs (docfx). The link names
+				// index.html: docfx pages use relative asset links, and trailingSlash "never" would drop the slash.
+				{ label: "API reference", link: "/api/index.html" },
 				...getSidebar("./src/content/docs/api-reference-4x/", true),
 				...getSidebar("./src/content/docs/api-reference-5x/", true),
 			],
