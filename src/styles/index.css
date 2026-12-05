@@ -99,7 +99,11 @@
 
 table {
     border-collapse: collapse;
-    width: 100%;
+    /* Starlight renders tables as a scrolling block; at width: 100% the block's
+       border spanned the column while the rows stayed as wide as their content,
+       leaving the frame open on narrow tables (e.g. an empty Description). */
+    width: max-content;
+    max-width: 100%;
     margin-bottom: 1rem;
     border: 1px solid var(--sl-color-gray-5);
 
@@ -135,4 +139,14 @@ table {
     white-space: normal;
     overflow-wrap: anywhere;
     word-break: break-word;
+}
+
+/* Starlight lets inline code break anywhere, so in a table the browser
+   squeezes code-only columns (Type) to one character and splits "Task" into
+   "Tas/k". Keep code whole except in the last (description) column, where
+   long qualified names such as System.Windows.Forms.Control.OnKeyDown(...)
+   still need to wrap. */
+.sl-markdown-content table td:not(:last-child) code {
+    overflow-wrap: normal;
+    word-break: normal;
 }
