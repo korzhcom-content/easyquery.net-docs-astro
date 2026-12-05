@@ -136,3 +136,13 @@ table {
     overflow-wrap: anywhere;
     word-break: break-word;
 }
+
+/* Starlight lets inline code break anywhere, so in a table the browser
+   squeezes code-only columns (Type) to one character and splits "Task" into
+   "Tas/k". Keep code whole except in the last (description) column, where
+   long qualified names such as System.Windows.Forms.Control.OnKeyDown(...)
+   still need to wrap. */
+.sl-markdown-content table td:not(:last-child) code {
+    overflow-wrap: normal;
+    word-break: normal;
+}
