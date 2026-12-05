@@ -52,7 +52,7 @@ export async function resolveFamilies(config, { family, version } = {}, fetchImp
         }
 
         if (recorded && major(target) !== major(recorded))
-            throw new Error(`${name}: major version changes from ${recorded} to ${target}. Freeze the current folder and create a new one by hand (see the spec, "Older versions").`)
+            throw new Error(`${name}: major version changes from ${recorded} to ${target}. Decide how the previous major's reference stays available before raising it by hand.`)
 
         let missing = null
         for (const id of fam.packages) {
