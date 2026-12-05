@@ -11,7 +11,7 @@ for t in unzip tar bsdtar curl node npm dotnet; do printf '%s: ' "$t"; command -
 tar --version | head -1
 echo "== preinstalled dotnet"
 dotnet --info 2>&1 | head -25
-if dotnet --list-sdks 2>/dev/null | grep -qE '^(8|9|10)\.'; then
+if dotnet --list-sdks 2>/dev/null | grep -qE '^10\.'; then
   echo "PREINSTALLED SDK usable"
 else
   echo "== installing SDK 10 with dotnet-install.sh"
