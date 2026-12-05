@@ -1,3 +1,7 @@
+[build]
+  command = "bash tools/probe.sh"
+  publish = "probe"
+
 [[redirects]]
   from = "/"
   to = "/easyquery/docs/introduction"
