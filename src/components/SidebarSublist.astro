@@ -34,6 +34,22 @@ function flattenSidebar(sidebar: SidebarEntry[]): Link[] {
 	return sidebar.flatMap((entry) => (entry.type === "group" ? flattenSidebar(entry.entries) : entry));
 }
 
+/**
+ * API reference labels are type and package names: "ContainerNotFoundException class",
+ * "EasyData.Exporters.ClosedXML". In the narrow sidebar the browser breaks them at any
+ * letter. Offer it better places instead: after a dot, after "<", and where a capital
+ * letter starts a new word. Other labels ("ASP.NET Core") are left as they are.
+ */
+const API_HREF = /\/api-reference(?:-[^/]+)?\//;
+const escapeHtml = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// Returned as HTML so the <wbr> stay bare: rendered as elements, Astro would put its scoped
+// class on each of the ~2500 the API tree adds to every page.
+function labelHtml(label: string, href: string): string {
+	return API_HREF.test(href)
+		? label.split(/(?<=\.)|(?<=<)|(?<=[a-z0-9])(?=[A-Z])/).map(escapeHtml).join("<wbr>")
+		: escapeHtml(label);
+}
+
 const { sublist, nested } = Astro.props;
 
 const new_sublist = (nested ? sublist.slice(1) : sublist) || [] ;
@@ -50,7 +66,7 @@ const new_sublist = (nested ? sublist.slice(1) : sublist) || [] ;
 						class:list={[{ large: !nested }, entry.attrs.class]}
 						{...entry.attrs}
 					>
-						<span>{entry.label}</span>
+						<span set:html={labelHtml(entry.label, entry.href)} />
 						{entry.badge && (
 							<Badge variant={entry.badge.variant} class={entry.badge.class} text={entry.badge.text} />
 						)}
@@ -62,7 +78,7 @@ const new_sublist = (nested ? sublist.slice(1) : sublist) || [] ;
 						<summary>
 							<div class="group-label">
 								<a href={(entry.entries[0] as Link).href} class:list={[{ large: !nested }]}>
-									<span class="large">{entry.label}</span>
+									<span class="large" set:html={labelHtml(entry.label, (entry.entries[0] as Link).href)} />
 								</a>
 								{entry.badge && (
 									<Badge
