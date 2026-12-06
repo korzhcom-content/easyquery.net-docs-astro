@@ -16,4 +16,4 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| AddAggregation(<span style='color: blue'>this</span> [IDataExportSettings](/easyquery/docs/api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface) settings, [Query](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) query, `int` groupColCount, `string` aggrFunc = SUM, `int` aggrColIndex = -1) | `void` |  |
+| AddAggregation(<span style='color: blue'>this</span> [IDataExportSettings](/easyquery-net/api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface) settings, [Query](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) query, `int` groupColCount, `string` aggrFunc = SUM, `int` aggrColIndex = -1) | `void` |  |

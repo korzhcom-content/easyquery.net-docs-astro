@@ -17,17 +17,17 @@ Assembly: `EasyData.Core.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | DisplayFormatStore() | `void` |  | 
-| DisplayFormatStore(`Dictionary`&lt;[DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum), `List`&lt;[DisplayFormatDescriptor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/displayformatdescriptor-class)&gt;&gt; dict) | `void` |  | 
+| DisplayFormatStore(`Dictionary`&lt;[DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum), `List`&lt;[DisplayFormatDescriptor](/easyquery-net/api-reference/easydata-core/easydata-namespace/displayformatdescriptor-class)&gt;&gt; dict) | `void` |  | 
 
 
 ### Methods
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| AddOrUpdate([DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type, `string` name, `string` format, `bool` isDefault = False) | [DisplayFormatDescriptor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/displayformatdescriptor-class) |  | 
+| AddOrUpdate([DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) type, `string` name, `string` format, `bool` isDefault = False) | [DisplayFormatDescriptor](/easyquery-net/api-reference/easydata-core/easydata-namespace/displayformatdescriptor-class) |  | 
 | Clear() | `void` |  | 
-| Delete([DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type, `string` name) | `void` |  | 
-| GetDefault([DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type) | [DisplayFormatDescriptor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/displayformatdescriptor-class) |  | 
-| GetEnumerator() | `IEnumerator`&lt;`KeyValuePair`&lt;[DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum), `List`&lt;[DisplayFormatDescriptor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/displayformatdescriptor-class)&gt;&gt;&gt; |  | 
-| SetDefault([DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type, `string` name) | `void` |  | 
-| TryGetFormat([DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) type, `string` name, `DisplayFormatDescriptor&` desc) | `bool` |  |
+| Delete([DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) type, `string` name) | `void` |  | 
+| GetDefault([DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) type) | [DisplayFormatDescriptor](/easyquery-net/api-reference/easydata-core/easydata-namespace/displayformatdescriptor-class) |  | 
+| GetEnumerator() | `IEnumerator`&lt;`KeyValuePair`&lt;[DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum), `List`&lt;[DisplayFormatDescriptor](/easyquery-net/api-reference/easydata-core/easydata-namespace/displayformatdescriptor-class)&gt;&gt;&gt; |  | 
+| SetDefault([DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) type, `string` name) | `void` |  | 
+| TryGetFormat([DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) type, `string` name, `DisplayFormatDescriptor&` desc) | `bool` |  |

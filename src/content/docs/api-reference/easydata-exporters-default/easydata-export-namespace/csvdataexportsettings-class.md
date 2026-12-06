@@ -18,9 +18,9 @@ Assembly: `EasyData.Exporters.Default.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| CsvDataExportSettings() | `void` | Initializes a new instance of the [EasyData.Export.CsvDataExportSettings](/easyquery/docs/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class) class. | 
-| CsvDataExportSettings(`string` locale) | `void` | Initializes a new instance of the [EasyData.Export.CsvDataExportSettings](/easyquery/docs/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class) class. | 
-| CsvDataExportSettings(`CultureInfo` culture) | `void` | Initializes a new instance of the [EasyData.Export.CsvDataExportSettings](/easyquery/docs/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class) class. | 
+| CsvDataExportSettings() | `void` | Initializes a new instance of the [EasyData.Export.CsvDataExportSettings](/easyquery-net/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class) class. | 
+| CsvDataExportSettings(`string` locale) | `void` | Initializes a new instance of the [EasyData.Export.CsvDataExportSettings](/easyquery-net/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class) class. | 
+| CsvDataExportSettings(`CultureInfo` culture) | `void` | Initializes a new instance of the [EasyData.Export.CsvDataExportSettings](/easyquery-net/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class) class. | 
 
 
 ### Properties
@@ -37,4 +37,4 @@ Assembly: `EasyData.Exporters.Default.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Default | [CsvDataExportSettings](/easyquery/docs/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class) | Returns the default instance of [EasyData.Export.CsvDataExportSettings](/easyquery/docs/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class). |
+| Default | [CsvDataExportSettings](/easyquery-net/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class) | Returns the default instance of [EasyData.Export.CsvDataExportSettings](/easyquery-net/api-reference/easydata-exporters-default/easydata-export-namespace/csvdataexportsettings-class). |

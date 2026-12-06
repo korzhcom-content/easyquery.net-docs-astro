@@ -19,7 +19,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | --- | --- | --- | 
 | AttrId | `string` | The attribute id. | 
 | Caption | `string` | The caption. | 
-| Expr | [EqExpression](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) | The expression | 
+| Expr | [EqExpression](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpression-class) | The expression | 
 | FuncId | `string` | The aggregate function Id | 
 | IsHidden | `bool` | If <c>true</c> the column should be hidden (not visible in the result set). | 
-| Sorting | [SortDirection](/easyquery/docs/api-reference/easydata-core/easydata-namespace/sortdirection-enum) | The sort direction. |
+| Sorting | [SortDirection](/easyquery-net/api-reference/easydata-core/easydata-namespace/sortdirection-enum) | The sort direction. |

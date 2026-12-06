@@ -56,16 +56,16 @@ test('extractPackage copies dll + xml of the chosen framework only', () => {
 })
 
 test('docfx.json: one metadata pass over bin/, pages at the root, namespace tree as sidebar, modern template, Microsoft xref, search', () => {
-    const c = docfxConfig({ base: '/easyquery/docs', versions: { EasyQuery: '7.5.1', EasyData: '1.7.0' } })
+    const c = docfxConfig({ base: '/easyquery-net', versions: { EasyQuery: '7.5.1', EasyData: '1.7.0' } })
     assert.deepEqual(c.metadata[0].src, [{ src: 'bin', files: ['*.dll'] }])
     assert.deepEqual(c.build.content[0], { src: 'yml', files: ['*.yml'], exclude: ['toc.yml'], dest: '.' })
     assert.deepEqual(c.build.content[1], { src: 'yml', files: ['toc.yml'], dest: 'namespaces' })
     assert.equal(c.build.fileMetadata._tocRel['*.yml'], 'namespaces/toc.html')
-    assert.match(navbarToc({ base: '/easyquery/docs' }), /href: \/easyquery\/docs\/\n/)
+    assert.match(navbarToc({ base: '/easyquery-net' }), /href: \/easyquery-net\/\n/)
     assert.deepEqual(c.build.template, ['default', 'modern'])
     assert.deepEqual(c.build.xref, ['https://learn.microsoft.com/en-us/dotnet/.xrefmap.json'])
     assert.equal(c.build.globalMetadata._enableSearch, true)
-    assert.equal(c.build.globalMetadata._appLogoUrl, '/easyquery/docs/')
+    assert.equal(c.build.globalMetadata._appLogoUrl, '/easyquery-net/')
     assert.match(c.build.globalMetadata._appFooter, /EasyQuery 7\.5\.1, EasyData 1\.7\.0/)
 })
 
@@ -100,7 +100,7 @@ function fixtureRepo() {
     const repo = tmp()
     fs.mkdirSync(path.join(repo, 'tools', 'apiref'), { recursive: true })
     fs.writeFileSync(path.join(repo, 'tools', 'apiref', 'apiref.json'), JSON.stringify({
-        base: '/easyquery/docs',
+        base: '/easyquery-net',
         families: {
             EasyQuery: { anchor: 'Korzh.EasyQuery', version: '7.5.1', packages: ['Korzh.EasyQuery', 'Korzh.EasyQuery.Wpf'] },
             EasyData: { anchor: 'EasyData.Core', version: '1.7.0', packages: ['EasyData.Core'] },

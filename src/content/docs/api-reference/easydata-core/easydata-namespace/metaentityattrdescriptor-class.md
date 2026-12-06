@@ -23,10 +23,10 @@ Assembly: `EasyData.Core.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | Caption | `string` |  | 
-| DataType | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) |  | 
+| DataType | [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) |  | 
 | Expression | `string` |  | 
 | Id | `string` |  | 
 | IsVirtual | `bool` |  | 
-| Kind | [EntityAttrKind](/easyquery/docs/api-reference/easydata-core/easydata-namespace/entityattrkind-enum) |  | 
-| Parent | [MetaEntity](/easyquery/docs/api-reference/easydata-core/easydata-namespace/metaentity-class) |  | 
+| Kind | [EntityAttrKind](/easyquery-net/api-reference/easydata-core/easydata-namespace/entityattrkind-enum) |  | 
+| Parent | [MetaEntity](/easyquery-net/api-reference/easydata-core/easydata-namespace/metaentity-class) |  | 
 | Size | `int` |  |

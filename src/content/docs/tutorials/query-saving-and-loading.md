@@ -95,7 +95,7 @@ And here is an example how to define a button which will show the list of availa
 
 #### EqContext functions
 
-Obviously, all these operations can be initiated "manually" by calling different methods of [`EqContext` class](https://korzh.com/easyquery/javascript/docs/api-reference-6x/@easyquery/core-package/classes/eqcontext-class)
+Obviously, all these operations can be initiated "manually" by calling different methods of [`EqContext` class](https://docs.korzh.com/easyquery-js/api-reference-6x/@easyquery/core-package/classes/eqcontext-class)
 
 For example, here is a piece of code that initiates the query loading:
 

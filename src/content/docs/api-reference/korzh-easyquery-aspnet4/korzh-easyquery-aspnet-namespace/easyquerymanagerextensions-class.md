@@ -17,4 +17,4 @@ Assembly: `Korzh.EasyQuery.AspNet4.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ReadRequestContentFromStreamAsync(<span style='color: blue'>this</span> [EasyQueryManager](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyquerymanager-class) manager, `string` modelId, `Stream` stream, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Loads all reaquest's data (like query, options, etc) from the stream. |
+| ReadRequestContentFromStreamAsync(<span style='color: blue'>this</span> [EasyQueryManager](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyquerymanager-class) manager, `string` modelId, `Stream` stream, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task` | Loads all reaquest's data (like query, options, etc) from the stream. |

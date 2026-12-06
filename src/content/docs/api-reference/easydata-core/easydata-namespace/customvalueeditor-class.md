@@ -17,8 +17,8 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| CustomValueEditor() | `void` | Initializes a new instance of the [EasyData.CustomValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/customvalueeditor-class) class. | 
-| CustomValueEditor(`string` tag) | `void` | Initializes a new instance of the [EasyData.CustomValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/customvalueeditor-class) class. | 
+| CustomValueEditor() | `void` | Initializes a new instance of the [EasyData.CustomValueEditor](/easyquery-net/api-reference/easydata-core/easydata-namespace/customvalueeditor-class) class. | 
+| CustomValueEditor(`string` tag) | `void` | Initializes a new instance of the [EasyData.CustomValueEditor](/easyquery-net/api-reference/easydata-core/easydata-namespace/customvalueeditor-class) class. | 
 
 
 ### Properties
@@ -37,7 +37,7 @@ Assembly: `EasyData.Core.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one editor's property from JSON (asynchronous way). | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions, `CancellationToken` ct) | `Task` | Writes the content of the "CUSTOM" value editor to JSON (asynchronous way). | 
+| WritePropertiesToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery-net/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions, `CancellationToken` ct) | `Task` | Writes the content of the "CUSTOM" value editor to JSON (asynchronous way). | 
 
 
 ### Static Properties

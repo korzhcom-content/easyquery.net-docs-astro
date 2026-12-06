@@ -24,7 +24,7 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Parent | [Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) |  | 
+| Parent | [Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) |  | 
 | UseInConditions | `bool` |  | 
 | UseInConditionsAndResult | `bool` |  | 
 | UseInResult | `bool` |  | 

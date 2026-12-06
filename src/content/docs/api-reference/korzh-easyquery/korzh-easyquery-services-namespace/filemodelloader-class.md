@@ -4,7 +4,7 @@ slug: >-
   api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloader-class
 ---
 
-Represents a IModelLoader implemenation  which allows to load data model definitions (either XML or JSON) from the file system.  Implements the [Korzh.EasyQuery.Services.IModelLoader](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/imodelloader-interface)
+Represents a IModelLoader implemenation  which allows to load data model definitions (either XML or JSON) from the file system.  Implements the [Korzh.EasyQuery.Services.IModelLoader](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/imodelloader-interface)
 ```csharp
 public class Korzh.EasyQuery.Services.FileModelLoader
     : IModelLoader
@@ -18,12 +18,12 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| FileModelLoader(`string` dataPath) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Services.FileModelLoader](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloader-class) class. | 
-| FileModelLoader(`IOptions`&lt;[FileModelLoaderSettings](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloadersettings-class)&gt; options) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Services.FileModelLoader](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloader-class) class. | 
+| FileModelLoader(`string` dataPath) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Services.FileModelLoader](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloader-class) class. | 
+| FileModelLoader(`IOptions`&lt;[FileModelLoaderSettings](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloadersettings-class)&gt; options) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Services.FileModelLoader](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/filemodelloader-class) class. | 
 
 
 ### Methods
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| LoadModelAsync([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `string` modelId, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task`&lt;`bool`&gt; | Loads the model by its ID. |
+| LoadModelAsync([DataModel](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `string` modelId, `CancellationToken` ct = <span style='color: blue'>null</span>) | `Task`&lt;`bool`&gt; | Loads the model by its ID. |

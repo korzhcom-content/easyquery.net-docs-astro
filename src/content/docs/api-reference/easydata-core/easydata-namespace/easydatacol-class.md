@@ -15,14 +15,14 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| EasyDataCol([EasyDataColDesc](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatacoldesc-class) desc) | `void` |  | 
+| EasyDataCol([EasyDataColDesc](/easyquery-net/api-reference/easydata-core/easydata-namespace/easydatacoldesc-class) desc) | `void` |  | 
 
 
 ### Properties
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| DataType | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) | The type of data represented by the property. | 
+| DataType | [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) | The type of data represented by the property. | 
 | Description | `string` | The detailed column description. | 
 | DisplayFormat | `string` | The display format for the property. | 
 | GroupFooterColumnTemplate | `string` |  | 
@@ -31,5 +31,5 @@ Assembly: `EasyData.Core.dll`
 | IsAggr | `bool` | Indicates whether this column is an aggregate one. | 
 | Label | `string` | The label that is used for this column in UI. | 
 | OrginAttrId | `string` | Represents the ID of the metadata attribute this column is based on. | 
-| Style | [EasyDataColStyle](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatacolstyle-class) | The style of the property to display in UI. | 
-| Type | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) | The type of data represented by the property. |
+| Style | [EasyDataColStyle](/easyquery-net/api-reference/easydata-core/easydata-namespace/easydatacolstyle-class) | The style of the property to display in UI. | 
+| Type | [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) | The type of data represented by the property. |

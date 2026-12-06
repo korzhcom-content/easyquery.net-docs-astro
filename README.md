@@ -4,7 +4,7 @@
 
 The official documentation site for **EasyQuery.NET** — a data‑management framework for .NET applications. This repository contains the full documentation content (getting started, fundamentals, tutorials, how‑tos, the Data Model Editor guide, release notes, and the frozen API references of versions 4.x and 5.x; the current API reference is generated at build time) and the Astro project that builds it into a static site.
 
-The published site is served as part of **[korzh.com](https://korzh.com)** at **https://korzh.com/easyquery/docs**.
+The published site is served at **https://docs.korzh.com/easyquery-net/**, through the [docs-hub](https://github.com/korzhcom-content/docs-hub) site (see [Served at docs.korzh.com](#served-at-docskorzhcom)).
 
 ## Approach
 
@@ -15,9 +15,9 @@ It is intentionally **content‑driven**: you add and edit Markdown/MDX, and the
 - All content lives under `src/content/docs/` as `.md` / `.mdx` files.
 - The **sidebar is generated from the folder tree** (`tools/get-sidebar.js`), not hand‑maintained in config. Folder labels come from a `__section.md` heading, and ordering comes from `sidebar.order` in article frontmatter / `frontmatter.json` in folders. A few entries are listed by hand in `astro.config.mjs`: Introduction, End-user's guide, and the API reference link.
 - During the build, **section landing pages (`index.md`) are generated** from each `__section.md` (`tools/add-indexes.js`), including auto‑built "In this section" and "Subsections" link lists.
-- A small rehype plugin rewrites internal links to the deployment base path (`/easyquery/docs`), so links are authored root‑relative.
+- A small rehype plugin rewrites internal links to the deployment base path (`/easyquery-net`), so links are authored root‑relative.
 
-The site is built under the base path `easyquery/docs` and output to `./dist/easyquery/docs`.
+The site is built under the base path `easyquery-net` and output to `./dist/easyquery-net`.
 
 ## Local development
 
@@ -26,9 +26,9 @@ Requires Node.js 22+, npm and the .NET SDK 10 (for the API reference; `dotnet to
 | Command | Action |
 | :-- | :-- |
 | `npm install` | Install dependencies |
-| `npm run dev` | Start the dev server at `localhost:4321` (pages live under `/easyquery/docs`) |
+| `npm run dev` | Start the dev server at `localhost:4321` (pages live under `/easyquery-net`) |
 | `npm run start` | Same as `dev`, but opens the browser automatically |
-| `npm run build` | Build the API reference (see below), generate section indexes, then build the production site to `./dist/easyquery/docs` |
+| `npm run build` | Build the API reference (see below), generate section indexes, then build the production site to `./dist/easyquery-net` |
 | `npm run preview` | Preview the production build locally |
 | `npm run generate:indexes` | Regenerate section `index.md` files without a full build |
 | `npm run check` | Crawl the **running** dev server for broken links |
@@ -43,7 +43,7 @@ $env:CHECK_LINKS=1; npm run build
 
 ## API reference
 
-The API reference at `/easyquery/docs/api/` is **generated at build time** — nothing of it is committed, and there is nothing to edit by hand. `npm run build` first runs `tools/apiref/build-api.mjs`, which downloads the NuGet packages of EasyQuery.NET and EasyData at the versions recorded in `tools/apiref/apiref.json`, takes one target framework per package (`netstandard2.0`, else `net461`), runs docfx (a local dotnet tool pinned in `.config/dotnet-tools.json`) and writes the HTML to `public/api/` (git-ignored), which Astro copies into the site. If a download, docfx or the output check fails, the build fails and Netlify keeps the previous deploy.
+The API reference at `/easyquery-net/api/` is **generated at build time** — nothing of it is committed, and there is nothing to edit by hand. `npm run build` first runs `tools/apiref/build-api.mjs`, which downloads the NuGet packages of EasyQuery.NET and EasyData at the versions recorded in `tools/apiref/apiref.json`, takes one target framework per package (`netstandard2.0`, else `net461`), runs docfx (a local dotnet tool pinned in `.config/dotnet-tools.json`) and writes the HTML to `public/api/` (git-ignored), which Astro copies into the site. If a download, docfx or the output check fails, the build fails and Netlify keeps the previous deploy.
 
 docfx 2.82.0 needs the **.NET SDK 10** — `global.json` pins it, because on the .NET 11 runtime docfx loads no assembly. Netlify's build image ships only SDK 8, so there the script installs SDK 10 with `dotnet-install.sh` first (a few seconds; the whole API step takes about a minute).
 
@@ -79,7 +79,7 @@ This is a self‑contained Astro project — there are **no git submodules and n
 
 Outside npm, the API reference needs **docfx** 2.82.0 (a local dotnet tool, `.config/dotnet-tools.json`) and the **.NET SDK 10** (`global.json`); see [API reference](#api-reference). The API packages themselves are downloaded from nuget.org at build time.
 
-The repository it depends on at runtime is, in effect, the **korzh.com site**, which embeds this documentation via a Netlify rewrite (see below).
+The repository it depends on at runtime is, in effect, **docs-hub**, which serves this documentation at docs.korzh.com through a Netlify rewrite (see below).
 
 ## Contributing & branching
 
@@ -93,18 +93,18 @@ Deployment is handled by **Netlify** and triggered automatically on branch chang
 - **`main`** — production documentation, site `easyquerynet-docs-astro`.
 - **`dev`** — staging of in‑progress docs, site `easyquerynet-docs-dev`, which also builds a **deploy preview for every pull request** (`deploy-preview-<n>--easyquerynet-docs-dev.netlify.app`).
 
-Both build with `npm run build` and publish `./dist/easyquery/docs`. A doc change reaches the web only once it is merged into `main`.
+Both build with `npm run build` and publish `dist` (the site is built into `dist/easyquery-net/`, so its pages live under `/easyquery-net/`). A doc change reaches the web only once it is merged into `main`.
 
 Astro caches rendered Markdown in `node_modules/.astro`, and Netlify keeps that cache between builds. After a change to a file under `plugins/`, deploy with **Deploys → Trigger deploy → Clear cache and deploy site**, or the old output is republished.
 
-### Integration into korzh.com
+### Served at docs.korzh.com
 
-The deployed Netlify site is surfaced on the main korzh.com domain through a **Netlify rewrite (proxy) rule with a `200!` status**. Rather than redirecting the visitor, korzh.com proxies requests for `/easyquery/docs/*` to this site, so the documentation appears seamlessly under `https://korzh.com/easyquery/docs` while remaining a separate repository and deploy.
+Readers reach this site at **https://docs.korzh.com/easyquery-net/**. docs.korzh.com is a separate Netlify site, [docs-hub](https://github.com/korzhcom-content/docs-hub): its `_redirects` proxies `/easyquery-net/*` to this site's deploy with a `200!` rewrite, so the pages appear under docs.korzh.com while this stays a separate repository and deploy. That is why the project is built under the `easyquery-net` base path — it must match the hub's rule.
 
-This is why the project is built under the `easyquery/docs` base path — the paths must line up with the rewrite rule on korzh.com.
-
-The docs are to move to **docs.korzh.com/easyquery-net/**, with permanent redirects from the old URLs. Until that happens, the setup above is the one in use.
+The previous address, `https://korzh.com/easyquery/docs`, redirects permanently to the same page on docs.korzh.com once the move is live. **Until then**, `main` (production) still serves the previous build under `/easyquery/docs`, which korzh.com proxies as before, while `dev` and the deploy previews already use `/easyquery-net`.
 
 ## Redirects
 
-Old/relocated article URLs are mapped in `src/content/docs/_redirects` (Netlify `from␉to` format). The root `netlify.toml` redirects `/` to the introduction page.
+- Within this site, the root `netlify.toml`: `/` → `/easyquery-net/introduction` (the documentation entry page). Add an entry there when an article is moved or renamed.
+- The old korzh.com addresses and the old Markdown API reference pages are redirected outside this repository: korzh.com's own `_redirects` (website repo) sends `https://korzh.com/easyquery/docs/…` to the same page on docs.korzh.com, and docs-hub's `_redirects` holds the API page maps and the redirects for retired URLs.
+- `src/content/docs/_redirects` lists earlier moves but is **not published**: Netlify reads `_redirects` only from the publish root, and this file stays in the content folder (its rules answer 404). Put a working redirect into `netlify.toml` instead.

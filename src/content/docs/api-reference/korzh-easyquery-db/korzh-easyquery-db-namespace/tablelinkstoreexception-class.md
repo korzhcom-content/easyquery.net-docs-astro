@@ -18,4 +18,4 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| TableLinkStoreException(`string` message) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Db.TableLinkStoreException](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelinkstoreexception-class) class. |
+| TableLinkStoreException(`string` message) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Db.TableLinkStoreException](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelinkstoreexception-class) class. |

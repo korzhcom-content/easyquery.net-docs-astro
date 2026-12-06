@@ -4,7 +4,7 @@ slug: >-
   api-reference/easydata-exporters-default/easydata-export-namespace/excelhtmldataexporter-class
 ---
 
-An implementation of [EasyData.Export.IDataExporter](/easyquery/docs/api-reference/easydata-core/easydata-export-namespace/idataexporter-interface) interface, that performs exporting of the data stream to Excel's html format
+An implementation of [EasyData.Export.IDataExporter](/easyquery-net/api-reference/easydata-core/easydata-export-namespace/idataexporter-interface) interface, that performs exporting of the data stream to Excel's html format
 ```csharp
 public class EasyData.Export.ExcelHtmlDataExporter
     : HtmlDataExporter
@@ -25,7 +25,7 @@ Assembly: `EasyData.Exporters.Default.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| DefaultSettings | [IDataExportSettings](/easyquery/docs/api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface) | The default settings. | 
+| DefaultSettings | [IDataExportSettings](/easyquery-net/api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface) | The default settings. | 
 
 
 ### Methods
@@ -33,5 +33,5 @@ Assembly: `EasyData.Exporters.Default.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | GetContentType() | `string` | Gets the MIME content type of the exporting format. | 
-| GetDefaultSettings(`CultureInfo` culture = <span style='color: blue'>null</span>) | [IDataExportSettings](/easyquery/docs/api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface) | Gets default settings | 
+| GetDefaultSettings(`CultureInfo` culture = <span style='color: blue'>null</span>) | [IDataExportSettings](/easyquery-net/api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface) | Gets default settings | 
 | GetFileExtension() | `string` | Gets the preferred file extension by the exporting format. |

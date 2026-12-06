@@ -18,5 +18,5 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| EqExpressionException() | `void` | Initializes a new instance of the [Korzh.EasyQuery.EqExpressionException](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpressionexception-class) class. | 
-| EqExpressionException(`string` message) | `void` | Initializes a new instance of the [Korzh.EasyQuery.EqExpressionException](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpressionexception-class) class. |
+| EqExpressionException() | `void` | Initializes a new instance of the [Korzh.EasyQuery.EqExpressionException](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpressionexception-class) class. | 
+| EqExpressionException(`string` message) | `void` | Initializes a new instance of the [Korzh.EasyQuery.EqExpressionException](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/eqexpressionexception-class) class. |

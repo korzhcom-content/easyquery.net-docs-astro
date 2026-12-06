@@ -15,5 +15,5 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| FillEntityContextMenuItems([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parentEntity, `ItemCollection` menuItems, [EntityMenuFillerSettings](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/entitymenufillersettings-class) settings) | `void` |  | 
-| FillEntityTree([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parentEntity, [ValueItemList](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/valueitemlist-class) items, [EntityMenuFillerSettings](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/entitymenufillersettings-class) settings) | `void` |  |
+| FillEntityContextMenuItems([Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parentEntity, `ItemCollection` menuItems, [EntityMenuFillerSettings](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/entitymenufillersettings-class) settings) | `void` |  | 
+| FillEntityTree([Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) parentEntity, [ValueItemList](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/valueitemlist-class) items, [EntityMenuFillerSettings](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/entitymenufillersettings-class) settings) | `void` |  |

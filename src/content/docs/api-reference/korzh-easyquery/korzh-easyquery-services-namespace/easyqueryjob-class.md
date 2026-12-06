@@ -27,7 +27,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | Id | `string` |  | 
 | IsCompleted | `bool` |  | 
 | Progress | `long` |  | 
-| Status | [EasyQueryJobStatus](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryjobstatus-enum) |  | 
+| Status | [EasyQueryJobStatus](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryjobstatus-enum) |  | 
 
 
 ### Methods

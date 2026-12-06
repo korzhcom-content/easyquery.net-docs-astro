@@ -17,7 +17,7 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ConstListValueEditor(`string` id) | `void` | Initializes a new instance of the [EasyData.ConstListValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/constlistvalueeditor-class) class. | 
+| ConstListValueEditor(`string` id) | `void` | Initializes a new instance of the [EasyData.ConstListValueEditor](/easyquery-net/api-reference/easydata-core/easydata-namespace/constlistvalueeditor-class) class. | 
 
 
 ### Properties
@@ -27,7 +27,7 @@ Assembly: `EasyData.Core.dll`
 | DefaultText | `string` | Gets or sets the default text. | 
 | DefaultValue | `string` | Gets or sets the default value. | 
 | Tag | `string` | Gets the name of the value editor type. | 
-| Values | [ConstValueList](/easyquery/docs/api-reference/easydata-core/easydata-namespace/constvaluelist-class) | Gets the list of available values. | 
+| Values | [ConstValueList](/easyquery-net/api-reference/easydata-core/easydata-namespace/constvaluelist-class) | Gets the list of available values. | 
 | XmlDefinition | `string` | Gets the XML definition of value editor. | 
 
 
@@ -35,9 +35,9 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| CreateValueList() | [ConstValueList](/easyquery/docs/api-reference/easydata-core/easydata-namespace/constvaluelist-class) | Creates the value list. | 
+| CreateValueList() | [ConstValueList](/easyquery-net/api-reference/easydata-core/easydata-namespace/constvaluelist-class) | Creates the value list. | 
 | ReadOnePropFromJsonAsync(`JsonReader` reader, `string` propName, `CancellationToken` ct) | `Task` | Reads one editor's property from JSON. | 
-| WritePropertiesToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions, `CancellationToken` ct) | `Task` | Writes the content of the "CONST LIST" value editor to JSON (asynchronous way). | 
+| WritePropertiesToJsonAsync(`JsonWriter` writer, [BitOptions](/easyquery-net/api-reference/easydata-core/easydata-namespace/bitoptions-class) rwOptions, `CancellationToken` ct) | `Task` | Writes the content of the "CONST LIST" value editor to JSON (asynchronous way). | 
 
 
 ### Static Properties

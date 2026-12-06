@@ -4,7 +4,7 @@ slug: >-
   api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/datetimexelement-creator-class
 ---
 
-Implements XElement.ICreator interface for [Korzh.EasyQuery.WinForms.DateTimeXElement](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/datetimexelement-class) class
+Implements XElement.ICreator interface for [Korzh.EasyQuery.WinForms.DateTimeXElement](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/datetimexelement-class) class
 ```csharp
 public class Korzh.EasyQuery.WinForms.DateTimeXElement.Creator
     : XElement.ICreator
@@ -32,4 +32,4 @@ Assembly: `Korzh.EasyQuery.WinForms.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Create() | [XElement](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/xelement-class) | Creates new [Korzh.EasyQuery.WinForms.DateTimeXElement](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/datetimexelement-class) object |
+| Create() | [XElement](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/xelement-class) | Creates new [Korzh.EasyQuery.WinForms.DateTimeXElement](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/datetimexelement-class) object |

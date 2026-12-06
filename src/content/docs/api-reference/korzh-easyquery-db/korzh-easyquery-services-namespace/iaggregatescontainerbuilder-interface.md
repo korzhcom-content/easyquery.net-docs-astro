@@ -16,4 +16,4 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| BuildAsync(`CancellationToken` ct) | `Task`&lt;[AggregatesContainer](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/aggregatescontainer-class)&gt; |  |
+| BuildAsync(`CancellationToken` ct) | `Task`&lt;[AggregatesContainer](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/aggregatescontainer-class)&gt; |  |

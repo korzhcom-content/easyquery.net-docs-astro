@@ -23,9 +23,9 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Aggregates | `List`&lt;[DataAggregate](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/dataaggregate-class)&gt; |  | 
+| Aggregates | `List`&lt;[DataAggregate](/easyquery-net/api-reference/easydata-core/easydata-aggregation-namespace/dataaggregate-class)&gt; |  | 
 | CaseSensitiveGroups | `bool` |  | 
-| Groups | `List`&lt;[DataGroup](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/datagroup-class)&gt; |  | 
+| Groups | `List`&lt;[DataGroup](/easyquery-net/api-reference/easydata-core/easydata-aggregation-namespace/datagroup-class)&gt; |  | 
 | HasAggregates | `bool` |  | 
 | HasAggregationData | `bool` |  | 
 | HasGrandTotals | `bool` |  | 
@@ -39,7 +39,7 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| AddAggregate(`string` columnId, `string` funcId = SUM) | [AggregationSettings](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) |  | 
-| AddGroup(`string` name, `String[]` columns) | [AggregationSettings](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) |  | 
+| AddAggregate(`string` columnId, `string` funcId = SUM) | [AggregationSettings](/easyquery-net/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) |  | 
+| AddGroup(`string` name, `String[]` columns) | [AggregationSettings](/easyquery-net/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) |  | 
 | Clear() | `void` |  | 
-| GetGroups() | `List`&lt;[DataGroup](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/datagroup-class)&gt; |  |
+| GetGroups() | `List`&lt;[DataGroup](/easyquery-net/api-reference/easydata-core/easydata-aggregation-namespace/datagroup-class)&gt; |  |

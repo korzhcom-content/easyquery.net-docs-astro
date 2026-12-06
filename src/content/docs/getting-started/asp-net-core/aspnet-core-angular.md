@@ -15,7 +15,7 @@ Here we describe how to add EasyQuery widgets to your ASP.NET Core + Angular pro
 ## Prerequisites
 
 1. You have an ASP.NET Core (version 3.1 or later) project with Angular (6.0+) on the client-side. We suppose the project was created using a standard ASP.NET Core template (`dotnet new angular`) but it's not a requirement.
-2.  Your application uses Entity Framework Core to work with the database. NB: Of course, it's possible to use EasyQuery without EF Core. We show this approach here just because it's the simplest way. For other options please read [Possible ways of data model creation and loading](/easyquery/docs/tutorials/data-model-creation-loading) article. 
+2.  Your application uses Entity Framework Core to work with the database. NB: Of course, it's possible to use EasyQuery without EF Core. We show this approach here just because it's the simplest way. For other options please read [Possible ways of data model creation and loading](/easyquery-net/tutorials/data-model-creation-loading) article. 
 
 
 ## Trial version registration (for new users)
@@ -226,4 +226,4 @@ and add a link to a new page to nav-menu (`app/nav-menu/nav-menu.component.html`
 
 That's all. If everything was done right you will get something like the following in result:
 
-![eq-aspcore-angular](/easyquery/docs/images/eq-aspcore-angular.png "eq-aspcore-angular")
+![eq-aspcore-angular](/easyquery-net/images/eq-aspcore-angular.png "eq-aspcore-angular")

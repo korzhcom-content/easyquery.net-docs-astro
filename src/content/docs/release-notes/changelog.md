@@ -4,7 +4,7 @@ slug: release-notes/changelog
 sidebar:
   order: 1
 ---
-> Here is the [changelog for EasyQuery.JS](https://korzh.com/easyquery/javascript/docs/changelog).
+> Here is the [changelog for EasyQuery.JS](https://docs.korzh.com/easyquery-js/changelog).
 
 <div id="changelog-start"></div>
 

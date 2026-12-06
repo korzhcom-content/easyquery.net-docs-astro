@@ -17,5 +17,5 @@ Assembly: `EasyData.Core.dll`
 | --- | --- | --- | 
 | CheckFormat(`string` dataFormat) | `void` |  | 
 | ExtractFormatString(`string` displayFormat) | `string` |  | 
-| GetDateFormat([DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, `CultureInfo` culture, `string` displayFormat) | `string` |  | 
-| GetFormattedValue(`object` val, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, `CultureInfo` culture, `string` displayFormat) | `string` |  |
+| GetDateFormat([DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, `CultureInfo` culture, `string` displayFormat) | `string` |  | 
+| GetFormattedValue(`object` val, [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, `CultureInfo` culture, `string` displayFormat) | `string` |  |

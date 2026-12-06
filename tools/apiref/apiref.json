@@ -1,5 +1,5 @@
 {
-  "base": "/easyquery/docs",
+  "base": "/easyquery-net",
   "families": {
     "EasyQuery": {
       "anchor": "Korzh.EasyQuery",

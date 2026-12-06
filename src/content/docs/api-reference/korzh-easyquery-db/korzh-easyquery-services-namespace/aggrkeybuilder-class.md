@@ -16,11 +16,11 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| AggrKeyBuilder([AggregationSettings](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) aggrSettings, `List`&lt;[DataGroup](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/datagroup-class)&gt; groups, `Dictionary`&lt;`string`, `int`&gt; colIdIndex) | `void` |  | 
+| AggrKeyBuilder([AggregationSettings](/easyquery-net/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) aggrSettings, `List`&lt;[DataGroup](/easyquery-net/api-reference/easydata-core/easydata-aggregation-namespace/datagroup-class)&gt; groups, `Dictionary`&lt;`string`, `int`&gt; colIdIndex) | `void` |  | 
 
 
 ### Methods
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| BuildKey([EasyDataRow](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatarow-class) row, `int` level) | [AggrGroupKey](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/aggrgroupkey-class) |  |
+| BuildKey([EasyDataRow](/easyquery-net/api-reference/easydata-core/easydata-namespace/easydatarow-class) row, `int` level) | [AggrGroupKey](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-services-namespace/aggrgroupkey-class) |  |
