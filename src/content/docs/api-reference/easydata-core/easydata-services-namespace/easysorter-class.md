@@ -22,5 +22,5 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Direction | [SortDirection](/easyquery/docs/api-reference/easydata-core/easydata-namespace/sortdirection-enum) |  | 
+| Direction | [SortDirection](/easyquery-net/api-reference/easydata-core/easydata-namespace/sortdirection-enum) |  | 
 | FieldName | `string` |  |

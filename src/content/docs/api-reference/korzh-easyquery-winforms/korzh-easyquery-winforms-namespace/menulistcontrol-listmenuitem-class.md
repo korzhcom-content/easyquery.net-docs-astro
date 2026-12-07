@@ -18,11 +18,11 @@ Assembly: `Korzh.EasyQuery.WinForms.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ListMenuItem([ValueItem](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/valueitem-class) item) | `void` | Initializes a new instance of the [Korzh.EasyQuery.WinForms.MenuListControl.ListMenuItem](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/menulistcontrol-class) class. | 
+| ListMenuItem([ValueItem](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/valueitem-class) item) | `void` | Initializes a new instance of the [Korzh.EasyQuery.WinForms.MenuListControl.ListMenuItem](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/menulistcontrol-class) class. | 
 
 
 ### Properties
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Item | [ValueItem](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/valueitem-class) | Gets the ValueItem object associated with this menu item. |
+| Item | [ValueItem](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/valueitem-class) | Gets the ValueItem object associated with this menu item. |

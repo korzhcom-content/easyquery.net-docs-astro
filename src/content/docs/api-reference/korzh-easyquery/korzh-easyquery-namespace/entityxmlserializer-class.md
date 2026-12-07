@@ -17,16 +17,16 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| EntityXmlSerializer([XmlSerializerFactory](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/xmlserializerfactory-class) factory) | `void` |  | 
+| EntityXmlSerializer([XmlSerializerFactory](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/xmlserializerfactory-class) factory) | `void` |  | 
 
 
 ### Methods
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| LoadAttribute([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `string` propName, `string` propValue) | `void` |  | 
-| LoadFromReader([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlReader` reader) | `void` |  | 
-| LoadNodes([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlReader` reader) | `void` |  | 
-| SaveAttributes([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlWriter` writer) | `void` |  | 
-| SaveNodes([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlWriter` writer) | `void` |  | 
-| SaveToWriter([Entity](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlWriter` writer) | `void` |  |
+| LoadAttribute([Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `string` propName, `string` propValue) | `void` |  | 
+| LoadFromReader([Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlReader` reader) | `void` |  | 
+| LoadNodes([Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlReader` reader) | `void` |  | 
+| SaveAttributes([Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlWriter` writer) | `void` |  | 
+| SaveNodes([Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlWriter` writer) | `void` |  | 
+| SaveToWriter([Entity](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entity-class) entity, `XmlWriter` writer) | `void` |  |

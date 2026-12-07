@@ -54,7 +54,7 @@ Now aggregate the OrderID column - click the Function button on the right side o
 
 <p>At last, add “Order | Paid is true” condition to the main query.</p>
 
-![EasyQuery example: using sub-query](/easyquery/docs/images/subquery.gif)
+![EasyQuery example: using sub-query](/easyquery-net/images/subquery.gif)
 
   </div>
  </div>

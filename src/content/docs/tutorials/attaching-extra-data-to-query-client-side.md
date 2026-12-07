@@ -69,7 +69,7 @@ public class EasyQueryManagerSqlWithFilter : EasyQueryManagerSql
 Here we just add an extra condition to the current query, so the result set is filtered by the value the user entered on the client.
 
 :::caution
-Don't change the query in `FetchDataCoreAsync`: by the time it's called, the SQL statement is already built, so the changes never reach the database. If the condition doesn't depend on the client data (for example, a filter by the current user), use a query tuner instead — see [How to add an extra condition to your query](/easyquery/docs/how-to/add-extra-condition).
+Don't change the query in `FetchDataCoreAsync`: by the time it's called, the SQL statement is already built, so the changes never reach the database. If the condition doesn't depend on the client data (for example, a filter by the current user), use a query tuner instead — see [How to add an extra condition to your query](/easyquery-net/how-to/add-extra-condition).
 :::
 
 Finally, you need to register your manager class on EasyQuery middleware initialization:

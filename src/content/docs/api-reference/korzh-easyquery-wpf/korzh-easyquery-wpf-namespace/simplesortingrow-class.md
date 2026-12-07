@@ -4,7 +4,7 @@ slug: >-
   api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/simplesortingrow-class
 ---
 
-Used in [Korzh.EasyQuery.Wpf.SortingPanel](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/sortingpanel-class)
+Used in [Korzh.EasyQuery.Wpf.SortingPanel](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/sortingpanel-class)
 ```csharp
 public class Korzh.EasyQuery.Wpf.SimpleSortingRow
     : XRow
@@ -18,18 +18,18 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| SimpleSortingRow([QueryColumn](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) column, [SortingPanel](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/sortingpanel-class) panel) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Wpf.SimpleSortingRow](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/simplesortingrow-class) class. | 
+| SimpleSortingRow([QueryColumn](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) column, [SortingPanel](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/sortingpanel-class) panel) | `void` | Initializes a new instance of the [Korzh.EasyQuery.Wpf.SimpleSortingRow](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/simplesortingrow-class) class. | 
 
 
 ### Properties
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Column | [QueryColumn](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) | Gets or sets the column. | 
+| Column | [QueryColumn](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/querycolumn-class) | Gets or sets the column. | 
 
 
 ### Static Fields
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ColumnProperty | `DependencyProperty` | Identifies the [Korzh.EasyQuery.Wpf.SimpleSortingRow.Column](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/simplesortingrow-class) dependency property |
+| ColumnProperty | `DependencyProperty` | Identifies the [Korzh.EasyQuery.Wpf.SimpleSortingRow.Column](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/simplesortingrow-class) dependency property |

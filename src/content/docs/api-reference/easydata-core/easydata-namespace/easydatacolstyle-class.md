@@ -22,5 +22,5 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Alignment | [ColumnAlignment](/easyquery/docs/api-reference/easydata-core/easydata-namespace/columnalignment-enum) |  | 
+| Alignment | [ColumnAlignment](/easyquery-net/api-reference/easydata-core/easydata-namespace/columnalignment-enum) |  | 
 | AllowAutoFormatting | `bool` |  |

@@ -7,7 +7,7 @@ sidebar:
 
 Version 7.5 is a minor update of **EasyQuery.NET**. This version continues our goal of providing a platform-independent solution for embedding ad hoc reporting and advanced search functionality into web applications while hiding the complexity of SQL from end-users.
 
-These notes cover everything released after the 7.4 line: the 7.4.2 maintenance update and the 7.5.0 release. For 7.4.0 and 7.4.1 see the [Version 7.4 release notes](/easyquery/docs/release-notes/version-7-4); the full list of changes is in the [Changelog](/easyquery/docs/release-notes/changelog).
+These notes cover everything released after the 7.4 line: the 7.4.2 maintenance update and the 7.5.0 release. For 7.4.0 and 7.4.1 see the [Version 7.4 release notes](/easyquery-net/release-notes/version-7-4); the full list of changes is in the [Changelog](/easyquery-net/release-notes/changelog).
 
 Here is the list of the most important changes we want to focus your attention on:
 
@@ -29,7 +29,7 @@ options.UseQueryTuner(manager => {
 });
 ```
 
-See the [Full-text search](/easyquery/docs/how-to/full-text-search) article for the complete guide. To see the full-text search for SQL queries in action, try our new [Data Filtering demo](https://demo.korzh.com/data-filtering2) web application.
+See the [Full-text search](/easyquery-net/how-to/full-text-search) article for the complete guide. To see the full-text search for SQL queries in action, try our new [Data Filtering demo](https://demo.korzh.com/data-filtering2) web application.
 
 ### 2. Searching Beyond Text Fields
 The full-text search is no longer limited to text attributes:

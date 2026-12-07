@@ -16,4 +16,4 @@ Assembly: `EasyData.Core.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | ApplyGroupFooterColumnTemplate(`string` template, `string` val, `Dictionary`&lt;`string`, `object`&gt; extraData) | `string` |  | 
-| GetPredefinedFormatters(`IReadOnlyList`&lt;[EasyDataCol](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatacol-class)&gt; cols, [IDataExportSettings](/easyquery/docs/api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface) settings) | `Dictionary`&lt;`string`, `IFormatProvider`&gt; |  |
+| GetPredefinedFormatters(`IReadOnlyList`&lt;[EasyDataCol](/easyquery-net/api-reference/easydata-core/easydata-namespace/easydatacol-class)&gt; cols, [IDataExportSettings](/easyquery-net/api-reference/easydata-core/easydata-export-namespace/idataexportsettings-interface) settings) | `Dictionary`&lt;`string`, `IFormatProvider`&gt; |  |

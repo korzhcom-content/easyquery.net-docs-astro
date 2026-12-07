@@ -7,7 +7,7 @@ sidebar:
 ---
 
 <div>
-    <strong>NB:</strong> This article contains the instructions for the old version of EasyQuery (3.x). For the latest version (5.0 or higher) please use <a data-info="aist-inner-link" href="/easyquery/docs/tutorials/dynamic-queries-ui-aspnet-core-entity-framework">this tutorial</a>
+    <strong>NB:</strong> This article contains the instructions for the old version of EasyQuery (3.x). For the latest version (5.0 or higher) please use <a data-info="aist-inner-link" href="/easyquery-net/tutorials/dynamic-queries-ui-aspnet-core-entity-framework">this tutorial</a>
         
 </div>
 

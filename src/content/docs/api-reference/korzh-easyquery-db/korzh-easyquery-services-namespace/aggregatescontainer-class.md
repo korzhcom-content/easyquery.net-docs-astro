@@ -16,7 +16,7 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| AggregatesContainer([Query](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) query, `IReadOnlyList`&lt;[EasyDataCol](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatacol-class)&gt; dataCols, [AggregationSettings](/easyquery/docs/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) aggrSettings, `AggrLevelData[]` levels) | `void` |  | 
+| AggregatesContainer([Query](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) query, `IReadOnlyList`&lt;[EasyDataCol](/easyquery-net/api-reference/easydata-core/easydata-namespace/easydatacol-class)&gt; dataCols, [AggregationSettings](/easyquery-net/api-reference/easydata-core/easydata-aggregation-namespace/aggregationsettings-class) aggrSettings, `AggrLevelData[]` levels) | `void` |  | 
 
 
 ### Methods
@@ -24,7 +24,7 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | CompareValues(`object` value1, `object` value2) | `bool` |  | 
-| ProcessRowAsync([EasyDataRow](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatarow-class) row, `WriteRowFunc` writeRowFunc, `CancellationToken` ct) | `Task` |  | 
+| ProcessRowAsync([EasyDataRow](/easyquery-net/api-reference/easydata-core/easydata-namespace/easydatarow-class) row, `WriteRowFunc` writeRowFunc, `CancellationToken` ct) | `Task` |  | 
 
 
 ### Static Fields

@@ -11,7 +11,7 @@ Now let’s imagine you want to have a form or some web-control that users can u
 
 This is the point where EasyQuery’s QueryPanel web-control comes to help. Take a look at the following GridView filtering form example:
 
-![GridView filtering form](/easyquery/docs/images/eq-grid-filtering01.png)
+![GridView filtering form](/easyquery-net/images/eq-grid-filtering01.png)
 
 Here is a step-by-step description how to implement this functionality in your own project:
 

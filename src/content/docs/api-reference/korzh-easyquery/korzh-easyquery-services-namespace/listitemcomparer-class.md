@@ -25,4 +25,4 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Compare([ListItem](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/listitem-class) x, [ListItem](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/listitem-class) y) | `int` | Compares two items. Returns -1 if x.text &lt; y.text and 1 if x.text &gt; y.text.  0 if they are equal |
+| Compare([ListItem](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/listitem-class) x, [ListItem](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/listitem-class) y) | `int` | Compares two items. Returns -1 if x.text &lt; y.text and 1 if x.text &gt; y.text.  0 if they are equal |

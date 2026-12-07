@@ -4,7 +4,7 @@ slug: >-
   api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbtableinfolist-class
 ---
 
-Represents the list of [Korzh.EasyQuery.Db.DbTableInfo](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbtableinfo-class) objects
+Represents the list of [Korzh.EasyQuery.Db.DbTableInfo](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbtableinfo-class) objects
 ```csharp
 public class Korzh.EasyQuery.Db.DbTableInfoList
     : Collection<DbTableInfo>

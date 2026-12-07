@@ -23,7 +23,7 @@ Assembly: `EasyData.Core.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | AttrId | `string` | Represents internal property ID. | 
-| DataType | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) | The type of data represented by the property. | 
+| DataType | [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) | The type of data represented by the property. | 
 | Description | `string` | The detailed column description. | 
 | DisplayFormat | `string` | The display format for the property. | 
 | GroupFooterColumnTemplate | `string` |  | 
@@ -31,4 +31,4 @@ Assembly: `EasyData.Core.dll`
 | Index | `int` | Represents the order number of this column among all columns in the result set. | 
 | IsAggr | `bool` | Indicates whether this column is an aggregate one. | 
 | Label | `string` | The label that is used for this column in UI. | 
-| Style | [EasyDataColStyle](/easyquery/docs/api-reference/easydata-core/easydata-namespace/easydatacolstyle-class) | The style of the property to display in UI. |
+| Style | [EasyDataColStyle](/easyquery-net/api-reference/easydata-core/easydata-namespace/easydatacolstyle-class) | The style of the property to display in UI. |

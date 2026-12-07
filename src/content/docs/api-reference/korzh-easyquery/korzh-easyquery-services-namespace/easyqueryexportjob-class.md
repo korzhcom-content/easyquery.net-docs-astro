@@ -27,7 +27,7 @@ Assembly: `Korzh.EasyQuery.dll`
 | FormatType | `string` |  | 
 | ModelId | `string` |  | 
 | QueryId | `string` |  | 
-| QuerySnapshot | `string` | The query to export, saved (together with its extra conditions) when the export was requested,  after all query tuners had been applied in the context of that request.  If set, the job exports this query instead of loading the query by [Korzh.EasyQuery.Services.EasyQueryExportJob.QueryId](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryexportjob-class),  and the query tuners are not called again (there is no HTTP context in a background job). | 
+| QuerySnapshot | `string` | The query to export, saved (together with its extra conditions) when the export was requested,  after all query tuners had been applied in the context of that request.  If set, the job exports this query instead of loading the query by [Korzh.EasyQuery.Services.EasyQueryExportJob.QueryId](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-services-namespace/easyqueryexportjob-class),  and the query tuners are not called again (there is no HTTP context in a background job). | 
 | ResultFileName | `string` |  | 
 | ResultFilePath | `string` |  | 
 

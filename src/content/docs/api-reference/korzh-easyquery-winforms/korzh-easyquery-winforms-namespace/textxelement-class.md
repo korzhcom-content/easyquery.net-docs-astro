@@ -18,9 +18,9 @@ Assembly: `Korzh.EasyQuery.WinForms.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| TextXElement(`string` text, `string` subType) | `void` | Initializes a new instance of the [Korzh.EasyQuery.WinForms.TextXElement](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textxelement-class) class. | 
-| TextXElement(`string` text) | `void` | Initializes a new instance of the [Korzh.EasyQuery.WinForms.TextXElement](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textxelement-class) class. | 
-| TextXElement() | `void` | Initializes a new instance of the [Korzh.EasyQuery.WinForms.TextXElement](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textxelement-class) class. | 
+| TextXElement(`string` text, `string` subType) | `void` | Initializes a new instance of the [Korzh.EasyQuery.WinForms.TextXElement](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textxelement-class) class. | 
+| TextXElement(`string` text) | `void` | Initializes a new instance of the [Korzh.EasyQuery.WinForms.TextXElement](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textxelement-class) class. | 
+| TextXElement() | `void` | Initializes a new instance of the [Korzh.EasyQuery.WinForms.TextXElement](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textxelement-class) class. | 
 
 
 ### Properties
@@ -34,7 +34,7 @@ Assembly: `Korzh.EasyQuery.WinForms.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| CreateElementControl() | `Control` | Creates the [Korzh.EasyQuery.WinForms.TextXElement.ElementControl](/easyquery/docs/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textxelement-class). | 
+| CreateElementControl() | `Control` | Creates the [Korzh.EasyQuery.WinForms.TextXElement.ElementControl](/easyquery-net/api-reference/korzh-easyquery-winforms/korzh-easyquery-winforms-namespace/textxelement-class). | 
 | ParseXmlNode(`XmlNode` node) | `void` | Parses the XML-description of element. | 
 
 

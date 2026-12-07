@@ -24,15 +24,15 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| LoadDbParamsFromReader([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
-| LoadLinkFromReader([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
-| LoadLinksFromReader([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
-| LoadNode([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `XmlReader` reader, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` |  | 
-| LoadOneModelAtrributeFromReader([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `XmlReader` reader) | `void` |  | 
-| LoadTableFromReader([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
-| LoadTablesFromReader([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
-| SaveAttributes([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `XmlWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` |  | 
-| SaveDbParamsNode([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlWriter` writer) | `void` |  | 
-| SaveLinksNode([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlWriter` writer) | `void` |  | 
-| SaveNodes([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `XmlWriter` writer, [BitOptions](/easyquery/docs/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` |  | 
-| SaveTablesNode([DbModel](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlWriter` writer) | `void` |  |
+| LoadDbParamsFromReader([DbModel](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
+| LoadLinkFromReader([DbModel](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
+| LoadLinksFromReader([DbModel](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
+| LoadNode([DataModel](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `XmlReader` reader, [BitOptions](/easyquery-net/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` |  | 
+| LoadOneModelAtrributeFromReader([DataModel](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `XmlReader` reader) | `void` |  | 
+| LoadTableFromReader([DbModel](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
+| LoadTablesFromReader([DbModel](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlReader` reader) | `void` |  | 
+| SaveAttributes([DataModel](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `XmlWriter` writer, [BitOptions](/easyquery-net/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` |  | 
+| SaveDbParamsNode([DbModel](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlWriter` writer) | `void` |  | 
+| SaveLinksNode([DbModel](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlWriter` writer) | `void` |  | 
+| SaveNodes([DataModel](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model, `XmlWriter` writer, [BitOptions](/easyquery-net/api-reference/easydata-core/easydata-namespace/bitoptions-class) options) | `void` |  | 
+| SaveTablesNode([DbModel](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbmodel-class) model, `XmlWriter` writer) | `void` |  |

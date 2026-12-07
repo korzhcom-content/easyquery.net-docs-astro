@@ -23,8 +23,8 @@ Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ModelDbParameters | `Dictionary`&lt;`string`, [DbParameters](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbparameters-class)&gt; |  | 
-| ModelFormatIndex | [ModelFormatIndex](/easyquery/docs/api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/modelformatindex-enum) |  | 
+| ModelDbParameters | `Dictionary`&lt;`string`, [DbParameters](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/dbparameters-class)&gt; |  | 
+| ModelFormatIndex | [ModelFormatIndex](/easyquery-net/api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/modelformatindex-enum) |  | 
 | NullableFieldsMode | `Int16` |  | 
 | PositionX | `int` |  | 
 | PositionY | `int` |  | 
@@ -37,4 +37,4 @@ Assembly: `Korzh.EasyQuery.WinForms.ModelEditor.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| CopyFrom([ConfigSettings](/easyquery/docs/api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/configsettings-class) config) | `void` |  |
+| CopyFrom([ConfigSettings](/easyquery-net/api-reference/korzh-easyquery-winforms-modeleditor/korzh-easyquery-winforms-modeleditor-namespace/configsettings-class) config) | `void` |  |

@@ -18,7 +18,7 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| SubQueryXElement() | `void` | Initializes a new instance of the [Korzh.EasyQuery.Wpf.SubQueryXElement](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/subqueryxelement-class) class. | 
+| SubQueryXElement() | `void` | Initializes a new instance of the [Korzh.EasyQuery.Wpf.SubQueryXElement](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/subqueryxelement-class) class. | 
 
 
 ### Properties
@@ -26,9 +26,9 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 | Name | Type | Description | 
 | --- | --- | --- | 
 | EnableAggrSelection | `bool` |  | 
-| ExprType | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) |  | 
-| ParentQuery | [Query](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) |  | 
-| ParentQueryPanel | [QueryPanel](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/querypanel-class) | Gets or sets the parent query panel  (to take its options and the the main Query object) | 
+| ExprType | [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) |  | 
+| ParentQuery | [Query](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) |  | 
+| ParentQueryPanel | [QueryPanel](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/querypanel-class) | Gets or sets the parent query panel  (to take its options and the the main Query object) | 
 
 
 ### Methods

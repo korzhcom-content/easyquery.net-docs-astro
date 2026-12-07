@@ -15,7 +15,7 @@ Assembly: `EasyData.Core.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| EntityClrTypeCache([MetaData](/easyquery/docs/api-reference/easydata-core/easydata-namespace/metadata-class) metadata) | `void` |  | 
+| EntityClrTypeCache([MetaData](/easyquery-net/api-reference/easydata-core/easydata-namespace/metadata-class) metadata) | `void` |  | 
 
 
 ### Methods

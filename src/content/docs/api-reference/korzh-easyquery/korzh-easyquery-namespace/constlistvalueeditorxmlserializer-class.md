@@ -17,12 +17,12 @@ Assembly: `Korzh.EasyQuery.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| ConstListValueEditorXmlSerializer([XmlSerializerFactory](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/xmlserializerfactory-class) factory) | `void` |  | 
+| ConstListValueEditorXmlSerializer([XmlSerializerFactory](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/xmlserializerfactory-class) factory) | `void` |  | 
 
 
 ### Methods
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| LoadContent([ConstListValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/constlistvalueeditor-class) editor, `XmlReader` reader) | `void` |  | 
-| SaveContent([ConstListValueEditor](/easyquery/docs/api-reference/easydata-core/easydata-namespace/constlistvalueeditor-class) editor, `XmlWriter` writer) | `void` |  |
+| LoadContent([ConstListValueEditor](/easyquery-net/api-reference/easydata-core/easydata-namespace/constlistvalueeditor-class) editor, `XmlReader` reader) | `void` |  | 
+| SaveContent([ConstListValueEditor](/easyquery-net/api-reference/easydata-core/easydata-namespace/constlistvalueeditor-class) editor, `XmlWriter` writer) | `void` |  |

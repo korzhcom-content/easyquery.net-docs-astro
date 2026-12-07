@@ -32,12 +32,12 @@ Assembly: `EasyData.Core.dll`
 | --- | --- | --- | 
 | ComposeDisplayFormatForEnum(`Type` enumType) | `string` | Builds sequence display format for enum. | 
 | ComposeKey(`string` parent, `string` child) | `string` |  | 
-| DateTimeToInternalFormat(`DateTime` dt, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType) | `string` | Converts DateTime value to its string representation in internal format (yyyy-MM-dd). | 
-| DateTimeToUserFormat(`DateTime` dt, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType) | `string` | Converts DateTime value to its string representation in current system format. | 
-| GetDataTypeBySystemType(`Type` systemType) | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) | Gets the type of the data type by system type. | 
-| GetDateTimeInternalFormat([DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, `bool` shortTime = False) | `string` | Gets the format used for internal textual representation of date/time values.  EasyQuery uses "yyyy-MM-dd" format. | 
+| DateTimeToInternalFormat(`DateTime` dt, [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType) | `string` | Converts DateTime value to its string representation in internal format (yyyy-MM-dd). | 
+| DateTimeToUserFormat(`DateTime` dt, [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType) | `string` | Converts DateTime value to its string representation in current system format. | 
+| GetDataTypeBySystemType(`Type` systemType) | [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) | Gets the type of the data type by system type. | 
+| GetDateTimeInternalFormat([DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType, `bool` shortTime = False) | `string` | Gets the format used for internal textual representation of date/time values.  EasyQuery uses "yyyy-MM-dd" format. | 
 | GetInternalFormatProvider() | `IFormatProvider` | Gets the internal format provider.  This provider defines the format used to store date/time and numeric values internally and it saved queries | 
-| InternalFormatToDateTime(`string` val, [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType) | `DateTime` | Convert string representation in internal format to DateTime value. | 
+| InternalFormatToDateTime(`string` val, [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) dataType) | `DateTime` | Convert string representation in internal format to DateTime value. | 
 | IsNumber(`object` value) | `bool` | Returns <c>true</c> if the value passed in the parameter is one of the number types. | 
 | MakePlural(`string` name) | `string` | Change single to plural | 
 | PrettifyName(`string` name) | `string` |  |

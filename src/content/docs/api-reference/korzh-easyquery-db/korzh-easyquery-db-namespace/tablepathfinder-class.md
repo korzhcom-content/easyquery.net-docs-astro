@@ -17,11 +17,11 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| TablePathFinder([TableList](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelist-class) usedTables) | `void` |  | 
+| TablePathFinder([TableList](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelist-class) usedTables) | `void` |  | 
 
 
 ### Methods
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| FindPath([Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) table1, [Table](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) table2) | [Path](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/path-class) | CalcPath method finds a path between tables and return it to caller or  returns null if there is no any path between specified tables. |
+| FindPath([Table](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) table1, [Table](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/table-class) table2) | [Path](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/path-class) | CalcPath method finds a path between tables and return it to caller or  returns null if there is no any path between specified tables. |

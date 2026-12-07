@@ -18,7 +18,7 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| SortingPanel() | `void` | Initializes a new instance of the [Korzh.EasyQuery.Wpf.SortingPanel](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/sortingpanel-class) class. | 
+| SortingPanel() | `void` | Initializes a new instance of the [Korzh.EasyQuery.Wpf.SortingPanel](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/sortingpanel-class) class. | 
 
 
 ### Properties
@@ -27,8 +27,8 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 | --- | --- | --- | 
 | AttributeElementFormat | `string` | Gets or sets the attribute element format. | 
 | IsAddRowVisible | `bool` | Gets or sets a value indicating whether "Click here to add ..." row is visible. | 
-| Query | [Query](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) | Gets or sets the query. | 
-| SortEntities | [XSortOrder](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/xsortorder-enum) | Gets or sets the order of entities in context menu. | 
+| Query | [Query](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/query-class) | Gets or sets the query. | 
+| SortEntities | [XSortOrder](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/xsortorder-enum) | Gets or sets the order of entities in context menu. | 
 
 
 ### Methods
@@ -43,4 +43,4 @@ Assembly: `Korzh.EasyQuery.WPF.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| QueryProperty | `DependencyProperty` | Identifies the [Korzh.EasyQuery.Wpf.QueryPanel.Query](/easyquery/docs/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/querypanel-class) dependency property |
+| QueryProperty | `DependencyProperty` | Identifies the [Korzh.EasyQuery.Wpf.QueryPanel.Query](/easyquery-net/api-reference/korzh-easyquery-wpf/korzh-easyquery-wpf-namespace/querypanel-class) dependency property |

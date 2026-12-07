@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-> See also: [Getting started for ASP.NET WebForms](/easyquery/docs/getting-started/asp-net-webforms)
+> See also: [Getting started for ASP.NET WebForms](/easyquery-net/getting-started/asp-net-webforms)
 
 &nbsp;             
 

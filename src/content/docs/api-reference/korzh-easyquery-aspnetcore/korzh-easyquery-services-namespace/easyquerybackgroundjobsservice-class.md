@@ -17,7 +17,7 @@ Assembly: `Korzh.EasyQuery.AspNetCore.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| EasyQueryBackgroundJobsService(`IServiceProvider` serviceProvider, `ILogger`&lt;[EasyQueryBackgroundJobsService](/easyquery/docs/api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-services-namespace/easyquerybackgroundjobsservice-class)&gt; logger) | `void` |  | 
+| EasyQueryBackgroundJobsService(`IServiceProvider` serviceProvider, `ILogger`&lt;[EasyQueryBackgroundJobsService](/easyquery-net/api-reference/korzh-easyquery-aspnetcore/korzh-easyquery-services-namespace/easyquerybackgroundjobsservice-class)&gt; logger) | `void` |  | 
 
 
 ### Methods

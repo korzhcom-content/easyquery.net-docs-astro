@@ -18,19 +18,19 @@ Assembly: `Korzh.EasyQuery.Db.dll`
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| CustomSqlExpr([DataModel](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model) | `void` | Initializes a new instance of the `CompoundExpr` class. | 
+| CustomSqlExpr([DataModel](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/datamodel-class) model) | `void` | Initializes a new instance of the `CompoundExpr` class. | 
 
 
 ### Properties
 
 | Name | Type | Description | 
 | --- | --- | --- | 
-| Attribute | [EntityAttr](/easyquery/docs/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) | Gets or sets the base attribute for this custom SQL expression. | 
-| DataType | [DataType](/easyquery/docs/api-reference/easydata-core/easydata-namespace/datatype-enum) | Gets or sets the expression's data type. | 
+| Attribute | [EntityAttr](/easyquery-net/api-reference/korzh-easyquery/korzh-easyquery-namespace/entityattr-class) | Gets or sets the base attribute for this custom SQL expression. | 
+| DataType | [DataType](/easyquery-net/api-reference/easydata-core/easydata-namespace/datatype-enum) | Gets or sets the expression's data type. | 
 | HasSubQuery | `bool` | Gets a boolean value indicating whether this expression contains a sub-query. | 
 | IsAggregate | `bool` | Gets a value indicating whether this expression is aggregate. | 
 | Tag | `int` | Get the expression's tag - a special identifier that is used to distinguish the type of the expression . | 
-| UsedTables | [TableList](/easyquery/docs/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelist-class) |  | 
+| UsedTables | [TableList](/easyquery-net/api-reference/korzh-easyquery-db/korzh-easyquery-db-namespace/tablelist-class) |  | 
 | Value | `string` | Gets or sets the value of expression. | 
 
 
