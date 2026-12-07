@@ -1,1 +1,0 @@
-# Korzh.EasyQuery.AspNet namespace
