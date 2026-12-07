@@ -25,7 +25,9 @@ if (process.env.CHECK_LINKS) {
 		errorOnRelativeLinks: true,
 		errorOnInvalidHashes: true,
 		errorOnLocalLinks: true,
-		exclude: [],
+		// The generated API reference (public/api/) is not a content page the validator knows. It sees article
+		// links before rehype-links adds the base, so both forms.
+		exclude: ["/api/**", `/${base}/api/**`],
 		sameSitePolicy: "ignore",
 	}));
 }
@@ -57,8 +59,8 @@ export default defineConfig({
 				// Generated at build time into public/api/ by tools/apiref/build-api.mjs (docfx). The link names
 				// index.html: docfx pages use relative asset links, and trailingSlash "never" would drop the slash.
 				{ label: "API reference", link: "/api/index.html" },
-				...getSidebar("./src/content/docs/api-reference-4x/", true),
-				...getSidebar("./src/content/docs/api-reference-5x/", true),
+				// The frozen 4.x / 5.x references (api-reference-4x/, -5x/, -previous-versions/) are still built,
+				// so direct links to them keep working, but they are not listed.
 			],
 			customCss: [
 				'./src/styles/index.css',

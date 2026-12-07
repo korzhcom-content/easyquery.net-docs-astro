@@ -65,8 +65,9 @@ How the reference is laid out:
 
 Older references in the content folder:
 
-- `src/content/docs/api-reference/` is the earlier, committed Markdown reference of 7.x. It is still built, so its URLs keep working, but it is no longer in the sidebar. It goes when the docs move to docs.korzh.com, where its URLs redirect to the generated pages.
-- `api-reference-4x/` and `api-reference-5x/` are frozen references of old versions and stay in the sidebar.
+- The earlier, committed Markdown reference of 7.x (`src/content/docs/api-reference/`) is gone. Its URLs redirect to the generated pages on docs.korzh.com (the `docs-hub` repository's `_redirects`, made by its `tools/maps/net-api-map.mjs`).
+- `api-reference-4x/`, `api-reference-5x/` and `api-reference-previous-versions/` are frozen references of old versions. They are still built, so direct links keep working, but they are not in the sidebar.
+- Link to an API page from an article as `/api/<Uid>.html` (e.g. `/api/Korzh.EasyQuery.Services.IQueryStore.html`); the link check (`CHECK_LINKS=1`) skips `api/`.
 
 ## Dependencies
 
