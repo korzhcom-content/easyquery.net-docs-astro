@@ -60,6 +60,13 @@ test('extractPackage copies dll + xml of the chosen framework only', () => {
     assert.equal(fs.readFileSync(path.join(bin, 'Korzh.EasyQuery.dll'), 'utf8'), 'new')
 })
 
+test('extractPackage leaves out a Razor class library\'s compiled views', () => {
+    const bin = tmp()
+    const zip = makeZip({ 'lib/netstandard2.0/R.dll': 'r', 'lib/netstandard2.0/R.Views.dll': 'v', 'lib/netstandard2.0/R.Views.xml': '<doc/>' })
+    assert.deepEqual(extractPackage('R', zip, bin), { tfm: 'netstandard2.0', assemblies: ['R'] })
+    assert.deepEqual(fs.readdirSync(bin), ['R.dll'])
+})
+
 test('extractPackage takes the preferred framework when one is given', () => {
     const bin = tmp()
     const zip = makeZip({ 'lib/netstandard2.0/A.dll': 'ns', 'lib/net8.0/A.dll': 'net8', 'lib/net8.0/A.xml': '<doc/>' })

@@ -54,6 +54,9 @@ export function readZip(buf, filter = () => true) {
     return out
 }
 
+// A Razor class library's compiled pages (Korzh.EasyQuery.RazorUi.Views.dll): generated classes, not API.
+export const isViewsAssembly = file => /\.Views\.(dll|xml)$/i.test(file)
+
 // Copies one package's documented assemblies (+ XML docs) into binDir; returns the assembly names.
 export function extractPackage(id, nupkgBuffer, binDir, preferred) {
     const entries = readZip(nupkgBuffer, n => n.startsWith('lib/'))
@@ -62,7 +65,7 @@ export function extractPackage(id, nupkgBuffer, binDir, preferred) {
     const assemblies = []
     for (const e of entries) {
         const [, f, file, ...rest] = e.name.split('/')
-        if (f !== tfm || rest.length || !/\.(dll|xml)$/i.test(file)) continue
+        if (f !== tfm || rest.length || !/\.(dll|xml)$/i.test(file) || isViewsAssembly(file)) continue
         fs.writeFileSync(path.join(binDir, file), e.data)
         if (/\.dll$/i.test(file)) assemblies.push(file.replace(/\.dll$/i, ''))
     }
