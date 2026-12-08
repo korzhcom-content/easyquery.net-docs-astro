@@ -12,10 +12,15 @@ import { downloadNupkg } from './lib/registry.mjs'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 
-// The one target framework documented per package: the widest one each of ours ships.
+// The one target framework documented per package: the widest one each of ours ships, unless apiref.json's
+// "frameworks" names another for that package (for types that exist only in the newer builds).
 export const TFM_ORDER = ['netstandard2.0', 'net461']
 
-export function pickTfm(id, folders) {
+export function pickTfm(id, folders, preferred) {
+    if (preferred) {
+        if (!folders.includes(preferred)) throw new Error(`${id} has no lib/${preferred}, named in apiref.json's "frameworks" (it has: ${folders.join(', ')})`)
+        return preferred
+    }
     const tfm = TFM_ORDER.find(t => folders.includes(t))
     if (!tfm) throw new Error(`${id} has none of ${TFM_ORDER.join(', ')} under lib/ (it has: ${folders.join(', ') || 'nothing'})`)
     return tfm
@@ -49,10 +54,10 @@ export function readZip(buf, filter = () => true) {
 }
 
 // Copies one package's documented assemblies (+ XML docs) into binDir; returns the assembly names.
-export function extractPackage(id, nupkgBuffer, binDir) {
+export function extractPackage(id, nupkgBuffer, binDir, preferred) {
     const entries = readZip(nupkgBuffer, n => n.startsWith('lib/'))
     const folders = [...new Set(entries.map(e => e.name.split('/')[1]))]
-    const tfm = pickTfm(id, folders)
+    const tfm = pickTfm(id, folders, preferred)
     const assemblies = []
     for (const e of entries) {
         const [, f, file, ...rest] = e.name.split('/')
@@ -189,11 +194,14 @@ export async function main(deps = {}) {
     fs.mkdirSync(pkgDir, { recursive: true }); fs.mkdirSync(binDir, { recursive: true })
 
     const packages = []
-    for (const fam of Object.values(config.families))
+    for (const fam of Object.values(config.families)) {
+        for (const id of Object.keys(fam.frameworks ?? {}))
+            if (!fam.packages.includes(id)) throw new Error(`apiref.json: "frameworks" names ${id}, which is not in its family's packages`)
         for (const id of fam.packages) {
             const file = await downloadNupkg(id, fam.version, pkgDir, fetchImpl)
-            packages.push({ id, ...extractPackage(id, fs.readFileSync(file), binDir) })
+            packages.push({ id, ...extractPackage(id, fs.readFileSync(file), binDir, fam.frameworks?.[id]) })
         }
+    }
     const others = packages.filter(p => p.tfm !== TFM_ORDER[0]).map(p => `${p.id} (${p.tfm})`)
     log(`${packages.length} packages, ${TFM_ORDER[0]} except: ${others.join(', ') || 'none'}`)
 

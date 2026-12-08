@@ -24,7 +24,11 @@
         "Korzh.EasyQuery.WinForms",
         "Korzh.EasyQuery.WinForms.ModelEditor",
         "Korzh.EasyQuery.Wpf"
-      ]
+      ],
+      "frameworks": {
+        "Korzh.EasyQuery.AspNetCore": "net8.0",
+        "Korzh.EasyQuery.EntityFrameworkCore.Relational": "net8.0"
+      }
     },
     "EasyData": {
       "anchor": "EasyData.Core",
