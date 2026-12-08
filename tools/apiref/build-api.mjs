@@ -9,6 +9,7 @@ import zlib from 'node:zlib'
 import { fileURLToPath } from 'node:url'
 import { spawnSync } from 'node:child_process'
 import { downloadNupkg } from './lib/registry.mjs'
+import headerLinks from '../../links.js'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 
@@ -53,6 +54,9 @@ export function readZip(buf, filter = () => true) {
     return out
 }
 
+// A Razor class library's compiled pages (Korzh.EasyQuery.RazorUi.Views.dll): generated classes, not API.
+export const isViewsAssembly = file => /\.Views\.(dll|xml)$/i.test(file)
+
 // Copies one package's documented assemblies (+ XML docs) into binDir; returns the assembly names.
 export function extractPackage(id, nupkgBuffer, binDir, preferred) {
     const entries = readZip(nupkgBuffer, n => n.startsWith('lib/'))
@@ -61,7 +65,7 @@ export function extractPackage(id, nupkgBuffer, binDir, preferred) {
     const assemblies = []
     for (const e of entries) {
         const [, f, file, ...rest] = e.name.split('/')
-        if (f !== tfm || rest.length || !/\.(dll|xml)$/i.test(file)) continue
+        if (f !== tfm || rest.length || !/\.(dll|xml)$/i.test(file) || isViewsAssembly(file)) continue
         fs.writeFileSync(path.join(binDir, file), e.data)
         if (/\.dll$/i.test(file)) assemblies.push(file.replace(/\.dll$/i, ''))
     }
@@ -77,10 +81,16 @@ export function extractPackage(id, nupkgBuffer, binDir, preferred) {
 export const LOGOS = { light: 'korzh-docs-black.png', dark: 'korzh-docs-white.png' } // as astro.config.mjs
 
 // docfx's modern template loads public/main.css on every page; a template folder after 'modern' replaces it.
-// The logo matches the docs site's header: 40 px high, 16 px from the title.
-export const mainCss = () => [
-    '#logo { height: 40px; width: auto; margin-right: 16px; }',
-    `[data-bs-theme="dark"] #logo { content: url("../images/${LOGOS.dark}"); }`,
+// docfx-main.css gives the pages the docs site's fonts, colours, header and footer.
+export const mainCss = () => fs.readFileSync(path.join(here, 'docfx-main.css'), 'utf8').replace(/\r\n/g, '\n')
+
+// Run by the default template's ManagedReference.html.primary.js on every API page: drops the
+// "Inherited Members" list, long and rarely useful; the Inheritance chain above it links to the base types.
+export const managedReferenceExtension = () => [
+    'exports.postTransform = function (model) {',
+    '  model.inheritedMembers = null',
+    '  return model',
+    '}',
     '',
 ].join('\n')
 
@@ -120,11 +130,15 @@ export function docfxConfig({ base, versions, hub }) {
                 _appFaviconPath: 'images/favicon.ico',
                 _enableSearch: true,
                 _disableContribution: true,
-                _appFooter: `EasyQuery ${versions.EasyQuery}, EasyData ${versions.EasyData}. Generated from the published NuGet packages.`,
+                _appFooter: footer(versions),
             },
         },
     }
 }
+
+export const footer = versions =>
+    `<p>EasyQuery ${versions.EasyQuery}, EasyData ${versions.EasyData}. Generated from the published NuGet packages.</p>` +
+    '<p>Copyright by <a href="https://korzh.com">Korzh.com</a>. All rights reserved.</p>'
 
 export function indexPage({ base, families }) {
     const rows = Object.entries(families)
@@ -145,8 +159,10 @@ export function indexPage({ base, families }) {
     ].join('\n')
 }
 
-export const navbarToc = ({ base }) =>
-    `- name: EasyQuery.NET docs\n  href: ${base}/\n- name: API reference\n  href: index.md\n`
+// The navbar: the docs, this reference, then the docs site's own header links (links.js).
+export const navbarToc = ({ base, links = headerLinks }) =>
+    `- name: EasyQuery.NET docs\n  href: ${base}/\n- name: API reference\n  href: index.md\n` +
+    links.map(l => `- name: ${l.label}\n  href: ${l.link}\n`).join('')
 
 // Maps each type uid in docfx's metadata to its assemblies.
 export function typesByAssembly(ymlDir) {
@@ -242,6 +258,7 @@ export async function main(deps = {}) {
     fs.copyFileSync(path.join(repoRoot, 'public', 'favicon.ico'), path.join(images, 'favicon.ico'))
     fs.writeFileSync(path.join(css, 'main.css'), mainCss())
     fs.writeFileSync(path.join(work, 'template', 'conceptual.extension.js'), conceptualExtension())
+    fs.writeFileSync(path.join(work, 'template', 'ManagedReference.extension.js'), managedReferenceExtension())
     fs.writeFileSync(path.join(work, 'index.md'), indexPage({ base: config.base, families: config.families }))
     fs.writeFileSync(path.join(work, 'toc.yml'), navbarToc({ base: config.base }))
 

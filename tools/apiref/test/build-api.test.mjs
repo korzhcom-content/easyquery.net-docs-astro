@@ -5,7 +5,7 @@ import os from 'node:os'
 import path from 'node:path'
 import zlib from 'node:zlib'
 import {
-    pickTfm, readZip, extractPackage, docfxConfig, LOGOS, mainCss, conceptualExtension, navbarToc, indexPage, typesByAssembly, checkOutput, docfxFailed, main,
+    pickTfm, readZip, extractPackage, docfxConfig, LOGOS, mainCss, conceptualExtension, managedReferenceExtension, navbarToc, indexPage, typesByAssembly, checkOutput, docfxFailed, main,
 } from '../build-api.mjs'
 
 // Writes a zip (deflated entries) the way a nupkg is laid out.
@@ -60,6 +60,13 @@ test('extractPackage copies dll + xml of the chosen framework only', () => {
     assert.equal(fs.readFileSync(path.join(bin, 'Korzh.EasyQuery.dll'), 'utf8'), 'new')
 })
 
+test('extractPackage leaves out a Razor class library\'s compiled views', () => {
+    const bin = tmp()
+    const zip = makeZip({ 'lib/netstandard2.0/R.dll': 'r', 'lib/netstandard2.0/R.Views.dll': 'v', 'lib/netstandard2.0/R.Views.xml': '<doc/>' })
+    assert.deepEqual(extractPackage('R', zip, bin), { tfm: 'netstandard2.0', assemblies: ['R'] })
+    assert.deepEqual(fs.readdirSync(bin), ['R.dll'])
+})
+
 test('extractPackage takes the preferred framework when one is given', () => {
     const bin = tmp()
     const zip = makeZip({ 'lib/netstandard2.0/A.dll': 'ns', 'lib/net8.0/A.dll': 'net8', 'lib/net8.0/A.xml': '<doc/>' })
@@ -83,6 +90,17 @@ test('docfx.json: one metadata pass over bin/, pages at the root, namespace tree
     assert.equal(c.build.globalMetadata._enableSearch, true)
     assert.equal(c.build.globalMetadata._appLogoUrl, 'https://docs.korzh.com/')
     assert.match(c.build.globalMetadata._appFooter, /EasyQuery 7\.5\.1, EasyData 1\.7\.0/)
+    assert.match(c.build.globalMetadata._appFooter, /Copyright by <a href="https:\/\/korzh\.com">Korzh\.com<\/a>/)
+})
+
+test('navbar ends with the docs site header links; API pages lose Inherited Members', () => {
+    const toc = navbarToc({ base: '/b', links: [{ label: 'Home', link: 'https://korzh.com/x' }] })
+    assert.equal(toc, '- name: EasyQuery.NET docs\n  href: /b/\n- name: API reference\n  href: index.md\n- name: Home\n  href: https://korzh.com/x\n')
+    assert.match(navbarToc({ base: '/b' }), /- name: Home\n  href: https:\/\/korzh\.com\/easyquery\n/)
+    const ext = {}
+    new Function('exports', managedReferenceExtension())(ext)
+    assert.deepEqual(ext.postTransform({ uid: 'A', inheritedMembers: [{ uid: 'B' }] }), { uid: 'A', inheritedMembers: null })
+    assert.doesNotMatch(mainCss(), /\r/)
 })
 
 test('index page lists the documented versions and links back to the docs', () => {
@@ -152,6 +170,7 @@ const fakeDocfx = (assemblies, output = '    0 warning(s)\n    0 error(s)') => c
     assert.deepEqual(fs.readdirSync(path.join(work, 'images')).sort(), ['favicon.ico', ...Object.values(LOGOS).sort()])
     assert.equal(fs.readFileSync(path.join(work, 'template', 'public', 'main.css'), 'utf8'), mainCss())
     assert.equal(fs.readFileSync(path.join(work, 'template', 'conceptual.extension.js'), 'utf8'), conceptualExtension())
+    assert.equal(fs.readFileSync(path.join(work, 'template', 'ManagedReference.extension.js'), 'utf8'), managedReferenceExtension())
     assert.deepEqual(fs.readdirSync(path.join(work, 'bin')).sort(), ['EasyData.Core.dll', 'Korzh.EasyQuery.WPF.dll', 'Korzh.EasyQuery.dll'])
     fs.mkdirSync(path.join(work, 'yml')); fs.mkdirSync(path.join(work, '_site'))
     for (const a of assemblies) {
