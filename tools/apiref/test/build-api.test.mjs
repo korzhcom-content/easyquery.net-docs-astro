@@ -38,6 +38,11 @@ test('pickTfm prefers netstandard2.0, then net461, and names the folders when ne
     assert.throws(() => pickTfm('Korzh.X', ['net8.0-windows']), /Korzh\.X has none of netstandard2\.0, net461 .*net8\.0-windows/)
 })
 
+test('pickTfm takes the framework apiref.json names for the package, and fails if the package lacks it', () => {
+    assert.equal(pickTfm('A', ['netstandard2.0', 'net8.0'], 'net8.0'), 'net8.0')
+    assert.throws(() => pickTfm('Korzh.X', ['netstandard2.0'], 'net8.0'), /Korzh\.X has no lib\/net8\.0.*it has: netstandard2\.0/)
+})
+
 test('readZip returns the filtered entries, inflated', () => {
     const zip = makeZip({ 'lib/netstandard2.0/A.dll': 'dll', 'A.nuspec': 'x', 'lib/net461/A.xml': '<doc/>' })
     const entries = readZip(zip, n => n.startsWith('lib/'))
@@ -53,6 +58,13 @@ test('extractPackage copies dll + xml of the chosen framework only', () => {
     assert.deepEqual(extractPackage('Korzh.EasyQuery', zip, bin), { tfm: 'netstandard2.0', assemblies: ['Korzh.EasyQuery'] })
     assert.deepEqual(fs.readdirSync(bin).sort(), ['Korzh.EasyQuery.dll', 'Korzh.EasyQuery.xml'])
     assert.equal(fs.readFileSync(path.join(bin, 'Korzh.EasyQuery.dll'), 'utf8'), 'new')
+})
+
+test('extractPackage takes the preferred framework when one is given', () => {
+    const bin = tmp()
+    const zip = makeZip({ 'lib/netstandard2.0/A.dll': 'ns', 'lib/net8.0/A.dll': 'net8', 'lib/net8.0/A.xml': '<doc/>' })
+    assert.deepEqual(extractPackage('A', zip, bin, 'net8.0'), { tfm: 'net8.0', assemblies: ['A'] })
+    assert.equal(fs.readFileSync(path.join(bin, 'A.dll'), 'utf8'), 'net8')
 })
 
 test('docfx.json: one metadata pass over bin/, pages at the root, namespace tree as sidebar, modern template, Microsoft xref, search', () => {
