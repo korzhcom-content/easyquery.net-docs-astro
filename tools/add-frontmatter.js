@@ -78,7 +78,8 @@ function frontmatter(path, options = {}) {
             .replaceAll('](', '](/')
             .replaceAll('/http', 'http')
             .replaceAll('https://korzh.com/easyquery/docs', '')
-            .replaceAll('https://files.aistant.com/korzh/easyquery-dotnet/images/', '/easyquery/docs/images/')
+            .replaceAll('https://docs.korzh.com/easyquery-net', '')
+            .replaceAll('https://files.aistant.com/korzh/easyquery-dotnet/images/', '/easyquery-net/images/')
         
         writeFileSync(file, matter.stringify(newContent, frontmatter), 'utf-8')
         

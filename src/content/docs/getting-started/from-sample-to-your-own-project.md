@@ -39,7 +39,7 @@ The samples are published on [GitHub](https://github.com/easyquery), with one re
 
 The samples work with a demo database based on Northwind, in SQLite or SQL Server. Before you move any code, connect the sample to your own database. This lets you try EasyQuery on your real data with very little work.
 
-EasyQuery needs two things from your side: a connection to the database, and a [data model](/easyquery/docs/fundamentals/data-model) that describes the entities and attributes your users can query. If you are new to data models, read [How it works](/easyquery/docs/fundamentals/how-it-works) and [Working with data models in EasyQuery](/easyquery/docs/tutorials/working-with-data-model) first.
+EasyQuery needs two things from your side: a connection to the database, and a [data model](/easyquery-net/fundamentals/data-model) that describes the entities and attributes your users can query. If you are new to data models, read [How it works](/easyquery-net/fundamentals/how-it-works) and [Working with data models in EasyQuery](/easyquery-net/tutorials/working-with-data-model) first.
 
 There are three ways to get a data model. Pick the one that suits your project:
 
@@ -131,7 +131,7 @@ options.UseDbConnectionModelLoader(settings => {
 
 ### Load the model from a file
 
-1. Create a data model in [Data Model Editor](/easyquery/docs/data-model-editor/about).
+1. Create a data model in [Data Model Editor](/easyquery-net/data-model-editor/about).
 2. Save it as an XML or JSON file in the `App_Data` folder of your project, for example `App_Data/MyModel.xml`.
 3. Make sure that the file is published with the project. In an ASP.NET 4 project, include the file in the project and set its **Build Action** to **Content**.
 4. Add the loader and the connection to the EasyQuery configuration:
@@ -211,7 +211,7 @@ With a client-side framework, also install the `@easyquery/*` and `@easydata/*` 
 ### ASP.NET 4 (MVC and Web Forms)
 
 1. Install the packages. The main one is `Korzh.EasyQuery.AspNet4`.
-2. Set up Web API, if your project doesn't have it yet, as described in [Getting started for ASP.NET 4](/easyquery/docs/getting-started/asp-net-4-mvc-or-webforms).
+2. Set up Web API, if your project doesn't have it yet, as described in [Getting started for ASP.NET 4](/easyquery-net/getting-started/asp-net-4-mvc-or-webforms).
 3. Copy the API controller, for example [`AdvancedSearchController`](https://github.com/easyquery/eq-samples-aspnet4-mvc/blob/main/AdvancedSearch/Controllers/EasyQuery/AdvancedSearchController.cs), and change its namespace.
 4. Copy the UI:
    - **MVC:** the view, such as [`Views/Home/Index.cshtml`](https://github.com/easyquery/eq-samples-aspnet4-mvc/blob/main/AdvancedSearch/Views/Home/Index.cshtml), and the controller action that returns it.
@@ -226,9 +226,9 @@ With a client-side framework, also install the `@easyquery/*` and `@easydata/*` 
 
 ## Set your license key
 
-Your project needs an EasyQuery license key. See the **License key** section in the sample's README for where to put it, and [Product key](/easyquery/docs/getting-started/product-key) for more details.
+Your project needs an EasyQuery license key. See the **License key** section in the sample's README for where to put it, and [Product key](/easyquery-net/getting-started/product-key) for more details.
 
 ## Next steps
 
-- [Working with data models in EasyQuery](/easyquery/docs/tutorials/working-with-data-model) describes the data model options in detail.
-- [How it works](/easyquery/docs/fundamentals/how-it-works) explains how the parts of EasyQuery fit together.
+- [Working with data models in EasyQuery](/easyquery-net/tutorials/working-with-data-model) describes the data model options in detail.
+- [How it works](/easyquery-net/fundamentals/how-it-works) explains how the parts of EasyQuery fit together.
