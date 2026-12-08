@@ -1,45 +1,50 @@
 ---
-title: EasyQuery.NET
+title: EasyQuery.NET documentation
 description: Let your users build their own queries and reports inside your .NET app — on your schema, with your permissions.
 template: splash
-hero:
-  tagline: Let your users build their own queries and reports inside your .NET app — on your schema, with your permissions.
-  image:
-    file: ../../assets/eq.png
-  actions:
-    - text: Read Docs
-      link: /easyquery-net/introduction
-      icon: open-book
-      variant: primary
-    - text: See it live
-      link: 'https://demo.korzh.com'
-      icon: external
-      variant: secondary
-    - text: Buy License
-      link: 'https://korzh.com/easyquery#licensing'
-      icon: 'seti:shell'
-      variant: secondary
+tableOfContents: false
 ---
 
-import { Card, CardGrid } from '@astrojs/starlight/components';
+import DocsHome from '../../components/DocsHome.astro';
+import changelog from './release-notes/changelog.md?raw';
 
-<CardGrid>
-    <Card title="Organizing the data flow" icon="seti:puppet">
-        Any data processing in a database application usually begins and ends at the presentation level.
-    </Card>
-    <Card title="Complex queries" icon="seti:odata">
-        In many projects, the number of parameters by which you can search for data is in the tens or even hundreds.
-    </Card>
-    <Card title="Data visualization" icon="seti:svg">
-        EasyQuery includes many visual components both to build complex queries and to display the results of those queries in all possible variations.
-    </Card>
-    <Card title="Customization" icon="pen">
-        EasyQuery is a highly customizable tool. You can change almost everything in it - from the appearance of the user interface to the behavior of the query builder.
-    </Card>
-    <Card title="Integration" icon="seti:crystal_embedded">
-        EasyQuery can be easily integrated into any .NET application. It can work with any database and any ORM.
-    </Card>
-    <Card title="Charts" icon="seti:plan">
-        EasyQuery includes a set of charting components that can be used to visualize the data in the form of various types of charts.
-    </Card>
-</CardGrid>
+<DocsHome
+	tagline="Let your users build their own queries and reports inside your .NET app — on your schema, with your permissions."
+	start={{ text: 'Get started', href: '/easyquery-net/getting-started' }}
+	api={{ text: 'API reference', href: '/easyquery-net/api/index.html' }}
+	productLink={{ text: 'More about EasyQuery.NET', href: 'https://korzh.com/easyquery' }}
+	changelog={changelog}
+	changelogPrefix="eq-net/"
+	versionNote="NuGet packages"
+	versionLink={{ text: 'Upgrade instructions', href: '/easyquery-net/release-notes/upgrade-instructions' }}
+	releaseLinks={[
+		{ text: 'Full changelog', href: '/easyquery-net/release-notes/changelog' },
+		{ text: '7.5 release notes', href: '/easyquery-net/release-notes/version-7-5' },
+		{ text: 'All release notes', href: '/easyquery-net/release-notes' },
+	]}
+	gettingStartedIntro="Pick your platform."
+	gettingStarted={[
+		{ text: 'ASP.NET Core with MVC or Razor Pages', href: '/easyquery-net/getting-started/asp-net-core/aspnet-core-razor' },
+		{ text: 'ASP.NET Core with Angular', href: '/easyquery-net/getting-started/asp-net-core/aspnet-core-angular' },
+		{ text: 'ASP.NET Core with React', href: '/easyquery-net/getting-started/asp-net-core/aspnet-core-react' },
+		{ text: 'ASP.NET Core with Vue', href: '/easyquery-net/getting-started/asp-net-core/aspnet-core-vue' },
+		{ text: 'Dynamic queries with Entity Framework Core', href: '/easyquery-net/getting-started/asp-net-core/dynamic-queries-ui-aspnet-core-entity-framework' },
+		{ text: 'ASP.NET 4 (MVC or WebForms)', href: '/easyquery-net/getting-started/asp-net-4-mvc-or-webforms' },
+		{ text: 'Windows Forms', href: '/easyquery-net/getting-started/winforms' },
+		{ text: 'WPF', href: '/easyquery-net/getting-started/wpf' },
+	]}
+	gettingStartedMore={[
+		{ text: 'From a sample to your own project', href: '/easyquery-net/getting-started/from-sample-to-your-own-project' },
+		{ text: 'License key', href: '/easyquery-net/getting-started/product-key' },
+	]}
+	reading={[
+		{ kind: 'Blog', date: '2026-11-27', text: 'Adding a visual query builder to an existing ASP.NET Core app', href: 'https://korzh.com/blog/adding-visual-query-builder-to-existing-aspnet-core-app/', description: 'Keep your DbContext, sign-in and row-level rules, and let users build their own queries without a way around them.' },
+		{ kind: 'Tutorial', text: 'Ad-hoc reporting page in your web application', href: '/easyquery-net/tutorials/adhoc-reporting-in-your-webapp', description: 'A reporting page where users build, run and save their own reports.' },
+		{ kind: 'Tutorial', text: 'Query saving and loading in ASP.NET Core', href: '/easyquery-net/tutorials/query-saving-and-loading-aspnet-core', description: 'IQueryStore on the server and QueryStorage in the browser.' },
+		{ kind: 'How-to', text: 'Full-text search', href: '/easyquery-net/how-to/full-text-search', description: 'Search one text across every attribute of a query, new in 7.5.' },
+	]}
+	readingMore={[
+		{ text: 'All tutorials', href: '/easyquery-net/tutorials' },
+		{ text: 'How-to guides', href: '/easyquery-net/how-to' },
+	]}
+/>
