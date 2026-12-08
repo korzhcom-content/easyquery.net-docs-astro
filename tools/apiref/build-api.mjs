@@ -72,7 +72,33 @@ export function extractPackage(id, nupkgBuffer, binDir, preferred) {
 // Pages sit at the root (api/<uid>.html). The root toc.yml is docfx's navbar (back to the docs, API
 // index); the namespace tree goes to namespaces/ and every page names it as its sidebar via _tocRel —
 // left at the root, docfx would turn ~40 namespaces into navbar dropdowns and show no sidebar.
-export function docfxConfig({ base, versions }) {
+// The navbar looks like the docs site's: its logo (images/, a light and a dark one, swapped by the theme in
+// template/public/main.css) and favicon, and the logo links to the docs hub (apiref.json "hub").
+export const LOGOS = { light: 'korzh-docs-black.png', dark: 'korzh-docs-white.png' } // as astro.config.mjs
+
+// docfx's modern template loads public/main.css on every page; a template folder after 'modern' replaces it.
+// The logo matches the docs site's header: 40 px high, 16 px from the title.
+export const mainCss = () => [
+    '#logo { height: 40px; width: auto; margin-right: 16px; }',
+    `[data-bs-theme="dark"] #logo { content: url("../images/${LOGOS.dark}"); }`,
+    '',
+].join('\n')
+
+// The index page is Markdown, and docfx gives a Markdown page the nearest toc.yml, overriding fileMetadata and
+// front matter: for index.md that is the root one, the navbar's, so docfx hides its sidebar. This hook (run by
+// the default template's conceptual.html.primary.js) gives it the namespace tree, as every API page has.
+export const conceptualExtension = () => [
+    'exports.postTransform = function (model) {',
+    '  if (model._tocRel === model._navRel) {',
+    "    model._tocRel = 'namespaces/toc.html'",
+    '    model._disableToc = false',
+    '  }',
+    '  return model',
+    '}',
+    '',
+].join('\n')
+
+export function docfxConfig({ base, versions, hub }) {
     return {
         metadata: [{ src: [{ src: 'bin', files: ['*.dll'] }], dest: 'yml' }],
         build: {
@@ -81,14 +107,17 @@ export function docfxConfig({ base, versions }) {
                 { src: 'yml', files: ['toc.yml'], dest: 'namespaces' },
                 { files: ['index.md', 'toc.yml'] },
             ],
-            fileMetadata: { _tocRel: { '*.yml': 'namespaces/toc.html', 'index.md': 'namespaces/toc.html' } },
-            template: ['default', 'modern'],
+            fileMetadata: { _tocRel: { '*.yml': 'namespaces/toc.html' } },
+            resource: [{ files: ['images/*'] }],
+            template: ['default', 'modern', 'template'],
             output: '_site',
             xref: ['https://learn.microsoft.com/en-us/dotnet/.xrefmap.json'],
             globalMetadata: {
                 _appTitle: 'EasyQuery.NET API',
                 _appName: 'EasyQuery.NET',
-                _appLogoUrl: `${base}/`,
+                _appLogoPath: `images/${LOGOS.light}`,
+                _appLogoUrl: hub,
+                _appFaviconPath: 'images/favicon.ico',
                 _enableSearch: true,
                 _disableContribution: true,
                 _appFooter: `EasyQuery ${versions.EasyQuery}, EasyData ${versions.EasyData}. Generated from the published NuGet packages.`,
@@ -206,7 +235,13 @@ export async function main(deps = {}) {
     log(`${packages.length} packages, ${TFM_ORDER[0]} except: ${others.join(', ') || 'none'}`)
 
     const configPath = path.join(work, 'docfx.json')
-    fs.writeFileSync(configPath, JSON.stringify(docfxConfig({ base: config.base, versions }), null, 2))
+    fs.writeFileSync(configPath, JSON.stringify(docfxConfig({ base: config.base, versions, hub: config.hub }), null, 2))
+    const images = path.join(work, 'images'), css = path.join(work, 'template', 'public')
+    fs.mkdirSync(images); fs.mkdirSync(css, { recursive: true })
+    for (const logo of Object.values(LOGOS)) fs.copyFileSync(path.join(repoRoot, 'src', 'assets', logo), path.join(images, logo))
+    fs.copyFileSync(path.join(repoRoot, 'public', 'favicon.ico'), path.join(images, 'favicon.ico'))
+    fs.writeFileSync(path.join(css, 'main.css'), mainCss())
+    fs.writeFileSync(path.join(work, 'template', 'conceptual.extension.js'), conceptualExtension())
     fs.writeFileSync(path.join(work, 'index.md'), indexPage({ base: config.base, families: config.families }))
     fs.writeFileSync(path.join(work, 'toc.yml'), navbarToc({ base: config.base }))
 

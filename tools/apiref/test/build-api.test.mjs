@@ -5,7 +5,7 @@ import os from 'node:os'
 import path from 'node:path'
 import zlib from 'node:zlib'
 import {
-    pickTfm, readZip, extractPackage, docfxConfig, navbarToc, indexPage, typesByAssembly, checkOutput, docfxFailed, main,
+    pickTfm, readZip, extractPackage, docfxConfig, LOGOS, mainCss, conceptualExtension, navbarToc, indexPage, typesByAssembly, checkOutput, docfxFailed, main,
 } from '../build-api.mjs'
 
 // Writes a zip (deflated entries) the way a nupkg is laid out.
@@ -68,16 +68,20 @@ test('extractPackage takes the preferred framework when one is given', () => {
 })
 
 test('docfx.json: one metadata pass over bin/, pages at the root, namespace tree as sidebar, modern template, Microsoft xref, search', () => {
-    const c = docfxConfig({ base: '/easyquery-net', versions: { EasyQuery: '7.5.1', EasyData: '1.7.0' } })
+    const c = docfxConfig({ base: '/easyquery-net', versions: { EasyQuery: '7.5.1', EasyData: '1.7.0' }, hub: 'https://docs.korzh.com/' })
     assert.deepEqual(c.metadata[0].src, [{ src: 'bin', files: ['*.dll'] }])
     assert.deepEqual(c.build.content[0], { src: 'yml', files: ['*.yml'], exclude: ['toc.yml'], dest: '.' })
     assert.deepEqual(c.build.content[1], { src: 'yml', files: ['toc.yml'], dest: 'namespaces' })
     assert.equal(c.build.fileMetadata._tocRel['*.yml'], 'namespaces/toc.html')
     assert.match(navbarToc({ base: '/easyquery-net' }), /href: \/easyquery-net\/\n/)
-    assert.deepEqual(c.build.template, ['default', 'modern'])
+    assert.deepEqual(c.build.template, ['default', 'modern', 'template'])
+    assert.deepEqual(c.build.resource, [{ files: ['images/*'] }])
+    assert.equal(c.build.globalMetadata._appLogoPath, 'images/korzh-docs-black.png')
+    assert.equal(c.build.globalMetadata._appFaviconPath, 'images/favicon.ico')
+    assert.match(mainCss(), /\[data-bs-theme="dark"\] #logo \{ content: url\("\.\.\/images\/korzh-docs-white\.png"\); \}/)
     assert.deepEqual(c.build.xref, ['https://learn.microsoft.com/en-us/dotnet/.xrefmap.json'])
     assert.equal(c.build.globalMetadata._enableSearch, true)
-    assert.equal(c.build.globalMetadata._appLogoUrl, '/easyquery-net/')
+    assert.equal(c.build.globalMetadata._appLogoUrl, 'https://docs.korzh.com/')
     assert.match(c.build.globalMetadata._appFooter, /EasyQuery 7\.5\.1, EasyData 1\.7\.0/)
 })
 
@@ -85,6 +89,11 @@ test('index page lists the documented versions and links back to the docs', () =
     const md = indexPage({ base: '/b', families: { EasyQuery: { version: '7.5.1', packages: ['Korzh.EasyQuery'] } } })
     assert.match(md, /\| EasyQuery \| 7\.5\.1 \| `Korzh\.EasyQuery` \|/)
     assert.match(md, /\]\(\/b\/\)/)
+    const ext = {}
+    new Function('exports', conceptualExtension())(ext)
+    assert.deepEqual(ext.postTransform({ _tocRel: 'toc.html', _navRel: 'toc.html', _disableToc: true }),
+        { _tocRel: 'namespaces/toc.html', _navRel: 'toc.html', _disableToc: false })
+    assert.deepEqual(ext.postTransform({ _tocRel: 'a/toc.html', _navRel: 'toc.html' }), { _tocRel: 'a/toc.html', _navRel: 'toc.html' })
 })
 
 const yml = (uid, asm) => `### YamlMime:ManagedReference\r\nitems:\r\n- uid: ${uid}\r\n  id: X\r\n  assemblies:\r\n  - ${asm}\r\n  namespace: N\r\n`
@@ -120,6 +129,9 @@ function fixtureRepo() {
     }))
     fs.mkdirSync(path.join(repo, 'public', 'api'), { recursive: true })
     fs.writeFileSync(path.join(repo, 'public', 'api', 'stale.html'), 'old')
+    fs.writeFileSync(path.join(repo, 'public', 'favicon.ico'), 'ico')
+    fs.mkdirSync(path.join(repo, 'src', 'assets'), { recursive: true })
+    for (const logo of Object.values(LOGOS)) fs.writeFileSync(path.join(repo, 'src', 'assets', logo), 'png')
     return repo
 }
 
@@ -137,6 +149,9 @@ const fakeFetch = async url => {
 // Fakes a docfx run: metadata yml + one page per type for the assemblies it is given.
 const fakeDocfx = (assemblies, output = '    0 warning(s)\n    0 error(s)') => configPath => {
     const work = path.dirname(configPath)
+    assert.deepEqual(fs.readdirSync(path.join(work, 'images')).sort(), ['favicon.ico', ...Object.values(LOGOS).sort()])
+    assert.equal(fs.readFileSync(path.join(work, 'template', 'public', 'main.css'), 'utf8'), mainCss())
+    assert.equal(fs.readFileSync(path.join(work, 'template', 'conceptual.extension.js'), 'utf8'), conceptualExtension())
     assert.deepEqual(fs.readdirSync(path.join(work, 'bin')).sort(), ['EasyData.Core.dll', 'Korzh.EasyQuery.WPF.dll', 'Korzh.EasyQuery.dll'])
     fs.mkdirSync(path.join(work, 'yml')); fs.mkdirSync(path.join(work, '_site'))
     for (const a of assemblies) {
