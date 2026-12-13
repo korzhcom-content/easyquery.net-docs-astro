@@ -6,6 +6,7 @@ import path from 'node:path'
 import zlib from 'node:zlib'
 import {
     pickTfm, readZip, extractPackage, docfxConfig, LOGOS, mainCss, conceptualExtension, managedReferenceExtension, navbarToc, indexPage, typesByAssembly, checkOutput, docfxFailed, main,
+    canonicalUrl, addCanonical, canonicalPrefix,
 } from '../build-api.mjs'
 
 // Writes a zip (deflated entries) the way a nupkg is laid out.
@@ -135,10 +136,43 @@ test('docfx counts as failed on a non-zero exit or any reported error', () => {
     assert.equal(docfxFailed({ status: 1, output: '' }), true)
 })
 
+test('canonical URL: lower case, no .html, an index page is its folder', () => {
+    const p = 'https://docs.korzh.com/b/api/'
+    assert.equal(canonicalUrl(p, 'Korzh.EasyQuery.Query.html'), 'https://docs.korzh.com/b/api/korzh.easyquery.query')
+    assert.equal(canonicalUrl(p, path.join('interfaces', '_easyquery_ui.EqViewSlots.html')), 'https://docs.korzh.com/b/api/interfaces/_easyquery_ui.eqviewslots')
+    assert.equal(canonicalUrl(p, 'index.html'), 'https://docs.korzh.com/b/api/')
+    assert.equal(canonicalUrl(p, path.join('namespaces', 'index.html')), 'https://docs.korzh.com/b/api/namespaces/')
+})
+
+test('addCanonical adds one link per page with a <head>, nested ones included, and leaves the rest', () => {
+    const dir = tmp()
+    fs.mkdirSync(path.join(dir, 'sub'))
+    fs.writeFileSync(path.join(dir, 'A.B.html'), '<html><head><title>x</title></head><body></body></html>')
+    fs.writeFileSync(path.join(dir, 'sub', 'index.html'), '<head></head>')
+    fs.writeFileSync(path.join(dir, 'has.html'), '<head><link rel="canonical" href="https://x/"></head>')
+    fs.writeFileSync(path.join(dir, 'fragment.html'), '<ul></ul>')
+    fs.writeFileSync(path.join(dir, 'style.css'), '</head>')
+    assert.equal(addCanonical(dir, 'https://d/b/api/'), 2)
+    assert.equal(fs.readFileSync(path.join(dir, 'A.B.html'), 'utf8'),
+        '<html><head><title>x</title><link rel="canonical" href="https://d/b/api/a.b">\n</head><body></body></html>')
+    assert.match(fs.readFileSync(path.join(dir, 'sub', 'index.html'), 'utf8'), /href="https:\/\/d\/b\/api\/sub\/"/)
+    assert.equal(fs.readFileSync(path.join(dir, 'has.html'), 'utf8'), '<head><link rel="canonical" href="https://x/"></head>')
+    assert.equal(fs.readFileSync(path.join(dir, 'fragment.html'), 'utf8'), '<ul></ul>')
+    assert.equal(fs.readFileSync(path.join(dir, 'style.css'), 'utf8'), '</head>')
+    assert.equal(addCanonical(dir, 'https://d/b/api/'), 0)
+})
+
+test('canonical prefix needs apiref.json "site" as a bare https origin', () => {
+    assert.equal(canonicalPrefix({ site: 'https://docs.korzh.com', base: '/b' }), 'https://docs.korzh.com/b/api/')
+    for (const site of [undefined, 'https://docs.korzh.com/', 'http://docs.korzh.com'])
+        assert.throws(() => canonicalPrefix({ site, base: '/b' }), /"site" must be the docs origin/)
+})
+
 function fixtureRepo() {
     const repo = tmp()
     fs.mkdirSync(path.join(repo, 'tools', 'apiref'), { recursive: true })
     fs.writeFileSync(path.join(repo, 'tools', 'apiref', 'apiref.json'), JSON.stringify({
+        site: 'https://docs.korzh.com',
         base: '/easyquery-net',
         families: {
             EasyQuery: { anchor: 'Korzh.EasyQuery', version: '7.5.1', packages: ['Korzh.EasyQuery', 'Korzh.EasyQuery.Wpf'] },
@@ -177,7 +211,7 @@ const fakeDocfx = (assemblies, output = '    0 warning(s)\n    0 error(s)') => c
         fs.writeFileSync(path.join(work, 'yml', `${a}.T.yml`), yml(`${a}.T`, a))
         fs.writeFileSync(path.join(work, '_site', `${a}.T.html`), '')
     }
-    fs.writeFileSync(path.join(work, '_site', 'index.html'), '')
+    fs.writeFileSync(path.join(work, '_site', 'index.html'), '<head></head>')
     return { status: 0, output }
 }
 
@@ -190,6 +224,8 @@ test('main builds public/api from the pinned versions and replaces what was ther
         ['EasyData.Core.T.html', 'Korzh.EasyQuery.T.html', 'Korzh.EasyQuery.WPF.T.html', 'index.html'])
     assert.ok(lines.some(l => /Korzh\.EasyQuery\.Wpf \(net461\)/.test(l)))
     assert.ok(fs.existsSync(path.join(repo, 'docfx.log')))
+    assert.equal(fs.readFileSync(path.join(repo, 'public', 'api', 'index.html'), 'utf8'),
+        '<head><link rel="canonical" href="https://docs.korzh.com/easyquery-net/api/">\n</head>')
 })
 
 test('main fails and leaves public/api alone when a package produced no pages', async () => {

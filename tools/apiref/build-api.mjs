@@ -191,6 +191,40 @@ export function checkOutput(packages, types, siteDir) {
     return problems
 }
 
+// Netlify serves a generated page at its path in lower case, without .html, and an index.html as its folder
+// (Pretty URLs: Korzh.EasyQuery.Query.html is at korzh.easyquery.query); the canonical URL is that address.
+export const canonicalUrl = (prefix, rel) =>
+    prefix + rel.split(path.sep).join('/').toLowerCase().replace(/(^|\/)index\.html$/, '$1').replace(/\.html$/, '')
+
+const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+
+// Gives every generated page a canonical URL on docs.korzh.com. The same pages are also served by this site's
+// own Netlify hosts (the production one is what docs.korzh.com proxies to, so it can carry neither a noindex nor
+// a redirect); the generators write no canonical themselves. Pages without a <head>, or that already have a
+// canonical, are left alone. Returns the number of pages changed.
+export function addCanonical(dir, prefix) {
+    let changed = 0
+    const walk = rel => {
+        for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true })) {
+            const r = path.join(rel, e.name)
+            if (e.isDirectory()) { walk(r); continue }
+            if (!e.name.endsWith('.html')) continue
+            const file = path.join(dir, r), html = fs.readFileSync(file, 'utf8')
+            if (!html.includes('</head>') || /<link\s+rel="canonical"/i.test(html)) continue
+            fs.writeFileSync(file, html.replace('</head>', `<link rel="canonical" href="${attr(canonicalUrl(prefix, r))}">\n</head>`))
+            changed++
+        }
+    }
+    walk('')
+    return changed
+}
+
+// apiref.json "site" (as astro.config.mjs) + "base": where docs.korzh.com serves this reference.
+export function canonicalPrefix(config) {
+    if (!/^https:\/\/[^/]+$/.test(config.site ?? '')) throw new Error('apiref.json: "site" must be the docs origin, e.g. "https://docs.korzh.com"')
+    return `${config.site}${config.base}/api/`
+}
+
 function sdkMajors() {
     const r = spawnSync('dotnet', ['--list-sdks'], { encoding: 'utf8' })
     if (r.status !== 0) return []
@@ -274,6 +308,9 @@ export async function main(deps = {}) {
     const siteDir = path.join(work, '_site')
     const problems = checkOutput(packages, typesByAssembly(path.join(work, 'yml')), siteDir)
     if (problems.length) throw new Error(`Generated API reference is incomplete:\n  ${problems.join('\n  ')}`)
+
+    const prefix = canonicalPrefix(config)
+    log(`canonical URLs (${prefix}): ${addCanonical(siteDir, prefix)} pages`)
 
     const target = path.join(repoRoot, 'public', 'api')
     fs.rmSync(target, { recursive: true, force: true })
