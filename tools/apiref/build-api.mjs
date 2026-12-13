@@ -201,9 +201,9 @@ const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g,
 // Gives every generated page a canonical URL on docs.korzh.com. The same pages are also served by this site's
 // own Netlify hosts (the production one is what docs.korzh.com proxies to, so it can carry neither a noindex nor
 // a redirect); the generators write no canonical themselves. Pages without a <head>, or that already have a
-// canonical, are left alone. Returns the number of pages changed.
+// canonical, are left alone. Returns the canonical URLs it added, sorted.
 export function addCanonical(dir, prefix) {
-    let changed = 0
+    const urls = []
     const walk = rel => {
         for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true })) {
             const r = path.join(rel, e.name)
@@ -212,12 +212,18 @@ export function addCanonical(dir, prefix) {
             const file = path.join(dir, r), html = fs.readFileSync(file, 'utf8')
             if (!html.includes('</head>') || /<link\s+rel="canonical"/i.test(html)) continue
             fs.writeFileSync(file, html.replace('</head>', `<link rel="canonical" href="${attr(canonicalUrl(prefix, r))}">\n</head>`))
-            changed++
+            urls.push(canonicalUrl(prefix, r))
         }
     }
     walk('')
-    return changed
+    return urls.sort()
 }
+
+// api/sitemap.xml: Astro's sitemap lists only the pages Astro builds, not public/api/. It lists the canonical
+// URLs; docs-hub's robots.txt names it.
+export const sitemapXml = urls =>
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    urls.map(u => `<url><loc>${attr(u)}</loc></url>\n`).join('') + '</urlset>\n'
 
 // apiref.json "site" (as astro.config.mjs) + "base": where docs.korzh.com serves this reference.
 export function canonicalPrefix(config) {
@@ -310,7 +316,9 @@ export async function main(deps = {}) {
     if (problems.length) throw new Error(`Generated API reference is incomplete:\n  ${problems.join('\n  ')}`)
 
     const prefix = canonicalPrefix(config)
-    log(`canonical URLs (${prefix}): ${addCanonical(siteDir, prefix)} pages`)
+    const urls = addCanonical(siteDir, prefix)
+    fs.writeFileSync(path.join(siteDir, 'sitemap.xml'), sitemapXml(urls))
+    log(`canonical URLs (${prefix}): ${urls.length} pages, listed in api/sitemap.xml`)
 
     const target = path.join(repoRoot, 'public', 'api')
     fs.rmSync(target, { recursive: true, force: true })
