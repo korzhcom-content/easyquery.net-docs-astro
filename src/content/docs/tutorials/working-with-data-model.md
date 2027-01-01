@@ -304,4 +304,4 @@ options.UseModelLoader(_ => new CustomModelLoader());
 ## 6. Using EasyQuery API to fill a data model object
 
 Finally, you can build your data model object dynamically using the structures, classes and functions provided by EasyQuery API. Here is an artcile that describes how to do it: 
-[Creating data model dynamically with code](/easyquery-net/how-to/create-data-model-dynamically-with-code)
+[Creating data model dynamically with code](/easyquery-net/how-to/version-5-x/create-data-model-dynamically-with-code)

@@ -99,4 +99,4 @@ now it should be:
 let view = new easyquery.ui.AdvancedSearchViewJQuery();
 ```
 
-> NB: For those, who upgrades from the version  4.x of EasyQuery for ASP.NET Core - please follow these [detailed upgrade instructions](/easyquery-net/release-notes/upgrade-from-4-x-to-5-0) first.
+> NB: For those, who upgrades from the version  4.x of EasyQuery for ASP.NET Core - please follow these [detailed upgrade instructions](/easyquery-net/upgrade-instructions/upgrade-from-4-x-to-5-0) first.

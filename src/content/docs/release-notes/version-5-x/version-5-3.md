@@ -124,11 +124,11 @@ Here are some problems that were fixed in version 5.3.0:
 To upgrade from previous versions (below 5.0) you need to make an upgrade to 5.x branch first. Here are the instructions: 
 
 * [Upgrading to 5.x: Windows Forms and WPF projects](/easyquery-net/upgrade-instructions/net4-editions-from-3-x-to-5-x/winforms-and-wpf)
-* [Upgrading to 5.x: ASP.NET (MVC and WebForms) projects](/easyquery-net/upgrade-instructions/net-framework-3-x-to-5-x-/asp-net-mvc-webforms)
+* [Upgrading to 5.x: ASP.NET (MVC and WebForms) projects](/easyquery-net/upgrade-instructions/net4-editions-from-3-x-to-5-x/asp-net-mvc-webforms)
 
 
 ## Version 5.3.x updates in  EasyQuery for .NET (Core)
-For the latest changes please see [Change Log](/easyquery-net/changelog)
+For the latest changes please see [Change Log](/easyquery-net/release-notes/changelog)
 
 * Added (*version 5.3.4*): `ReturnQueryOnSave` option for EasyQueryMiddleware option.
 * Fixed (*version 5.3.4*): Spaces are not considered as list separators in WinForms edition anymore

@@ -74,6 +74,6 @@ WIth the new moduling structure of EasyQuery it's easier now to extend EasyQuery
 
 ## Links
 
- -  [Changelog](/easyquery-net/changelog)
+ -  [Changelog](/easyquery-net/release-notes/changelog)
 
  - [Upgrade instructions: Version 7.0](/easyquery-net/upgrade-instructions/version-7-0)
