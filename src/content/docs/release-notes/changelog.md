@@ -8,6 +8,22 @@ sidebar:
 
 <div id="changelog-start"></div>
 
+<div id="eq-net/7.5.2" data-released="2027-01-01"></div>
+
+## Version 7.5.2
+
+<div class="aist-article-updated"><span>2027-01-01</span></div>
+
+- __[Upd]__: EasyData packages updated to 1.7.2    
+
+- __[Upd]__: XML documentation comments for all public types and members of the Korzh.EasyQuery.* packages    
+
+- __[Fix]__: DateOnly and TimeOnly properties got the Unknown data type in a model loaded from DbContext on .NET 8 and later    
+
+- __[Fix]__: Korzh.EasyQuery.OdpCoreGate could not create an Oracle connection on .NET 9 and later; Oracle.ManagedDataAccess.Core updated to 2.19.290    
+
+- __[Fix]__: Errors on loading text resources when several requests or threads used EasyQuery for the first time at once    
+
 <div id="eq-net/7.5.1" data-released="2026-11-26"></div>
 
 ## Version 7.5.1
